@@ -20,6 +20,14 @@ The goal is to understand how agents work under the hood through hands-on implem
 
 This repository evolves as I learn. Questions, feedback, discussions, and contributions are welcome.
 
+## Lessons
+
+- [01 — Runtime, Harness and Workflow](lessons/01-agent-architecture.md)
+- [02 — Kubernetes Controllers and Operators](lessons/02-kubernetes-controllers.md)
+- [03 — Agent Infrastructure Tools](lessons/03-agent-infrastructure-tools.md)
+
+[Course Lab 01 — submission and learning evidence](labs/course-lab-01.md)
+
 ---
 
 *Build. Experiment. Understand. Share.*
