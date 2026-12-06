@@ -28,6 +28,8 @@ This repository evolves as I learn. Questions, feedback, discussions, and contri
 
 [Course Lab 01 — submission and learning evidence](labs/course-lab-01.md)
 
+[Course Lab 02 — building an always-on agent](labs/course-lab-02.md)
+
 ---
 
 *Build. Experiment. Understand. Share.*
