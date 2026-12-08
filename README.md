@@ -25,6 +25,7 @@ This repository evolves as I learn. Questions, feedback, discussions, and contri
 - [01 — Runtime, Harness and Workflow](lessons/01-agent-architecture.md)
 - [02 — Kubernetes Controllers and Operators](lessons/02-kubernetes-controllers.md)
 - [03 — Agent Infrastructure Tools](lessons/03-agent-infrastructure-tools.md)
+- [04 — Agent Infrastructure, GitOps and Persistent Memory](lessons/04-agent-infrastructure-and-persistent-memory.md)
 
 [Course Lab 01 — submission and learning evidence](labs/course-lab-01.md)
 
