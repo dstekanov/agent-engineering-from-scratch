@@ -10,6 +10,31 @@ An agent can book work for later, but a timer in a process's memory disappears w
 
 The instructor's Kubernetes failure and recovery were reproduced. Missing provider credentials blocked Always-on RCA, Spot and Reflection. The independent MAX workflow needed no model calls.
 
+## Lecture 5 — from a reasoning loop to durable orchestration
+
+The December 9 lecture introduced Spot and the idea of a dark factory: an agent can keep working when the operator is absent, while workflow, tools and policies constrain what it does. The harness carries identity, instructions, tool access, memory and execution context; the model is a replaceable component at a compatible interface, not a guarantee of identical behavior.
+
+The instructor described a persistent Claude Code Spot session on Agent Substrate. The course demo uses a different implementation: an ADK-based Spot worker coordinated through Temporal. The following is a conceptual summary of the instructor architecture, not the subset successfully exercised in our lab.
+
+```mermaid
+flowchart TD
+    L[Always-on leader] --> T[Temporal workflows and durable timers]
+    T --> S[Child Spot workflow]
+    S --> A[AX / Agent Substrate sandbox]
+    A --> M[Model and scoped tools]
+    L <--> X[X-Ray semantic memory]
+    S <--> X
+    L <--> B[Matrix messages]
+    S <--> B
+    M --> E[EGO traces and evaluation evidence]
+```
+
+The reported demo uses on-demand RCA and periodic Reflection and Reasoning workflows. A parent coordinates the child Spot workflow, sandbox lifecycle and result; tools and model calls are Activities. Matrix carries task/result messages, X-Ray supplies semantic memory, and EGO captures execution traces. AX controls the isolated runtime. The lecture emphasizes collecting future status at the due time, not delaying delivery of a status already collected.
+
+The historical demo deployment used abox v1.9.1 and Always-on chart 0.13.2. A later [abox chart configuration](https://github.com/den-vasyliev/abox/blob/a5ec87a4d08512b10465d8631edeca0257d24a8b/alwayson/chart/values.yaml) exposes RSI modes, interval and EGO integration. This is a separate research lead; configuration alone does not prove measured recursive improvement, safe promotion or rollback.
+
+Reference: [instructor demo branch](https://github.com/den-vasyliev/abox/tree/feat/temporal-demo), [Temporal design patterns](https://docs.temporal.io/design-patterns/), [Temporal video](https://www.youtube.com/watch?v=PCZghg9ySrY).
+
 ## What we observed
 
 ```mermaid
