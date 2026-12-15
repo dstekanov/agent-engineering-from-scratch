@@ -38,6 +38,8 @@ This repository evolves as I learn. Questions, feedback, discussions, and contri
 
 [Course Lab 04 — AX, Agent Substrate and scheduled tasks](labs/course-lab-04.md)
 
+[Course Lab 05 — Temporal durable workflows](labs/course-lab-05.md)
+
 ---
 
 *Build. Experiment. Understand. Share.*
