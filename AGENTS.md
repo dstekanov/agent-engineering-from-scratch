@@ -1,0 +1,5 @@
+# Repository instructions
+
+Read [master-index.md](master-index.md) first. Keep the root README brief and human-facing; put navigation in the index. Preserve the existing course lessons, labs and code.
+
+For independent research follow [research/PROTOCOL.md](research/PROTOCOL.md), then the research area's index and priorities. Record every experiment including partial, failed and NO-GO outcomes; update the area's index, append-only log and dated session notes, with explicit source and uncertainty. Keep raw records immutable; corrections name the original and reason. Separate observations, source-backed interpretation, proposed hypotheses and decisions. Never invent results, pins, hashes or reproduction steps. No sensitive data, credentials, employer material, personal paths, runtime databases or unreviewed local artifacts in this public repository. Obtain owner approval before upstream issues, PRs or outreach; research publication here does not grant upstream authorization. No paid model calls without owner approval.

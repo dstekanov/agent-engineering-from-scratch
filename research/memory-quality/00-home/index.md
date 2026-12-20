@@ -1,0 +1,13 @@
+# Memory quality — project index
+
+Research question: How can an agent retrieve complete, condition-sensitive evidence and evolve native memory without discarding useful provenance or merging distinct knowledge?
+
+- [Current priorities](current-priorities.md)
+- [Experiment 001 — Native Memory Quality](../experiments/001-native-memory-quality/RESULTS.md) — reported lexical baseline, PARTIAL matrix, NO-GO for new upstream contribution.
+- [Experiment 002 — Evidence Preservation & Knowledge Evolution](../experiments/002-evidence-preservation/PLAN.md) — proposed; not started.
+- [Decisions](../knowledge/decisions/001-contribution-decision.md)
+- [Patterns](../knowledge/patterns/evidence-completeness.md)
+- [Debugging and measurement traps](../knowledge/debugging/measurement-boundaries.md)
+- [Raw evidence inventory](../raw/README.md), [session 2026-12-20](../sessions/2026-12-20.md), [append-only log](../log.md)
+
+Stay grounded in [research protocol](../../PROTOCOL.md). Do not equate a small fixture with production acceptance.
