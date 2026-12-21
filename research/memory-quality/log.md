@@ -1,3 +1,5 @@
 # Research log (append-only)
 
 - **2026-12-20** — [Session record](sessions/2026-12-20.md): public-safe report of Experiment 001 archived, lexical comparison reported complete / planned matrix PARTIAL, NO-GO for new upstream contribution. Source review and limitations preserved. Original raw artifacts pending local import; Experiment 002 proposed only. Public portfolio established; no upstream action or QA deployment changes.
+
+- **2026-12-21** — [Session record](sessions/2026-12-21.md): Experiment 003 registered; BM25 baseline reported on ten fictional LinkedIn UI titles and three frozen queries. Arithmetic cross-check agrees; original notebook/raw evidence pending import. Exact cosine and HNSW pending. No production decision or upstream action.
