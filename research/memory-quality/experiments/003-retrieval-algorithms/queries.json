@@ -1,0 +1,24 @@
+[
+  {
+    "id": "Q01",
+    "query": "login incorrect password",
+    "relevant_ids": [
+      "TC02"
+    ]
+  },
+  {
+    "id": "Q02",
+    "query": "Cancel a friend request that has not been approved yet",
+    "relevant_ids": [
+      "TC06"
+    ]
+  },
+  {
+    "id": "Q03",
+    "query": "Find employment opportunities and bookmark interesting vacancies",
+    "relevant_ids": [
+      "TC08",
+      "TC09"
+    ]
+  }
+]

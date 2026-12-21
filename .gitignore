@@ -1,0 +1,11 @@
+
+# Local Python and Jupyter artifacts
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.virtual_documents/
+.DS_Store
+venv/
+env/
+ENV/

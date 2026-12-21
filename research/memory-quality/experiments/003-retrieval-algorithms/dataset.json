@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TC01",
+    "title": "Verify successful login with valid credentials"
+  },
+  {
+    "id": "TC02",
+    "title": "Verify login fails with an incorrect password"
+  },
+  {
+    "id": "TC03",
+    "title": "Verify password reset via registered email"
+  },
+  {
+    "id": "TC04",
+    "title": "Verify sending a connection invitation from a member profile"
+  },
+  {
+    "id": "TC05",
+    "title": "Verify accepting an incoming connection request"
+  },
+  {
+    "id": "TC06",
+    "title": "Verify withdrawing a pending connection invitation"
+  },
+  {
+    "id": "TC07",
+    "title": "Verify sending a private message to an existing connection"
+  },
+  {
+    "id": "TC08",
+    "title": "Verify saving a job listing for later review"
+  },
+  {
+    "id": "TC09",
+    "title": "Verify searching for jobs by location"
+  },
+  {
+    "id": "TC10",
+    "title": "Verify publishing a text post to the feed"
+  }
+]
