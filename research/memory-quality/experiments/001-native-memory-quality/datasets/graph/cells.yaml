@@ -1,0 +1,113 @@
+apiVersion: xray.triageagent.dev/v1
+kind: MemoryCell
+metadata:
+  name: graph-chain-observation
+  namespace: xray
+spec:
+  id: graph-chain-observation
+  kind: event
+  scope: public
+  subject: fictional-graph-chain
+  title: Vela cache churn observation INC-9001
+  content: "At 2026-11-30 during a Vela gateway rollout, the cache namespace changed and 90 percent of warm entries were evicted."
+  confidence: high
+  status: active
+  origin: observed
+  eventDate: "2026-11-30"
+  links:
+    - toId: graph-chain-pattern
+      relation: precedes
+      weight: 0.9
+  createdAt: "2026-12-01T10:00:00Z"
+  updatedAt: "2026-12-01T10:00:00Z"
+---
+apiVersion: xray.triageagent.dev/v1
+kind: MemoryCell
+metadata:
+  name: graph-chain-pattern
+  namespace: xray
+spec:
+  id: graph-chain-pattern
+  kind: operational_pattern
+  scope: public
+  subject: fictional-graph-chain
+  title: Vela rollout namespace churn pattern
+  content: "Vela gateway rollouts that change the cache namespace invalidate warm entries and can trigger a cache churn incident."
+  confidence: high
+  status: active
+  origin: verified
+  evidenceRefs: [graph-chain-observation]
+  links:
+    - toId: graph-chain-observation
+      relation: explains
+      weight: 0.95
+      evidenceRefs: [graph-chain-observation]
+    - toId: graph-chain-fact
+      relation: explains
+      weight: 0.85
+    - toId: graph-private-target
+      relation: correlates_with
+      weight: 0.1
+  createdAt: "2026-12-01T10:01:00Z"
+  updatedAt: "2026-12-01T10:01:00Z"
+---
+apiVersion: xray.triageagent.dev/v1
+kind: MemoryCell
+metadata:
+  name: graph-chain-fact
+  namespace: xray
+spec:
+  id: graph-chain-fact
+  kind: stable_fact
+  scope: public
+  subject: fictional-graph-chain
+  title: Vela cache namespace invariant
+  content: "The Vela gateway controller must keep its cache namespace stable across routine deployments."
+  confidence: high
+  status: active
+  origin: verified
+  evidenceRefs: [graph-chain-pattern]
+  links:
+    - toId: graph-chain-pattern
+      relation: caused_by
+      weight: 0.8
+  createdAt: "2026-12-01T10:02:00Z"
+  updatedAt: "2026-12-01T10:02:00Z"
+---
+apiVersion: xray.triageagent.dev/v1
+kind: MemoryCell
+metadata:
+  name: graph-unrelated
+  namespace: xray
+spec:
+  id: graph-unrelated
+  kind: stable_fact
+  scope: public
+  subject: fictional-graph-chain
+  title: Meadow backup schedule
+  content: "The Meadow reporting backup runs daily at 02:00 UTC."
+  confidence: high
+  status: active
+  origin: observed
+  links: []
+  createdAt: "2026-12-01T10:03:00Z"
+  updatedAt: "2026-12-01T10:03:00Z"
+---
+apiVersion: xray.triageagent.dev/v1
+kind: MemoryCell
+metadata:
+  name: graph-private-target
+  namespace: xray
+spec:
+  id: graph-private-target
+  kind: stable_fact
+  scope: private
+  subject: fictional-graph-chain
+  title: Private Vela deployment note
+  content: "Private graph fixture sentinel PRIVATE-GRAPH-6009"
+  confidence: high
+  status: active
+  origin: derived
+  tags: ["user:graph-owner"]
+  createdAt: "2026-12-01T10:04:00Z"
+  updatedAt: "2026-12-01T10:04:00Z"

@@ -1,0 +1,7 @@
+# Keep the imported checksums valid across checkout platforms.
+datasets/** -text
+docs/** -text
+harness/** -text
+results/** -text
+results/*.csv whitespace=cr-at-eol
+results/failed_runs.jsonl whitespace=-blank-at-eof

@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "cells": 50,
+    "queries": 20
+  },
+  "dataset_id": "oss-memory-quality-001-v1",
+  "files": {
+    "corpus.jsonl": {
+      "bytes": 19008,
+      "sha256": "d7dea86c9ce3cb952485feb453838ac4e209d723d9b20bf50e010cc5e556d804"
+    },
+    "ground_truth.jsonl": {
+      "bytes": 10443,
+      "sha256": "006ef7663ab5cafb8f41cebb4cefebb256fb6ed2f6ce27b008949cb48ef71c63"
+    },
+    "queries.jsonl": {
+      "bytes": 2305,
+      "sha256": "545cef360ee6c1b5a377bfb7b73c3e94610334f0363d8e97e4941b89cd83d93f"
+    }
+  },
+  "fixture": "independently authored fictional operational memory; no production or employer data",
+  "freeze_date": "2026-12-17",
+  "kind_counts": {
+    "event": 5,
+    "hypothesis": 4,
+    "note": 5,
+    "operational_pattern": 6,
+    "recent_change": 2,
+    "stable_fact": 27,
+    "unknown": 1
+  },
+  "scenario_counts": {
+    "S01": 4,
+    "S02": 1,
+    "S03": 9,
+    "S04": 6,
+    "S05": 1,
+    "S06": 7,
+    "S07": 8,
+    "S08": 6,
+    "S09": 8,
+    "S10": 8,
+    "S11": 4,
+    "S12": 2,
+    "S13": 4,
+    "S14": 3,
+    "S15": 3
+  },
+  "seed": 20261217
+}

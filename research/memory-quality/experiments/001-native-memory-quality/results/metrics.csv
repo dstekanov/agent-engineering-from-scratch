@@ -1,0 +1,9 @@
+arm,k,attempts,successes,tool_errors,tool_error_rate,empty_result_rate,hit_at_k,precision_at_k,recall_at_k,mrr,all_required_evidence_recall,ndcg_at_k,condition_query_observations,condition_correct_hit_at_k,condition_mismatch_rank1_rate,condition_mismatch_within_k_rate,temporal_query_observations,temporal_mismatch_rate,misleading_evidence_exposure_rate,required_exception_query_observations,required_exception_retrieval_rate,multi_hop_observations,multi_hop_completion_rate
+A-lexical-shaping-on-write-dedup-off,1,60,60,0,0.0,0.05,1.0,0.95,0.5043859649122806,1.0,0.631578947368421,0.9649122807017543,6,1.0,0.0,0.0,6,0.0,0.0,9,1.0,3,0.0
+A-lexical-shaping-on-write-dedup-off,3,60,60,0,0.0,0.05,1.0,0.75,0.7456140350877193,1.0,0.7894736842105263,0.8216667608782283,6,1.0,0.0,0.5,6,0.0,0.2,9,1.0,3,0.0
+A-lexical-shaping-on-write-dedup-off,5,60,60,0,0.0,0.05,1.0,0.7024999999999999,0.7894736842105263,1.0,0.7894736842105263,0.8355631667686733,6,1.0,0.0,1.0,6,0.5,0.3,9,1.0,3,0.0
+A-lexical-shaping-on-write-dedup-off,10,60,60,0,0.0,0.05,1.0,0.6822222222222223,0.7894736842105263,1.0,0.7894736842105263,0.8355631667686733,6,1.0,0.0,1.0,6,0.5,0.3,9,1.0,3,0.0
+C-lexical-shaping-off-write-dedup-off,1,60,60,0,0.0,0.05,1.0,0.95,0.5043859649122806,1.0,0.631578947368421,0.9649122807017543,6,1.0,0.0,0.0,6,0.0,0.0,9,1.0,3,0.0
+C-lexical-shaping-off-write-dedup-off,3,60,60,0,0.0,0.05,1.0,0.7833333333333332,0.868421052631579,1.0,0.9473684210526315,0.9081149044196611,6,1.0,0.0,0.5,6,0.0,0.15,9,1.0,3,0.0
+C-lexical-shaping-off-write-dedup-off,5,60,60,0,0.0,0.05,1.0,0.7108333333333333,0.9385964912280703,1.0,0.9473684210526315,0.9315661414962825,6,1.0,0.0,1.0,6,0.5,0.3,9,1.0,3,0.0
+C-lexical-shaping-off-write-dedup-off,10,60,60,0,0.0,0.05,1.0,0.6733333333333333,0.9385964912280703,1.0,0.9473684210526315,0.9315661414962825,6,1.0,0.0,1.0,6,1.0,0.35,9,1.0,3,0.0

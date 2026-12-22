@@ -1,0 +1,216 @@
+{
+  "experiment": "001",
+  "title": "Evidence-Aware Operational Memory Retrieval Quality",
+  "generated_utc": "2026-12-17",
+  "repository": "dstekanov/agent-memory-quality",
+  "upstream": {
+    "x-ray": "669eddbb8cbec7dfd10c4ca0596bfac861f2f586",
+    "alwayson": "62aaf8a03bf51bdeebd91e55744934779d35d4ca",
+    "ego": "cba294157459e8cb09897e4306f1c5221b7db03f",
+    "spot": "16e4238bdb0ed8a842c2a2837d20a6bf012e5dd5"
+  },
+  "dataset_manifest": "datasets/manifest.json",
+  "dataset_hashes": {
+    "corpus.jsonl": {
+      "bytes": 19008,
+      "sha256": "d7dea86c9ce3cb952485feb453838ac4e209d723d9b20bf50e010cc5e556d804"
+    },
+    "ground_truth.jsonl": {
+      "bytes": 10443,
+      "sha256": "006ef7663ab5cafb8f41cebb4cefebb256fb6ed2f6ce27b008949cb48ef71c63"
+    },
+    "queries.jsonl": {
+      "bytes": 2305,
+      "sha256": "545cef360ee6c1b5a377bfb7b73c3e94610334f0363d8e97e4941b89cd83d93f"
+    }
+  },
+  "runtime": {
+    "host": "macOS arm64",
+    "native_go": "go1.23.5",
+    "effective_go_toolchain": "go1.27.5 (auto-downloaded due upstream go.mod minimum)",
+    "docker": "27.4.0",
+    "node": "20.15.0",
+    "python": "3.12.4",
+    "git": "2.54.0",
+    "server_binary": "/tmp/xray-oss001",
+    "envtest_assets": "Kubernetes 1.34.0 darwin/arm64",
+    "isolated_ports": [
+      19380,
+      19383,
+      19390
+    ],
+    "embedding": "none; lexical-only"
+  },
+  "primary_protocol": "official github.com/triageagent-dev/x-ray/v2/pkg/xray Go SDK over streamable HTTP Native MCP",
+  "harness": {
+    "path": "harness/main.go",
+    "seed": 20261217,
+    "repetitions": 3,
+    "queries": 20,
+    "k_values": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "requests_per_arm": 240,
+    "rate_pacing_ms": 210,
+    "server_search_default_limit": 10
+  },
+  "arms": [
+    {
+      "name": "A-lexical-shaping-on-write-dedup-off",
+      "run_ids": [
+        "20261217T174556Z-A-lexical-shaping-on-write-dedup-off"
+      ],
+      "retrieval_rows": 240,
+      "repetitions": [
+        1,
+        2,
+        3
+      ],
+      "k_values": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "tool_errors": 0,
+      "config": {
+        "search_recall_shaping": true,
+        "memory_write_dedup": false,
+        "embedding_endpoint": null,
+        "store": "isolated X-Ray hack/devenv envtest-backed runtime; seed confirmed after X-Ray process restart"
+      },
+      "files": {
+        "retrieval_results.jsonl": {
+          "sha256": "d77367e5f7e22fe5b8da229599a145fd6c0658afd114cfb15a8f143ef9dcfced",
+          "bytes": 343121
+        },
+        "ingestion_receipts.jsonl": {
+          "sha256": "a8f91c0ac3a3a924ca29b1509090dc92f5554074eecea50f3dd67654919237aa",
+          "bytes": 6156
+        }
+      }
+    },
+    {
+      "name": "C-lexical-shaping-off-write-dedup-off",
+      "run_ids": [
+        "20261217T174754Z-C-lexical-shaping-off-write-dedup-off"
+      ],
+      "retrieval_rows": 240,
+      "repetitions": [
+        1,
+        2,
+        3
+      ],
+      "k_values": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "tool_errors": 0,
+      "config": {
+        "search_recall_shaping": false,
+        "memory_write_dedup": false,
+        "embedding_endpoint": null,
+        "store": "isolated X-Ray hack/devenv envtest-backed runtime; seed confirmed after X-Ray process restart"
+      },
+      "files": {
+        "retrieval_results.jsonl": {
+          "sha256": "7cc514f2cdfb8d6f467adef378b4b8c1bb112d8acdaffdef2f5db1f0036de69a",
+          "bytes": 362508
+        },
+        "ingestion_receipts.jsonl": {
+          "sha256": "e6089f8d913cb4e32321e3907e12f3484a59ca0c69ac14393159e6e0d8af6190",
+          "bytes": 6206
+        }
+      }
+    }
+  ],
+  "unsupported_or_separate": {
+    "hybrid_embedding": "not run; no safe isolated model runtime",
+    "server_thoughtlink_auto_expansion": "not exposed by supported server flag at pinned revision",
+    "explicit_context_graph": "results/graph/graph_results.jsonl; three repeats, official MCP Context, graph seeded through native MemoryCell API because SDK upsert lacks Links",
+    "lifecycle": "results/lifecycle; fresh isolated stores, official Native MCP"
+  },
+  "lifecycle_flags": {
+    "G-write-dedup-on": true,
+    "H-write-dedup-off": false
+  },
+  "results_files": [
+    {
+      "path": "results/arms/A-lexical-shaping-on-write-dedup-off/ingestion_receipts.jsonl",
+      "sha256": "a8f91c0ac3a3a924ca29b1509090dc92f5554074eecea50f3dd67654919237aa",
+      "bytes": 6156
+    },
+    {
+      "path": "results/arms/A-lexical-shaping-on-write-dedup-off/retrieval_results.jsonl",
+      "sha256": "d77367e5f7e22fe5b8da229599a145fd6c0658afd114cfb15a8f143ef9dcfced",
+      "bytes": 343121
+    },
+    {
+      "path": "results/arms/C-lexical-shaping-off-write-dedup-off/ingestion_receipts.jsonl",
+      "sha256": "e6089f8d913cb4e32321e3907e12f3484a59ca0c69ac14393159e6e0d8af6190",
+      "bytes": 6206
+    },
+    {
+      "path": "results/arms/C-lexical-shaping-off-write-dedup-off/retrieval_results.jsonl",
+      "sha256": "7cc514f2cdfb8d6f467adef378b4b8c1bb112d8acdaffdef2f5db1f0036de69a",
+      "bytes": 362508
+    },
+    {
+      "path": "results/environment.json",
+      "sha256": "1f29427e9e74b6e0cce707c97d32319ae703643334556bce1f1b5b7061f3dde7",
+      "bytes": 848
+    },
+    {
+      "path": "results/failed_runs.jsonl",
+      "sha256": "ae54093b716948c4c4383ac0a414ef3218fa267b16de9638073a6d8384d71bec",
+      "bytes": 865
+    },
+    {
+      "path": "results/graph/graph_results.jsonl",
+      "sha256": "31e862cca8a5ce0e12981c42c5ef44ae5177a010fd4b0ea171f9ce3ebb8d30bd",
+      "bytes": 7770
+    },
+    {
+      "path": "results/ingestion_receipts.failed-attempt-two.jsonl",
+      "sha256": "a8f91c0ac3a3a924ca29b1509090dc92f5554074eecea50f3dd67654919237aa",
+      "bytes": 6156
+    },
+    {
+      "path": "results/latency.csv",
+      "sha256": "80b5cf1006fb907e44b9444a389d7eed0a80e7c84d8eef6edf4684fe0d045821",
+      "bytes": 774
+    },
+    {
+      "path": "results/lifecycle/G-failed-first-attempt.jsonl",
+      "sha256": "bc287f993bafb8163b72d88afbca8bb7c15cca9130620cc6726737fab0bfb8f4",
+      "bytes": 13908
+    },
+    {
+      "path": "results/lifecycle/G-write-dedup-on.jsonl",
+      "sha256": "1a6d362cd30705f28336330be833d1c1957aa8aafd56b2238e26b930feac9cef",
+      "bytes": 17254
+    },
+    {
+      "path": "results/lifecycle/H-write-dedup-off.jsonl",
+      "sha256": "c0be3b24852c204e024285538e4a1b58817209bbe33f28891e3878b4155254fc",
+      "bytes": 18061
+    },
+    {
+      "path": "results/metrics.csv",
+      "sha256": "53cf5afa5658d409ec7b12c40a2dab7ee2d2602de676a6e5a1da75cc5fba58e9",
+      "bytes": 1855
+    },
+    {
+      "path": "results/metrics.json",
+      "sha256": "295b613d78077426f11da9b4d869ef4876ff8c140cd4a81074391a88db83302b",
+      "bytes": 7267
+    }
+  ],
+  "secrets": "No real credentials or tokens are committed. The synthetic envtest token is ephemeral and intentionally excluded.",
+  "environment_file": "results/environment.json"
+}

@@ -1,0 +1,9 @@
+arm,k,n,median_ms,p95_ms,p99_ms,min_ms,max_ms
+A-lexical-shaping-on-write-dedup-off,1,60,4.082833,6.5275419999999995,,1.650458,8.155083000000001
+A-lexical-shaping-on-write-dedup-off,3,60,4.0098959999999995,5.865958,,1.771083,7.699125
+A-lexical-shaping-on-write-dedup-off,5,60,3.991125,7.3745,,0.975958,7.762207999999999
+A-lexical-shaping-on-write-dedup-off,10,60,3.932125,5.65075,,2.0439999999999996,6.170625
+C-lexical-shaping-off-write-dedup-off,1,60,3.631125,5.272584,,1.690041,13.262583
+C-lexical-shaping-off-write-dedup-off,3,60,3.8121460000000003,5.528,,2.430417,6.926333
+C-lexical-shaping-off-write-dedup-off,5,60,3.7669585000000003,6.210084,,2.47225,8.942625
+C-lexical-shaping-off-write-dedup-off,10,60,3.884417,5.662707999999999,,1.4750830000000001,5.732458

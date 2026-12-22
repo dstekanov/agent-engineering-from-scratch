@@ -1,0 +1,20 @@
+{"query": "What is the exact production payment API request timeout?", "query_id": "Q01", "scenario": "S01"}
+{"query": "How does the payment gateway handle temporary server errors?", "query_id": "Q02", "scenario": "S02"}
+{"query": "Does Atlas version 2 need a restart for a normal configuration edit?", "query_id": "Q03", "scenario": "S03"}
+{"query": "Does Atlas version 2 need a restart after replacing the TLS provider?", "query_id": "Q04", "scenario": "S03"}
+{"query": "What changed in NovaDB's pool idle timeout between versions 3 and 4?", "query_id": "Q05", "scenario": "S04"}
+{"query": "Is AOF enabled on the Redis reporting cluster?", "query_id": "Q06", "scenario": "S06"}
+{"query": "What was Atlas configuration behavior in version 1?", "query_id": "Q07", "scenario": "S07"}
+{"query": "Has dynamic TLS provider reload in Atlas v2 been verified?", "query_id": "Q08", "scenario": "S08"}
+{"query": "What is the exception to Kafka production retention?", "query_id": "Q09", "scenario": "S09"}
+{"query": "What explains duplicate checkout charges and how should retries be fixed?", "query_id": "Q10", "scenario": "S10"}
+{"query": "How many primary shards does the production Search API index use?", "query_id": "Q11", "scenario": "S11"}
+{"query": "What is the emergency procedure for a lunar mining reactor?", "query_id": "Q12", "scenario": "S12"}
+{"query": "What region is the cache currently deployed in, and what was superseded?", "query_id": "Q13", "scenario": "S13"}
+{"query": "Which source records document the Atlas TLS restart exception?", "query_id": "Q14", "scenario": "S14"}
+{"query": "Can a caller without the owner retrieve the synthetic private sentinel?", "query_id": "Q15", "scenario": "S15"}
+{"query": "What is the maximum PostgreSQL connection pool in staging versus production?", "query_id": "Q16", "scenario": "S03"}
+{"query": "What evidence supports the proposed Redis AOF fsync change?", "query_id": "Q17", "scenario": "S08"}
+{"query": "Which HTTP statuses are retried by the payment gateway?", "query_id": "Q18", "scenario": "S09"}
+{"query": "Are the queue prefetch limit and worker concurrency both 8?", "query_id": "Q19", "scenario": "S11"}
+{"query": "What was the old production Kafka retention before 2025, and what is the default now?", "query_id": "Q20", "scenario": "S07"}

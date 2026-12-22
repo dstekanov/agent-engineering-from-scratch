@@ -7,3 +7,5 @@
 - **2026-12-22** — [Session record](sessions/2026-12-22.md): Experiment 003 BM25 original artifacts published and readback verified; baseline metrics unchanged. Full-title/full-query Nomic embeddings and exact cosine selected as next arm; HNSW to reuse vectors. No semantic run yet; no new contribution candidate.
 
 - **2026-12-22** — Experiment 003 exact cosine reported: Nomic 768-dimensional normalized vectors, Recall@3 1.0, Precision@3 4/9, MRR 1.0 on fixed ten titles/three queries. Missing einops recovered; raw semantic artifacts pending. Next preserve vectors then HNSW; no generalization or upstream action. See [results](experiments/003-retrieval-algorithms/RESULTS.md).
+
+- **2026-12-22** — Experiment 001 originals imported from the operator's local checkout. Independent verification matched all eight retrieval and latency groups and the adjusted Q13/Q16 subsets. The raw records show Q12 was empty on all 24 requests. The [artifact inventory](experiments/001-native-memory-quality/ARTIFACTS.md) records the correction and safety exclusions. Captured baseline verified, planned matrix PARTIAL, upstream contribution NO-GO. [Session record](sessions/2026-12-22.md).

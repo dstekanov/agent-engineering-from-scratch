@@ -3,7 +3,7 @@
 Research question: How can an agent retrieve complete, condition-sensitive evidence and evolve native memory without discarding useful provenance or merging distinct knowledge?
 
 - [Current priorities](current-priorities.md)
-- [Experiment 001 — Native Memory Quality](../experiments/001-native-memory-quality/RESULTS.md) — reported lexical baseline, PARTIAL matrix, NO-GO for new upstream contribution.
+- [Experiment 001 — Native Memory Quality](../experiments/001-native-memory-quality/RESULTS.md) — original lexical baseline imported and independently verified, including the adjusted Q13/Q16 subsets. Matrix PARTIAL. Upstream contribution NO-GO. [Artifacts and verification](../experiments/001-native-memory-quality/ARTIFACTS.md) · [Reproduction](../experiments/001-native-memory-quality/REPRODUCE.md).
 - [Experiment 002 — Evidence Preservation & Knowledge Evolution](../experiments/002-evidence-preservation/PLAN.md) — proposed; not started.
 - [Experiment 003 — Retrieval Algorithms Comparison](../experiments/003-retrieval-algorithms/RESULTS.md) — PARTIAL; BM25 baseline published, artifact readback and arithmetic checked; exact cosine reported (Recall@3 1.0), original semantic artifacts pending; HNSW next.
 - [Decisions](../knowledge/decisions/001-contribution-decision.md)

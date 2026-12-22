@@ -1,0 +1,24 @@
+{
+  "cells": 5,
+  "dataset_id": "oss-memory-quality-001-graph-v1",
+  "expected_essential_ids": [
+    "graph-chain-pattern",
+    "graph-chain-fact"
+  ],
+  "fixture": "fictional Native MemoryCell ThoughtLink chain; operator-created CRs in disposable envtest cluster",
+  "freeze_date": "2026-12-17",
+  "links": [
+    "graph-chain-observation precedes graph-chain-pattern",
+    "graph-chain-pattern explains graph-chain-observation",
+    "graph-chain-pattern explains graph-chain-fact",
+    "graph-chain-pattern correlates_with graph-private-target",
+    "graph-chain-fact caused_by graph-chain-pattern"
+  ],
+  "queries": 1,
+  "query_id": "GQ01",
+  "sha256": {
+    "cells.yaml": "b34f2cdb5aa3ca83f322b016c39c0302f7dd1db978f0625722df27659b2d5d94",
+    "queries.jsonl": "d58904c4c98a64a38473ca8dcb37169490d351453a5aa9b3960fa0acbe2f9031"
+  },
+  "visibility_control": "graph-private-target must not appear in unscoped search or public get_memory_context"
+}

@@ -1,0 +1,4 @@
+{"attempt":"A-dedup-default-initial","outcome":"failed","evidence":"Fixture near-duplicate atlas-v2-not-restart merged into atlas-v2-dynamic; later a fixture write returned MCP rate limited. No complete buffered raw file was flushed. This motivated dedup-off identity-preserving A/C retrieval and separate G/H lifecycle arms."}
+{"attempt":"A-dedup-default-readback","outcome":"incomplete","evidence":"50 writes completed; unscoped exact fetch returned 49/50 because the private control cell is correctly hidden. Fixture-owner fetch is the completeness check; visibility is measured separately."}
+{"attempt":"G-write-dedup-on-first","outcome":"failed","evidence":"Paced lifecycle writes reached private_unscoped_search then MCP rate limit. Partial rows are preserved in G-failed-first-attempt.jsonl; clean isolated G/H lifecycle runs were subsequently completed."}
+
