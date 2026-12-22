@@ -4,7 +4,7 @@ Research question: How can an agent retrieve complete, condition-sensitive evide
 
 - [Current priorities](current-priorities.md)
 - [Experiment 001 — Native Memory Quality](../experiments/001-native-memory-quality/RESULTS.md) — original lexical baseline imported and independently verified, including the adjusted Q13/Q16 subsets. Matrix PARTIAL. Upstream contribution NO-GO. [Artifacts and verification](../experiments/001-native-memory-quality/ARTIFACTS.md) · [Reproduction](../experiments/001-native-memory-quality/REPRODUCE.md).
-- [Experiment 002 — Evidence Preservation & Knowledge Evolution](../experiments/002-evidence-preservation/PLAN.md) — proposed; not started.
+- [Experiment 002 — Evidence Preservation & Knowledge Evolution](../experiments/002-evidence-preservation/PLAN.md) — contribution-first plan updated (OSS-024); not yet executed.
 - [Experiment 003 — Retrieval Algorithms Comparison](../experiments/003-retrieval-algorithms/RESULTS.md) — COMPLETE for the frozen fixture. BM25, exact cosine and HNSW verified. HNSW matched all nine exact neighbors. The commit-pinned X-Ray source review documents the move from HNSW to exact scans. [Artifacts and verification](../experiments/003-retrieval-algorithms/ARTIFACTS.md).
 - [Decisions](../knowledge/decisions/001-contribution-decision.md)
 - [Patterns](../knowledge/patterns/evidence-completeness.md)
