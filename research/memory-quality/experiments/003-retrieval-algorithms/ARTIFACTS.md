@@ -30,3 +30,7 @@ Compare fixture hashes with the reported values above. Review notebook cell outp
 ## Exact cosine (003-cosine-001, reported; original artifacts pending)
 
 Create `notebooks/02-semantic-search.ipynb`, load the frozen fixture bytes read-only, record the model ID, immutable revision, runtime versions and prefixes, and store the 13 normalized vectors with their IDs and full-precision rankings in new raw artifacts. HNSW must consume these exact stored vectors. Operator reported successful embedding and ranking output on 2026-12-22. Pending original import: `notebooks/02-semantic-search.ipynb`, `raw/cosine-embeddings.npz`, `raw/cosine-results.json`. Record model and external code revisions (as actually observed), package versions, full scores, fixture hashes and artifact SHA-256; do not regenerate and call them original.
+
+## HNSW (003-hnsw-001, reported; original artifacts pending)
+
+Operator reported hnswlib 0.8.0; input `raw/cosine-embeddings.npz` SHA-256 `56ecd51d9e5d12eb4e96186d0bcfec80452641f2840199efe8bb811fac97b1dc`. Pending original import: `notebooks/03-hnsw.ipynb` and `raw/hnsw-results.json` (full precision distances, IDs, config and ANN overlaps), along with all cosine originals. Verify fixture/vector hashes and independently recalculate metrics and score agreement. No replay or production validation yet.
