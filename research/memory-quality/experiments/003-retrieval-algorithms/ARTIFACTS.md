@@ -27,6 +27,6 @@ shasum -a 256 dataset.json queries.json notebooks/retrieval-algorithms.ipynb raw
 
 Compare fixture hashes with the reported values above. Review notebook cell outputs and raw report for public safety. Do not commit unreviewed environment paths, credentials or employer data. See [RESULTS.md](RESULTS.md) for the arithmetic check and its boundaries.
 
-## Next run — exact cosine (003-cosine-001, planned)
+## Exact cosine (003-cosine-001, reported; original artifacts pending)
 
-Create `notebooks/02-semantic-search.ipynb`, load the frozen fixture bytes read-only, record the model ID, immutable revision, runtime versions and prefixes, and store the 13 normalized vectors with their IDs and full-precision rankings in new raw artifacts. HNSW must consume these exact stored vectors. No semantic results have been generated yet.
+Create `notebooks/02-semantic-search.ipynb`, load the frozen fixture bytes read-only, record the model ID, immutable revision, runtime versions and prefixes, and store the 13 normalized vectors with their IDs and full-precision rankings in new raw artifacts. HNSW must consume these exact stored vectors. Operator reported successful embedding and ranking output on 2026-12-22. Pending original import: `notebooks/02-semantic-search.ipynb`, `raw/cosine-embeddings.npz`, `raw/cosine-results.json`. Record model and external code revisions (as actually observed), package versions, full scores, fixture hashes and artifact SHA-256; do not regenerate and call them original.
