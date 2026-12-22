@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "repetitions_per_arm": 3,
+  "cases": {
+    "E01-exact-on":  {"dedup":true,  "scenario":"E01", "expected_valid":["e1","e2"]},
+    "E01-exact-off": {"dedup":false, "scenario":"E01", "expected_valid":["e1","e2"]},
+    "E01-paraphrase-on":  {"dedup":true,  "scenario":"E01", "expected_valid":["e1","e2"]},
+    "E01-paraphrase-off": {"dedup":false, "scenario":"E01", "expected_valid":["e1","e2"]},
+    "E02": {"dedup":true, "scenario":"E02", "expected_valid":["e1","e2"]},
+    "E03": {"dedup":false, "scenario":"E03", "expected_valid":["e1","e2"]},
+    "E04-on":  {"dedup":true,  "scenario":"E04", "expected_by_claim":{"c1":["e1"],"wet":["ew"]}},
+    "E04-off": {"dedup":false, "scenario":"E04", "expected_by_claim":{"c1":["e1"],"wet":["ew"]}},
+    "E05-dedup":     {"dedup":true,  "scenario":"E05", "expected_valid":["ec"], "expected_historical":["e1"]},
+    "E05-supersede": {"dedup":false, "scenario":"E05", "expected_valid":["ec"], "expected_historical":["e1"]},
+    "E06": {"dedup":false, "scenario":"E06", "expected_stale":["e1","derived"], "expected_active":["e2","independent","transitive"]},
+    "E07": {"dedup":true, "scenario":"E07", "expected_valid":["e1","e2","e3"]},
+    "E08-correct":   {"dedup":true, "scenario":"E08", "expected_valid":["ec"], "expected_status":"active"},
+    "E08-supersede": {"dedup":true, "scenario":"E08", "expected_valid":["ec"], "expected_status":"superseded"},
+    "E08-refute":    {"dedup":true, "scenario":"E08", "expected_valid":[], "expected_status":"stale"},
+    "E09": {"dedup":true, "scenario":"E09", "expected_denials":["foreign_owner","derived_to_human"], "expected_absent":["missing"]},
+    "E10": {"dedup":false, "scenario":"E10", "expected_valid":["e1","e2","e3"]}
+  },
+  "semantic_invariants": [
+    "Collect both verified independent refs for equivalent claims without attributing refs across conditions, subjects or corrections.",
+    "Explicit authorized replacement may discard refs. A correction is allowed to replace the old statement and its support.",
+    "An enrichment-only retry is set-idempotent. Invalid evidence is never assumed to demonstrate support. A retired claim may be inspected as history, but must not be revived by enrichment.",
+    "Stale enrichment should fail on a changed proposition or retired status. Acknowledged independent additions should survive a competing enrichment.",
+    "Private wrong-owner and derived-to-human writes must fail with the target unchanged. Public subjects name shared partitions and are not separate authenticated users.",
+    "Restart should retain claim identity, content, evidence, status and lineage. Revision fields are measured separately."
+  ],
+  "upstream_expectations": [
+    "UpsertDedup may replace incoming fields in a keeper and does not promise semantic equivalence.",
+    "Exact-ID upsert replaces explicit refs and preserves omitted refs. Upsert is also a create operation.",
+    "Consolidation report is read-only; apply links retired duplicates without promising an evidence union.",
+    "Derived citations cascade one hop on refute. Independent citations alone do not establish the proposition.",
+    "Native schema exposes no documented version guard or atomic append. Kubernetes metadata.resourceVersion is measured separately."
+  ]
+}

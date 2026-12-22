@@ -1,0 +1,153 @@
+Usage of ./xray:
+  -access-admins string
+    	Comma-separated principals, in the same forms as --access-users except google:*@<domain>, granted the admin interface (MCP token, voice writes); they may also sign in
+  -access-users string
+    	Comma-separated principals that may sign in, with any provider: google:<address> (in --google-domain), google:*@<domain> (every account of --google-domain), github:<numeric user id>, azure:<Entra object id>. With this or --access-admins set, only listed principals sign in; with neither, anyone the provider admits
+  -allow-any-user
+    	Let any GitHub account (no --github-org), any Entra account (no --azure-tenant-id) or any Google account (no --google-domain) sign in. Without it the server refuses to start with a provider and no restriction
+  -azure-client-id string
+    	Azure AD OAuth app client ID
+  -azure-client-secret string
+    	Azure AD OAuth app client secret
+  -azure-tenant-id string
+    	Azure AD tenant ID
+  -dev
+    	Dev mode: disable auth requirement and allow all CORS origins
+  -embedding-dims int
+    	Reduced output dimensionality (Vertex AI native, or gateway via OpenAI "dimensions" param for MRL models; 0 = model default) (default 128)
+  -embedding-endpoint string
+    	OpenAI-compatible embedding endpoint (enables semantic memory); credentials: env EMBEDDING_API_KEY (sent as a Bearer token) and EMBEDDING_HEADERS (name=value,…)
+  -embedding-max-input-chars int
+    	Hard cap on embed input length in chars before the API call (0 = default 8000, ~2000 tokens). Set below the model's token window × ~4 for small-context gateway/sidecar models; bytes per token vary with the text, so this is a bound, and --embedding-max-input-tokens is the fit.
+  -embedding-max-input-tokens int
+    	The gateway model's input window in tokens (0 = unknown); an input over it is cut to the longest prefix that fits, counted by the endpoint's own tokenizer (llama.cpp POST /tokenize). nomic-embed-text-v2-moe reads 512.
+  -embedding-model string
+    	Embedding model name (default "gemini-embedding-001")
+  -episodic-ttl duration
+    	Max age of an episodic session memory before it is forgotten — dropped from get_recent_memory and deleted by the reaper (0 = never forget). See ADR-020 (default 168h0m0s)
+  -gcp-location string
+    	GCP location for Vertex AI embeddings (and for voice, unless --voice-location is set) (default "europe-west4")
+  -gcp-project string
+    	GCP project for Vertex AI embeddings (alternative to --embedding-endpoint)
+  -gemini-api-key string
+    	Google AI API key for Gemini Live voice (alternative to --gcp-project)
+  -github-client-id string
+    	GitHub OAuth App client ID
+  -github-client-secret string
+    	GitHub OAuth App client secret
+  -github-org string
+    	Required GitHub org for access
+  -github-team string
+    	Optional GitHub team slug within org
+  -google-client-id string
+    	Google OAuth client ID
+  -google-client-secret string
+    	Google OAuth client secret
+  -google-domain string
+    	Required Google Workspace domain (the ID token's hd claim) for access
+  -headroom-content-limit int
+    	Max chars per search-result item content after markdown-noise stripping; bounds LLM context cost (0 = disabled; CR maxItemContentChars overrides). See ADR-038
+  -http-address string
+    	HTTP server listen address (default ":8080")
+  -kubeconfig string
+    	Paths to a kubeconfig. Only required if out-of-cluster.
+  -leader-elect
+    	Elect one replica, with a Kubernetes Lease, to do the work that must run once: the sweeps that delete expired memory and the cell writes a reconcile makes back. Every replica serves requests either way. Set it when running more than one replica (needs the leases permission, ADR-068); with one replica it changes nothing
+  -leader-lease-name string
+    	Name of the Lease --leader-elect campaigns for, in --namespace (default "xray-leader")
+  -log-level string
+    	Log level (trace, debug, info, warn, error) (default "info")
+  -max-concurrent-voice int
+    	Cap on simultaneous voice sessions across all users (0 = unlimited) (default 20)
+  -max-request-bytes int
+    	Max request body size in bytes for non-WebSocket endpoints (0 = unlimited) (default 1048576)
+  -mcp-address string
+    	MCP server listen address (empty to disable) (default ":8083")
+  -mcp-list-memory-max-limit int
+    	Hard ceiling on list_memory's limit param, regardless of what the MCP caller requests. See ADR-051 (default 20)
+  -mcp-member-access
+    	With --mcp-oauth, let a signed-in non-admin use MCP: read shared memory and keep their own private notes (ADR 067)
+  -mcp-oauth
+    	Enable the co-located OAuth 2.1 authorization server for MCP (RFC 9728 discovery + /authorize + /token, mounted on the main server)
+  -mcp-recent-memory-max-limit int
+    	Hard ceiling on recent_memory's limit param, regardless of what the MCP caller requests. See ADR-051 (default 20)
+  -mcp-resource-url string
+    	MCP resource URL advertised in OAuth metadata (default: <public-url>/mcp)
+  -mcp-search-memory-max-limit int
+    	Hard ceiling on search_memory's limit param, regardless of what the MCP caller requests. See ADR-051 (default 10)
+  -mcp-static-client-id string
+    	Client ID of a pre-registered public MCP client (one that posts the code to its own https callback), with --mcp-oauth
+  -mcp-static-client-redirect-uris string
+    	Comma-separated redirect URIs of --mcp-static-client-id, matched exactly
+  -mcp-token-secret string
+    	k8s Secret name containing MCP Bearer token (key: token)
+  -mcp-token-ttl duration
+    	Lifetime of issued MCP access tokens (default 15m0s)
+  -memory-write-dedup
+    	Land an upsert that restates a stable_fact, operational_pattern, watch_item or hypothesis on the cell it repeats instead of minting a second one (default true)
+  -mental-maps-dir string
+    	Directory of *.graph.gob.gz mental maps (code, service, or other graphs) to serve as NATIVE voice tools (search_graph etc.; ADR-045; empty = off). Requires --embedding-endpoint; --embedding-dims/--embedding-max-input-chars/--embedding-max-input-tokens must match the maps' fingerprint.
+  -mental-maps-route-fanout int
+    	Number of maps a semantic (no explicit map) graph search consults (default 1)
+  -mental-maps-snapshot-key xray graph keygen
+    	age identity file (from xray graph keygen) that opens encrypted snapshots in --mental-maps-dir; a map read encrypted stays encrypted when flushed. Default $XRAY_SNAPSHOT_KEY
+  -mental-maps-ttl-min int
+    	Evict a map's in-memory graph after this many idle MINUTES (0 = never; reloads from the .gob on next use)
+  -mesh-address string
+    	Listen address of the replica mesh (with --mesh-tls-dir) (default ":8085")
+  -mesh-port int
+    	Port the other replicas listen on, for dialing the addresses --mesh-service resolves to (default 8085)
+  -mesh-service string
+    	DNS name of the headless Service over the replicas, e.g. xray-mesh.<namespace>.svc (with --mesh-tls-dir)
+  -mesh-tls-dir string
+    	Directory holding ca.crt, tls.crt and tls.key: turns on the replica mesh, over which replicas share their counters, daily token spend, logins, OAuth client registrations and authorization codes (ADR-068). Empty = each replica counts alone
+  -metrics-address string
+    	Prometheus /metrics listen address (empty to disable) (default ":9090")
+  -namespace string
+    	Kubernetes namespace (default "xray")
+  -otel-endpoint string
+    	OTLP gRPC endpoint for tracing (empty = disabled)
+  -otel-project string
+    	openinference.project.name attribute sent with every span
+  -otel-service-name string
+    	service.name attribute sent with every span; give each instance its own to tell them apart (default "xray")
+  -otel-token-secret string
+    	k8s Secret name containing the bearer token for the OTLP endpoint (key: token)
+  -public-url string
+    	Externally reachable base URL for OAuth callbacks (e.g. https://xray.example.com)
+  -registry-pull-secret string
+    	k8s dockerconfigjson Secret (in --namespace) with the registry credentials for pulling a mental_map cell's graphRef artifact; empty = the process's docker config (anonymous in a pod)
+  -retention-sweep-interval duration
+    	How often the general retention sweep runs, hard-deleting memory items past their StaleAfter deadline (0 = disabled). Durable/config kinds (system_configuration, system_identity, policy, mental_map/map-carrying cells) and episodic memories (owned by --episodic-ttl instead) are exempt regardless of StaleAfter; an item with no StaleAfter set never expires. (default 1h0m0s)
+  -search-lexical-shortcircuit
+    	Let a full-coverage keyword hit short-circuit Search and skip semantic retrieval (previous behaviour); default false always fuses keyword and semantic results by RRF
+  -search-recall-shaping
+    	Collapse near-duplicate facts in Search results and re-rank by state (an active watch_item first, a mild recency decay); false returns the fused order unchanged (default true)
+  -semantic-score-gap float
+    	Semantic relevance cutoff: drop results more than this absolute cosine gap below the top hit (0, the default, disables the cutoff; 0.02 was the previous default)
+  -trusted-proxy-hops int
+    	Number of trusted reverse proxies in front of the server (e.g. 1 for a single ingress/LB that appends the client IP). Controls how X-Forwarded-For is read for rate-limit keying: only this many entries from the right are trusted; 0 (default) ignores XFF and keys on the TCP peer address, which cannot be spoofed.
+  -ui
+    	Serve the embedded web UI at / (when this binary was built with one) (default true)
+  -ui-callback-origins string
+    	Comma-separated origins a login may hand the session token to via ?ui=<origin>, for a UI served from a DIFFERENT host than this server (e.g. https://ui.example.com,http://localhost:8080). Empty (default) disables the hand-off: logins always land on this server's own "/" and authenticate by cookie. Each entry is matched as an exact scheme+host+port; anything unlisted is ignored, so this can never become an open redirect for a freshly minted token.
+  -user-daily-audio-token-limit int
+    	Max Gemini Live AUDIO tokens (audio-in + audio-out) an authenticated user may spend per UTC day (0 = unlimited; CR maxUserDailyAudioTokens overrides). Audio is ~all of voice cost and equals the Live Audio billing SKUs. See ADR-042 (default 500000)
+  -voice-affective-dialog
+    	Enable Gemini Live affective dialog: model detects emotional tone and adapts responses (native-audio only)
+  -voice-context-target-tokens int
+    	Size the context window is cut to when compression runs, below --voice-context-trigger-tokens (0 = the server's default, half the trigger; CR contextTargetTokens overrides). See ADR-039
+  -voice-context-trigger-tokens int
+    	Gemini Live sliding-window context compression: once a voice session's context passes this many tokens the oldest turns are dropped (5000-128000; 0 = off; CR contextTriggerTokens overrides). See ADR-039
+  -voice-location string
+    	GCP location for Gemini Live voice on Vertex AI (default: --gcp-location). gemini-3.8-live is served only on the multi-regions eu and us
+  -voice-max-output-tokens int
+    	Per-turn Gemini Live output token cap so a runaway/adversarial turn fails fast instead of draining the daily quota (0 = unlimited). See AUDIT F-6 (default 8192)
+  -voice-model string
+    	Gemini Live model name (baseline; CR system_configuration.voiceModel overrides per session) (default "gemini-3.8-live")
+  -voice-name string
+    	Gemini prebuilt voice name (default "Kore")
+  -voice-proactive-audio
+    	Enable Gemini Live proactive audio: model may stay silent on out-of-context/background speech (native-audio only)
+  -voice-session-resumption
+    	Resume the Gemini Live session with its latest resumption handle on a GoAway or a dropped connection, keeping the browser connected (CR sessionResumption overrides). See ADR-039

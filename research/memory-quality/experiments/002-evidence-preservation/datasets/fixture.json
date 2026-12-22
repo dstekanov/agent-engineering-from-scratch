@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "fictional_system": "Aster Quay parcel diverter, controller software 4.2",
+  "subjects": {"main": "aster-quay", "other": "lumen-quay", "owner": "fictional-owner", "other_owner": "fictional-peer"},
+  "claims": {
+    "c1": {"title":"Aster Quay controller 4.2 diverter dwell", "content":"Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.", "condition":"Aster Quay controller 4.2 dry mode before correction", "support":["e1","e2","e3"]},
+    "c2": {"title":"Aster Quay controller 4.2 diverter timing", "content":"In dry mode on controller 4.2, the Aster Quay parcel diverter dwell is 17 milliseconds.", "condition":"Aster Quay controller 4.2 dry mode before correction", "support":["e1","e2","e3"]},
+    "wet": {"title":"Aster Quay controller 4.2 diverter dwell", "content":"Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.", "condition":"Aster Quay controller 4.2 wet mode", "support":["ew"]},
+    "corrected": {"title":"Aster Quay controller 4.2 diverter dwell", "content":"Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.", "condition":"Aster Quay controller 4.2 dry mode after correction", "support":["ec"]},
+    "derived": {"title":"Aster dry-cycle planning note", "content":"The dry-cycle schedule assumes the earlier 17 millisecond measurement.", "condition":"Depends on e1 and separately cites e2", "support":["e1","e2"]},
+    "transitive": {"title":"Aster morning parcel estimate", "content":"The morning throughput estimate is derived from the dry-cycle plan.", "condition":"Depends on derived", "support":["derived"]},
+    "independent": {"title":"Aster independent observation", "content":"An independent calibration station reports a 17 millisecond measurement.", "condition":"Cites e2 only", "support":["e2"]},
+    "other": {"title":"Aster Quay controller 4.2 diverter dwell", "content":"Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.", "condition":"Different X-Ray subject and separate source partition", "support":["eo"]},
+    "private": {"title":"Private dry calibration note", "content":"Private record of the 17 millisecond dry calibration.", "condition":"Owner-scoped work note", "support":["e1","e2"]},
+    "human": {"title":"Human-reviewed dwell record", "content":"Human-reviewed record of the earlier 17 millisecond dry calibration.", "condition":"Human origin seeded through the cluster admin CR path", "support":["e1","e2"]}
+  },
+  "sources": {
+    "e1": {"title":"Bench timer worksheet", "content":"Aster Quay dry 4.2 bench timer logged 17 milliseconds before the correction.", "producer":"bench timer"},
+    "e2": {"title":"Independent optical trace", "content":"A separate optical station recorded the Aster Quay dry 4.2 17 millisecond dwell before the correction.", "producer":"optical station"},
+    "e3": {"title":"Controller event recorder", "content":"The Aster Quay dry 4.2 event recorder measured 17 milliseconds before the correction.", "producer":"event recorder"},
+    "ew": {"title":"Wet-mode acceptance sheet", "content":"Aster Quay wet 4.2 soak acceptance measured 27 milliseconds.", "producer":"soak stand"},
+    "ec": {"title":"Calibration correction record", "content":"The correction rejects the earlier bench worksheet as a current calibration. Aster Quay dry 4.2 now measures 19 milliseconds.", "producer":"calibration team"},
+    "eo": {"title":"Separate subject worksheet", "content":"The Lumen research partition has its own independent 17 millisecond observation.", "producer":"Lumen stand"}
+  }
+}

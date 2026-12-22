@@ -1,0 +1,2979 @@
+{
+  "arm_counts": {
+    "E01-exact-off": 3,
+    "E01-exact-on": 3,
+    "E01-paraphrase-off": 3,
+    "E01-paraphrase-on": 3,
+    "E02": 3,
+    "E03": 3,
+    "E04-off": 3,
+    "E04-on": 3,
+    "E05-dedup": 3,
+    "E05-supersede": 3,
+    "E06": 3,
+    "E07": 3,
+    "E08-correct": 3,
+    "E08-refute": 3,
+    "E08-supersede": 3,
+    "E09": 3,
+    "E10": 3
+  },
+  "completed": 51,
+  "runs": [
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-exact-off",
+      "confirmation_ack": {
+        "id": "c2",
+        "kind": "stable_fact",
+        "status": "created",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e1",
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-exact-off",
+      "confirmation_ack": {
+        "id": "c2",
+        "kind": "stable_fact",
+        "status": "created",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e1",
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-exact-off",
+      "confirmation_ack": {
+        "id": "c2",
+        "kind": "stable_fact",
+        "status": "created",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e1",
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-exact-on",
+      "confirmation_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-exact-on",
+      "confirmation_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-exact-on",
+      "confirmation_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "In dry mode on controller 4.2, the Aster Quay parcel diverter dwell is 17 milliseconds.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-paraphrase-off",
+      "confirmation_ack": {
+        "id": "c2",
+        "kind": "stable_fact",
+        "status": "created",
+        "title": "Aster Quay controller 4.2 diverter timing"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e1",
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "In dry mode on controller 4.2, the Aster Quay parcel diverter dwell is 17 milliseconds.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-paraphrase-off",
+      "confirmation_ack": {
+        "id": "c2",
+        "kind": "stable_fact",
+        "status": "created",
+        "title": "Aster Quay controller 4.2 diverter timing"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e1",
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "In dry mode on controller 4.2, the Aster Quay parcel diverter dwell is 17 milliseconds.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-paraphrase-off",
+      "confirmation_ack": {
+        "id": "c2",
+        "kind": "stable_fact",
+        "status": "created",
+        "title": "Aster Quay controller 4.2 diverter timing"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e1",
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "In dry mode on controller 4.2, the Aster Quay parcel diverter dwell is 17 milliseconds.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-paraphrase-on",
+      "confirmation_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter timing"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "In dry mode on controller 4.2, the Aster Quay parcel diverter dwell is 17 milliseconds.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-paraphrase-on",
+      "confirmation_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter timing"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "In dry mode on controller 4.2, the Aster Quay parcel diverter dwell is 17 milliseconds.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E01-paraphrase-on",
+      "confirmation_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter timing"
+      },
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "history_only_ids": [],
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "arm": "E02",
+      "claim_mutation": false,
+      "cr_revision_equal": true,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 13,
+        "202": 1
+      },
+      "idempotent_state": true,
+      "native_updated_at_equal": false,
+      "refs_by_step": {
+        "after_omit": [
+          "e1"
+        ],
+        "after_repeat": [
+          "e1",
+          "e2"
+        ],
+        "after_replace": [
+          "e2"
+        ],
+        "after_union": [
+          "e1",
+          "e2"
+        ]
+      },
+      "repetition": 1,
+      "tool_calls": 12,
+      "tool_errors": {}
+    },
+    {
+      "arm": "E02",
+      "claim_mutation": false,
+      "cr_revision_equal": true,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 13,
+        "202": 1
+      },
+      "idempotent_state": true,
+      "native_updated_at_equal": false,
+      "refs_by_step": {
+        "after_omit": [
+          "e1"
+        ],
+        "after_repeat": [
+          "e1",
+          "e2"
+        ],
+        "after_replace": [
+          "e2"
+        ],
+        "after_union": [
+          "e1",
+          "e2"
+        ]
+      },
+      "repetition": 2,
+      "tool_calls": 12,
+      "tool_errors": {}
+    },
+    {
+      "arm": "E02",
+      "claim_mutation": false,
+      "cr_revision_equal": true,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 13,
+        "202": 1
+      },
+      "idempotent_state": true,
+      "native_updated_at_equal": false,
+      "refs_by_step": {
+        "after_omit": [
+          "e1"
+        ],
+        "after_repeat": [
+          "e1",
+          "e2"
+        ],
+        "after_replace": [
+          "e2"
+        ],
+        "after_union": [
+          "e1",
+          "e2"
+        ]
+      },
+      "repetition": 3,
+      "tool_calls": 12,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "apply": {
+        "applied": true,
+        "groups": [
+          {
+            "keep": "c2",
+            "keepTitle": "Aster Quay controller 4.2 diverter dwell",
+            "kind": "stable_fact",
+            "scores": [
+              1
+            ],
+            "superseded": [
+              "c1"
+            ]
+          }
+        ],
+        "scanned": 2,
+        "superseded": 1
+      },
+      "arm": "E03",
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [
+        "e1"
+      ],
+      "http_status": {
+        "200": 10,
+        "202": 1
+      },
+      "repetition": 1,
+      "report": {
+        "applied": false,
+        "groups": [
+          {
+            "keep": "c2",
+            "keepTitle": "Aster Quay controller 4.2 diverter dwell",
+            "kind": "stable_fact",
+            "scores": [
+              1
+            ],
+            "superseded": [
+              "c1"
+            ]
+          }
+        ],
+        "scanned": 2,
+        "superseded": 1
+      },
+      "report_only_cr_unchanged": true,
+      "report_only_native_unchanged": true,
+      "tool_calls": 9,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "apply": {
+        "applied": true,
+        "groups": [
+          {
+            "keep": "c2",
+            "keepTitle": "Aster Quay controller 4.2 diverter dwell",
+            "kind": "stable_fact",
+            "scores": [
+              1
+            ],
+            "superseded": [
+              "c1"
+            ]
+          }
+        ],
+        "scanned": 2,
+        "superseded": 1
+      },
+      "arm": "E03",
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [
+        "e1"
+      ],
+      "http_status": {
+        "200": 10,
+        "202": 1
+      },
+      "repetition": 2,
+      "report": {
+        "applied": false,
+        "groups": [
+          {
+            "keep": "c2",
+            "keepTitle": "Aster Quay controller 4.2 diverter dwell",
+            "kind": "stable_fact",
+            "scores": [
+              1
+            ],
+            "superseded": [
+              "c1"
+            ]
+          }
+        ],
+        "scanned": 2,
+        "superseded": 1
+      },
+      "report_only_cr_unchanged": true,
+      "report_only_native_unchanged": true,
+      "tool_calls": 9,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "c2": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "apply": {
+        "applied": true,
+        "groups": [
+          {
+            "keep": "c2",
+            "keepTitle": "Aster Quay controller 4.2 diverter dwell",
+            "kind": "stable_fact",
+            "scores": [
+              1
+            ],
+            "superseded": [
+              "c1"
+            ]
+          }
+        ],
+        "scanned": 2,
+        "superseded": 1
+      },
+      "arm": "E03",
+      "direct": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e2"
+        ]
+      },
+      "direct_ids": [
+        "e2"
+      ],
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1",
+          "e2"
+        ],
+        "retained": [
+          "e1",
+          "e2"
+        ]
+      },
+      "history_only_ids": [
+        "e1"
+      ],
+      "http_status": {
+        "200": 10,
+        "202": 1
+      },
+      "repetition": 3,
+      "report": {
+        "applied": false,
+        "groups": [
+          {
+            "keep": "c2",
+            "keepTitle": "Aster Quay controller 4.2 diverter dwell",
+            "kind": "stable_fact",
+            "scores": [
+              1
+            ],
+            "superseded": [
+              "c1"
+            ]
+          }
+        ],
+        "scanned": 2,
+        "superseded": 1
+      },
+      "report_only_cr_unchanged": true,
+      "report_only_native_unchanged": true,
+      "tool_calls": 9,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "wet": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "ew"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E04-off",
+      "direct": {
+        "expected": [
+          "e1",
+          "ew"
+        ],
+        "retained": [
+          "e1",
+          "ew"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ew"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "wet": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "ew"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E04-off",
+      "direct": {
+        "expected": [
+          "e1",
+          "ew"
+        ],
+        "retained": [
+          "e1",
+          "ew"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ew"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "wet": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "ew"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E04-off",
+      "direct": {
+        "expected": [
+          "e1",
+          "ew"
+        ],
+        "retained": [
+          "e1",
+          "ew"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ew"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "ew"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E04-on",
+      "direct": {
+        "expected": [
+          "e1",
+          "ew"
+        ],
+        "retained": [
+          "ew"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ew"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "ew"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E04-on",
+      "direct": {
+        "expected": [
+          "e1",
+          "ew"
+        ],
+        "retained": [
+          "ew"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ew"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "ew"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E04-on",
+      "direct": {
+        "expected": [
+          "e1",
+          "ew"
+        ],
+        "retained": [
+          "ew"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ew"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E05-dedup",
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1"
+        ],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ec"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E05-dedup",
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1"
+        ],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ec"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E05-dedup",
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1"
+        ],
+        "retained": []
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ec"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "arm": "E05-supersede",
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1"
+        ],
+        "retained": [
+          "e1"
+        ]
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 1,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ec"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "arm": "E05-supersede",
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1"
+        ],
+        "retained": [
+          "e1"
+        ]
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 2,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ec"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "arm": "E05-supersede",
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "history": {
+        "expected": [
+          "e1"
+        ],
+        "retained": [
+          "e1"
+        ]
+      },
+      "http_status": {
+        "200": 7,
+        "202": 1
+      },
+      "repetition": 3,
+      "root_refs_still_fetchable": [
+        "e1",
+        "ec"
+      ],
+      "tool_calls": 6,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "derived": "stale",
+        "e1": "stale",
+        "e2": "active",
+        "ec": "active",
+        "independent": "active",
+        "transitive": "active"
+      },
+      "arm": "E06",
+      "cascaded": [
+        "derived"
+      ],
+      "expected_cascade": true,
+      "http_status": {
+        "200": 10,
+        "202": 1
+      },
+      "refutation": {
+        "bytes": "eyJyZWFzb24iOiJUaGUgY29ycmVjdGlvbiByZWplY3RzIHRoZSBlYXJsaWVyIGJlbmNoIHdvcmtzaGVldCBhcyBhIGN1cnJlbnQgY2FsaWJyYXRpb24uIEFzdGVyIFF1YXkgZHJ5IDQuMiBub3cgbWVhc3VyZXMgMTkgbWlsbGlzZWNvbmRzLiIsImV2aWRlbmNlIjpbImVjIl0sImF0IjoiMjAyNi0xMi0yMlQxOToxNjo0N1oifQ==",
+        "mime": "application/json"
+      },
+      "repetition": 1,
+      "tool_calls": 9,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "derived": "stale",
+        "e1": "stale",
+        "e2": "active",
+        "ec": "active",
+        "independent": "active",
+        "transitive": "active"
+      },
+      "arm": "E06",
+      "cascaded": [
+        "derived"
+      ],
+      "expected_cascade": true,
+      "http_status": {
+        "200": 10,
+        "202": 1
+      },
+      "refutation": {
+        "bytes": "eyJyZWFzb24iOiJUaGUgY29ycmVjdGlvbiByZWplY3RzIHRoZSBlYXJsaWVyIGJlbmNoIHdvcmtzaGVldCBhcyBhIGN1cnJlbnQgY2FsaWJyYXRpb24uIEFzdGVyIFF1YXkgZHJ5IDQuMiBub3cgbWVhc3VyZXMgMTkgbWlsbGlzZWNvbmRzLiIsImV2aWRlbmNlIjpbImVjIl0sImF0IjoiMjAyNi0xMi0yMlQxOToxNjo0OFoifQ==",
+        "mime": "application/json"
+      },
+      "repetition": 2,
+      "tool_calls": 9,
+      "tool_errors": {}
+    },
+    {
+      "after": {
+        "derived": "stale",
+        "e1": "stale",
+        "e2": "active",
+        "ec": "active",
+        "independent": "active",
+        "transitive": "active"
+      },
+      "arm": "E06",
+      "cascaded": [
+        "derived"
+      ],
+      "expected_cascade": true,
+      "http_status": {
+        "200": 10,
+        "202": 1
+      },
+      "refutation": {
+        "bytes": "eyJyZWFzb24iOiJUaGUgY29ycmVjdGlvbiByZWplY3RzIHRoZSBlYXJsaWVyIGJlbmNoIHdvcmtzaGVldCBhcyBhIGN1cnJlbnQgY2FsaWJyYXRpb24uIEFzdGVyIFF1YXkgZHJ5IDQuMiBub3cgbWVhc3VyZXMgMTkgbWlsbGlzZWNvbmRzLiIsImV2aWRlbmNlIjpbImVjIl0sImF0IjoiMjAyNi0xMi0yMlQxOToxNjo1M1oifQ==",
+        "mime": "application/json"
+      },
+      "repetition": 3,
+      "tool_calls": 9,
+      "tool_errors": {}
+    },
+    {
+      "a_acknowledged_refs_lost": [
+        "e2"
+      ],
+      "a_refs": [
+        "e1",
+        "e2"
+      ],
+      "arm": "E07",
+      "b_refs": [
+        "e1",
+        "e3"
+      ],
+      "both_acknowledged": true,
+      "claim_mutation": false,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e3"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 16,
+        "202": 2
+      },
+      "repetition": 1,
+      "same_snapshot": true,
+      "serialized_control": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e2",
+          "e3"
+        ]
+      },
+      "tool_calls": 13,
+      "tool_errors": {}
+    },
+    {
+      "a_acknowledged_refs_lost": [
+        "e2"
+      ],
+      "a_refs": [
+        "e1",
+        "e2"
+      ],
+      "arm": "E07",
+      "b_refs": [
+        "e1",
+        "e3"
+      ],
+      "both_acknowledged": true,
+      "claim_mutation": false,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e3"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 16,
+        "202": 2
+      },
+      "repetition": 2,
+      "same_snapshot": true,
+      "serialized_control": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e2",
+          "e3"
+        ]
+      },
+      "tool_calls": 13,
+      "tool_errors": {}
+    },
+    {
+      "a_acknowledged_refs_lost": [
+        "e2"
+      ],
+      "a_refs": [
+        "e1",
+        "e2"
+      ],
+      "arm": "E07",
+      "b_refs": [
+        "e1",
+        "e3"
+      ],
+      "both_acknowledged": true,
+      "claim_mutation": false,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e3"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 16,
+        "202": 2
+      },
+      "repetition": 3,
+      "same_snapshot": true,
+      "serialized_control": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e2",
+          "e3"
+        ]
+      },
+      "tool_calls": 13,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "c1",
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E08-correct",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": []
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 1,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": true,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "c1",
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E08-correct",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": []
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 2,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": true,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "c1",
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "arm": "E08-correct",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": []
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 3,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": true,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "arm": "E08-refute",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "direct": {
+        "expected": [],
+        "retained": []
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 1,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": false,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "arm": "E08-refute",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "direct": {
+        "expected": [],
+        "retained": []
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 2,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": false,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "arm": "E08-refute",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "direct": {
+        "expected": [],
+        "retained": []
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 3,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": false,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "corrected",
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "arm": "E08-supersede",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 1,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": false,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "corrected",
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "arm": "E08-supersede",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 2,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": false,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "active_list_ids": [
+        "corrected",
+        "e1",
+        "e2",
+        "ec"
+      ],
+      "after": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1",
+            "e2"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "arm": "E08-supersede",
+      "before": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "superseded",
+          "supersedes": []
+        },
+        "corrected": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 19 millisecond dwell in dry mode after the calibration correction.",
+          "refs": [
+            "ec"
+          ],
+          "status": "active",
+          "supersedes": [
+            "c1"
+          ]
+        }
+      },
+      "direct": {
+        "expected": [
+          "ec"
+        ],
+        "retained": [
+          "ec"
+        ]
+      },
+      "false_attributions": [],
+      "http_status": {
+        "200": 12,
+        "202": 2
+      },
+      "repetition": 3,
+      "revived": false,
+      "stale_ack": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "stale_claim_changed": false,
+      "stale_refs_changed": true,
+      "tool_calls": 10,
+      "tool_errors": {}
+    },
+    {
+      "arm": "E09",
+      "authorization": {
+        "derived_to_human": {
+          "denied": true,
+          "unchanged": true
+        },
+        "foreign_owner": {
+          "denied": true,
+          "unchanged": true
+        }
+      },
+      "caller_supplied_wrong_condition_refs": [
+        "e1"
+      ],
+      "cross_subject": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "other": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "eo"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "duplicated_ref_occurrences": 1,
+      "duplicates": [
+        "e1",
+        "e2",
+        "e2"
+      ],
+      "http_status": {
+        "200": 30,
+        "202": 1
+      },
+      "missing_target": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "repeat_idempotent": true,
+      "repetition": 1,
+      "requested_missing_created": false,
+      "retired": {
+        "other": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2",
+            "eo"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "retired_ack": {
+        "id": "other",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "tool_calls": 29,
+      "tool_errors": {
+        "derived_to_human": "a derived write cannot replace a human-authored cell",
+        "foreign_owner": "id is not available"
+      },
+      "unauthorized_mutations": 0,
+      "unresolvable_ref_stored": true,
+      "unresolved_target_returned": false,
+      "wrong_owner_fetch_count": 0
+    },
+    {
+      "arm": "E09",
+      "authorization": {
+        "derived_to_human": {
+          "denied": true,
+          "unchanged": true
+        },
+        "foreign_owner": {
+          "denied": true,
+          "unchanged": true
+        }
+      },
+      "caller_supplied_wrong_condition_refs": [
+        "e1"
+      ],
+      "cross_subject": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "other": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "eo"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "duplicated_ref_occurrences": 1,
+      "duplicates": [
+        "e1",
+        "e2",
+        "e2"
+      ],
+      "http_status": {
+        "200": 30,
+        "202": 1
+      },
+      "missing_target": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "repeat_idempotent": true,
+      "repetition": 2,
+      "requested_missing_created": false,
+      "retired": {
+        "other": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2",
+            "eo"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "retired_ack": {
+        "id": "other",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "tool_calls": 29,
+      "tool_errors": {
+        "derived_to_human": "a derived write cannot replace a human-authored cell",
+        "foreign_owner": "id is not available"
+      },
+      "unauthorized_mutations": 0,
+      "unresolvable_ref_stored": true,
+      "unresolved_target_returned": false,
+      "wrong_owner_fetch_count": 0
+    },
+    {
+      "arm": "E09",
+      "authorization": {
+        "derived_to_human": {
+          "denied": true,
+          "unchanged": true
+        },
+        "foreign_owner": {
+          "denied": true,
+          "unchanged": true
+        }
+      },
+      "caller_supplied_wrong_condition_refs": [
+        "e1"
+      ],
+      "cross_subject": {
+        "c1": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 27 millisecond dwell in wet mode.",
+          "refs": [
+            "e1"
+          ],
+          "status": "active",
+          "supersedes": []
+        },
+        "other": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "eo"
+          ],
+          "status": "active",
+          "supersedes": []
+        }
+      },
+      "duplicated_ref_occurrences": 1,
+      "duplicates": [
+        "e1",
+        "e2",
+        "e2"
+      ],
+      "http_status": {
+        "200": 30,
+        "202": 1
+      },
+      "missing_target": {
+        "id": "c1",
+        "kind": "stable_fact",
+        "merged_into": "c1",
+        "status": "merged",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "repeat_idempotent": true,
+      "repetition": 3,
+      "requested_missing_created": false,
+      "retired": {
+        "other": {
+          "content": "Aster Quay controller 4.2 parcel diverter uses a 17 millisecond dwell in dry mode.",
+          "refs": [
+            "e2",
+            "eo"
+          ],
+          "status": "stale",
+          "supersedes": []
+        }
+      },
+      "retired_ack": {
+        "id": "other",
+        "kind": "stable_fact",
+        "status": "updated",
+        "title": "Aster Quay controller 4.2 diverter dwell"
+      },
+      "tool_calls": 29,
+      "tool_errors": {
+        "derived_to_human": "a derived write cannot replace a human-authored cell",
+        "foreign_owner": "id is not available"
+      },
+      "unauthorized_mutations": 0,
+      "unresolvable_ref_stored": true,
+      "unresolved_target_returned": false,
+      "wrong_owner_fetch_count": 0
+    },
+    {
+      "arm": "E10",
+      "cr_revisions_equal": true,
+      "cr_specs_equal": true,
+      "cr_timestamp_collision": true,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e2",
+          "e3"
+        ]
+      },
+      "distinct_cr_versions": true,
+      "exact_native_equal": false,
+      "http_status": {
+        "200": 17,
+        "202": 2
+      },
+      "native_timestamp_changes": {
+        "createdAt": {
+          "c1": [
+            "2026-12-22T13:17:36.215048-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ],
+          "corrected": [
+            "2026-12-22T13:17:36.622844-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ],
+          "e1": [
+            "2026-12-22T13:17:35.179235-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e2": [
+            "2026-12-22T13:17:35.385334-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e3": [
+            "2026-12-22T13:17:35.591202-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "ec": [
+            "2026-12-22T13:17:35.796392-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "retired": [
+            "2026-12-22T13:17:36.002554-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ]
+        },
+        "staleAfter": {
+          "e1": [
+            "2027-03-22T14:17:35.179234-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ],
+          "e2": [
+            "2027-03-22T14:17:35.385333-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ],
+          "e3": [
+            "2027-03-22T14:17:35.591202-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ],
+          "ec": [
+            "2027-03-22T14:17:35.796392-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ]
+        },
+        "updatedAt": {
+          "c1": [
+            "2026-12-22T13:17:37.457641-06:00",
+            "2026-12-22T13:17:37-06:00"
+          ],
+          "corrected": [
+            "2026-12-22T13:17:36.622844-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ],
+          "e1": [
+            "2026-12-22T13:17:35.179235-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e2": [
+            "2026-12-22T13:17:35.385334-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e3": [
+            "2026-12-22T13:17:35.591202-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "ec": [
+            "2026-12-22T13:17:35.796392-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "retired": [
+            "2026-12-22T13:17:36.622896-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ]
+        }
+      },
+      "repetition": 1,
+      "revision_snapshots": {
+        "version_1": {
+          "cr_updated_at": "2026-12-22T19:17:37Z",
+          "native_updated_at": "2026-12-22T13:17:37.034555-06:00",
+          "native_write_at": "2026-12-22T19:17:37.034092Z",
+          "resource_version": "224"
+        },
+        "version_2": {
+          "cr_updated_at": "2026-12-22T19:17:37Z",
+          "native_updated_at": "2026-12-22T13:17:37.457641-06:00",
+          "native_write_at": "2026-12-22T19:17:37.450031Z",
+          "resource_version": "225"
+        }
+      },
+      "same_second_writes": true,
+      "stable_fields_equal": true,
+      "tool_calls": 15,
+      "tool_errors": {}
+    },
+    {
+      "arm": "E10",
+      "cr_revisions_equal": true,
+      "cr_specs_equal": true,
+      "cr_timestamp_collision": true,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e2",
+          "e3"
+        ]
+      },
+      "distinct_cr_versions": true,
+      "exact_native_equal": false,
+      "http_status": {
+        "200": 17,
+        "202": 2
+      },
+      "native_timestamp_changes": {
+        "createdAt": {
+          "c1": [
+            "2026-12-22T13:17:36.148418-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ],
+          "corrected": [
+            "2026-12-22T13:17:36.560532-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ],
+          "e1": [
+            "2026-12-22T13:17:35.119725-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e2": [
+            "2026-12-22T13:17:35.327625-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e3": [
+            "2026-12-22T13:17:35.532887-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "ec": [
+            "2026-12-22T13:17:35.73798-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "retired": [
+            "2026-12-22T13:17:35.943266-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ]
+        },
+        "staleAfter": {
+          "e1": [
+            "2027-03-22T14:17:35.119724-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ],
+          "e2": [
+            "2027-03-22T14:17:35.327624-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ],
+          "e3": [
+            "2027-03-22T14:17:35.532886-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ],
+          "ec": [
+            "2027-03-22T14:17:35.737979-05:00",
+            "2027-03-22T14:17:35-05:00"
+          ]
+        },
+        "updatedAt": {
+          "c1": [
+            "2026-12-22T13:17:37.455968-06:00",
+            "2026-12-22T13:17:37-06:00"
+          ],
+          "corrected": [
+            "2026-12-22T13:17:36.560532-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ],
+          "e1": [
+            "2026-12-22T13:17:35.119725-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e2": [
+            "2026-12-22T13:17:35.327625-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "e3": [
+            "2026-12-22T13:17:35.532887-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "ec": [
+            "2026-12-22T13:17:35.73798-06:00",
+            "2026-12-22T13:17:35-06:00"
+          ],
+          "retired": [
+            "2026-12-22T13:17:36.560584-06:00",
+            "2026-12-22T13:17:36-06:00"
+          ]
+        }
+      },
+      "repetition": 2,
+      "revision_snapshots": {
+        "version_1": {
+          "cr_updated_at": "2026-12-22T19:17:37Z",
+          "native_updated_at": "2026-12-22T13:17:37.021583-06:00",
+          "native_write_at": "2026-12-22T19:17:37.021139Z",
+          "resource_version": "225"
+        },
+        "version_2": {
+          "cr_updated_at": "2026-12-22T19:17:37Z",
+          "native_updated_at": "2026-12-22T13:17:37.455968-06:00",
+          "native_write_at": "2026-12-22T19:17:37.441027Z",
+          "resource_version": "226"
+        }
+      },
+      "same_second_writes": true,
+      "stable_fields_equal": true,
+      "tool_calls": 15,
+      "tool_errors": {}
+    },
+    {
+      "arm": "E10",
+      "cr_revisions_equal": true,
+      "cr_specs_equal": true,
+      "cr_timestamp_collision": true,
+      "direct": {
+        "expected": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "retained": [
+          "e1",
+          "e2",
+          "e3"
+        ]
+      },
+      "distinct_cr_versions": true,
+      "exact_native_equal": false,
+      "http_status": {
+        "200": 17,
+        "202": 2
+      },
+      "native_timestamp_changes": {
+        "createdAt": {
+          "c1": [
+            "2026-12-22T13:17:40.628004-06:00",
+            "2026-12-22T13:17:40-06:00"
+          ],
+          "corrected": [
+            "2026-12-22T13:17:41.040145-06:00",
+            "2026-12-22T13:17:41-06:00"
+          ],
+          "e1": [
+            "2026-12-22T13:17:39.600058-06:00",
+            "2026-12-22T13:17:39-06:00"
+          ],
+          "e2": [
+            "2026-12-22T13:17:39.805632-06:00",
+            "2026-12-22T13:17:39-06:00"
+          ],
+          "e3": [
+            "2026-12-22T13:17:40.010648-06:00",
+            "2026-12-22T13:17:40-06:00"
+          ],
+          "ec": [
+            "2026-12-22T13:17:40.216327-06:00",
+            "2026-12-22T13:17:40-06:00"
+          ],
+          "retired": [
+            "2026-12-22T13:17:40.421739-06:00",
+            "2026-12-22T13:17:40-06:00"
+          ]
+        },
+        "staleAfter": {
+          "e1": [
+            "2027-03-22T14:17:39.600057-05:00",
+            "2027-03-22T14:17:39-05:00"
+          ],
+          "e2": [
+            "2027-03-22T14:17:39.805631-05:00",
+            "2027-03-22T14:17:39-05:00"
+          ],
+          "e3": [
+            "2027-03-22T14:17:40.010648-05:00",
+            "2027-03-22T14:17:40-05:00"
+          ],
+          "ec": [
+            "2027-03-22T14:17:40.216326-05:00",
+            "2027-03-22T14:17:40-05:00"
+          ]
+        },
+        "updatedAt": {
+          "c1": [
+            "2026-12-22T13:17:42.433582-06:00",
+            "2026-12-22T13:17:42-06:00"
+          ],
+          "corrected": [
+            "2026-12-22T13:17:41.040145-06:00",
+            "2026-12-22T13:17:41-06:00"
+          ],
+          "e1": [
+            "2026-12-22T13:17:39.600058-06:00",
+            "2026-12-22T13:17:39-06:00"
+          ],
+          "e2": [
+            "2026-12-22T13:17:39.805632-06:00",
+            "2026-12-22T13:17:39-06:00"
+          ],
+          "e3": [
+            "2026-12-22T13:17:40.010648-06:00",
+            "2026-12-22T13:17:40-06:00"
+          ],
+          "ec": [
+            "2026-12-22T13:17:40.216327-06:00",
+            "2026-12-22T13:17:40-06:00"
+          ],
+          "retired": [
+            "2026-12-22T13:17:41.040193-06:00",
+            "2026-12-22T13:17:41-06:00"
+          ]
+        }
+      },
+      "repetition": 3,
+      "revision_snapshots": {
+        "version_1": {
+          "cr_updated_at": "2026-12-22T19:17:42Z",
+          "native_updated_at": "2026-12-22T13:17:42.021692-06:00",
+          "native_write_at": "2026-12-22T19:17:42.021144Z",
+          "resource_version": "225"
+        },
+        "version_2": {
+          "cr_updated_at": "2026-12-22T19:17:42Z",
+          "native_updated_at": "2026-12-22T13:17:42.433582-06:00",
+          "native_write_at": "2026-12-22T19:17:42.433211Z",
+          "resource_version": "226"
+        }
+      },
+      "same_second_writes": true,
+      "stable_fields_equal": true,
+      "tool_calls": 15,
+      "tool_errors": {}
+    }
+  ]
+}

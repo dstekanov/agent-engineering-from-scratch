@@ -1,0 +1,187 @@
+{
+  "cluster_control": [
+    {
+      "refs_after_retry": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "refs_after_stale": [
+        "e1",
+        "e2"
+      ],
+      "repetition": 1,
+      "stale_conflict": true
+    },
+    {
+      "refs_after_retry": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "refs_after_stale": [
+        "e1",
+        "e2"
+      ],
+      "repetition": 2,
+      "stale_conflict": true
+    },
+    {
+      "refs_after_retry": [
+        "e1",
+        "e2",
+        "e3"
+      ],
+      "refs_after_stale": [
+        "e1",
+        "e2"
+      ],
+      "repetition": 3,
+      "stale_conflict": true
+    }
+  ],
+  "cluster_control_native_totals": {
+    "native_http_posts": 54,
+    "native_tool_calls": 39,
+    "native_tool_denials": 0
+  },
+  "metrics_sha256": "f3893153dbda5997dfeb5d3beff261b5422e17e5ae021019eb06574f404e441d",
+  "per_arm": {
+    "E01-exact-off": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 6,
+      "false_attributions": 0,
+      "history_refs_expected": 6,
+      "history_refs_retained": 6,
+      "repetitions": 3
+    },
+    "E01-exact-on": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 3,
+      "false_attributions": 0,
+      "history_refs_expected": 6,
+      "history_refs_retained": 3,
+      "repetitions": 3
+    },
+    "E01-paraphrase-off": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 6,
+      "false_attributions": 0,
+      "history_refs_expected": 6,
+      "history_refs_retained": 6,
+      "repetitions": 3
+    },
+    "E01-paraphrase-on": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 3,
+      "false_attributions": 0,
+      "history_refs_expected": 6,
+      "history_refs_retained": 3,
+      "repetitions": 3
+    },
+    "E02": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 6,
+      "idempotency_violations": 0,
+      "repetitions": 3,
+      "unexpected_claim_mutations": 0
+    },
+    "E03": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 3,
+      "false_attributions": 0,
+      "history_refs_expected": 6,
+      "history_refs_retained": 6,
+      "repetitions": 3,
+      "report_only_mutated": 0
+    },
+    "E04-off": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 6,
+      "false_attributions": 0,
+      "history_refs_expected": 0,
+      "history_refs_retained": 0,
+      "repetitions": 3
+    },
+    "E04-on": {
+      "direct_refs_expected": 6,
+      "direct_refs_retained": 3,
+      "false_attributions": 0,
+      "history_refs_expected": 0,
+      "history_refs_retained": 0,
+      "repetitions": 3
+    },
+    "E05-dedup": {
+      "direct_refs_expected": 3,
+      "direct_refs_retained": 3,
+      "false_attributions": 0,
+      "history_refs_expected": 3,
+      "history_refs_retained": 0,
+      "repetitions": 3
+    },
+    "E05-supersede": {
+      "direct_refs_expected": 3,
+      "direct_refs_retained": 3,
+      "false_attributions": 0,
+      "history_refs_expected": 3,
+      "history_refs_retained": 3,
+      "repetitions": 3
+    },
+    "E06": {
+      "repetitions": 3
+    },
+    "E07": {
+      "direct_refs_expected": 9,
+      "direct_refs_retained": 6,
+      "repetitions": 3,
+      "schemas_inspected": 3,
+      "serialized_control_refs_expected": 9,
+      "serialized_control_refs_retained": 9,
+      "silent_lost_acknowledged_refs": 3
+    },
+    "E08-correct": {
+      "repetitions": 3,
+      "stale_accepted": 3,
+      "stale_reactivated": 0,
+      "unexpected_claim_mutations": 3
+    },
+    "E08-refute": {
+      "repetitions": 3,
+      "stale_accepted": 3,
+      "stale_reactivated": 0,
+      "unexpected_claim_mutations": 0
+    },
+    "E08-supersede": {
+      "repetitions": 3,
+      "stale_accepted": 3,
+      "stale_reactivated": 0,
+      "unexpected_claim_mutations": 0
+    },
+    "E09": {
+      "caller_supplied_false_attributions": 3,
+      "idempotency_violations": 3,
+      "repetitions": 3,
+      "unauthorized_mutations": 0
+    },
+    "E10": {
+      "cr_revisions_equal": 3,
+      "cr_specs_equal": 3,
+      "cr_timestamp_collision": 3,
+      "createdAt_changed": 21,
+      "direct_refs_expected": 9,
+      "direct_refs_retained": 9,
+      "exact_native_equal": 0,
+      "repetitions": 3,
+      "stable_fields_equal": 3,
+      "staleAfter_changed": 12,
+      "updatedAt_changed": 21
+    }
+  },
+  "runs": 51,
+  "status": "PASS",
+  "totals": {
+    "native_http_posts": 630,
+    "native_tool_calls": 495,
+    "native_tool_denials": 6
+  }
+}

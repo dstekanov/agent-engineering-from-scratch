@@ -6,6 +6,6 @@ As of 2026-12-22.
 
 1. Experiment 001 originals have been imported. The fixture hashes, raw response counts, aggregates and adjusted Q13/Q16 subsets were independently checked. The [artifact inventory](../experiments/001-native-memory-quality/ARTIFACTS.md) records the limits of evidence and the build and reproduction checks.
 2. The original planned matrix remains PARTIAL and the upstream contribution decision remains NO-GO.
-3. [Experiment 002](../experiments/002-evidence-preservation/PLAN.md) is the next contribution-first research execution (OSS-024); original artifact gate satisfied, updated plan and frozen-fixture preflight required. No runtime results yet. Compare equivalent confirmation, replacement and stale read/write enrichment; retain NO-GO if a native safe path exists.
+3. [Experiment 002](../experiments/002-evidence-preservation/RESULTS.md) is COMPLETE. Compare a narrow evidence-only guard with generic conditional exact-ID update for OSS-024. The stock Native test lost an acknowledged ref in 3/3 runs and restored stale content after an in-place correction in 3/3. The separately authorized Kubernetes control rejected stale resource versions in 3/3. The next decision is design scope after reviewing the baseline with the operator.
 
 No upstream publication or paid calls authorized. No assumption that a larger corpus alone solves confounding. This file owns current research priorities; the dated log preserves historical decisions.

@@ -1,0 +1,52 @@
+{
+  "arm": "E08-supersede",
+  "repetition": 2,
+  "started_at": "2026-12-22T19:17:04.196751+00:00",
+  "fixture_sha256": "b2d5a420f58d0d412f8ccd57087292f7193bba1deca4b76e23b8e7710bcce657",
+  "labels_sha256": "1a0e7cba19c06a163c0ac71a78fb6fede482db52df95d6331f05f4b438c750e0",
+  "source_commit": "e4ebc41c3038546d8960fd8a810e82f60b12aaae",
+  "xray_sha256": "087100ccbff6638b257c3d17ebeebceaddc76f8eb21f1736d70fc83e386cca9e",
+  "xray_argv": [
+    "xray",
+    "--dev",
+    "--namespace=xray",
+    "--kubeconfig=.devenv/kubeconfig",
+    "--http-address=127.0.0.1:57724",
+    "--mcp-address=127.0.0.1:57725",
+    "--metrics-address=",
+    "--mcp-token-secret=xray-mcp-token",
+    "--mcp-oauth=false",
+    "--ui=false",
+    "--search-recall-shaping=true",
+    "--memory-write-dedup=true",
+    "--embedding-endpoint=",
+    "--gcp-project=",
+    "--gemini-api-key=",
+    "--mental-maps-dir="
+  ],
+  "envtest_argv": [
+    "devenv"
+  ],
+  "harness_argv": [
+    "oss002",
+    "--arm",
+    "E08-supersede",
+    "--url",
+    "http://127.0.0.1:57725/mcp",
+    "--kubeconfig",
+    ".devenv/kubeconfig",
+    "--fixture",
+    "fixture.json"
+  ],
+  "runtime": "fresh envtest, xray namespace",
+  "phases": [
+    {
+      "name": "main",
+      "trace": "main.jsonl",
+      "exit_code": 0,
+      "sha256": "3003c2d8e0f3652e2885c9c616add160da641c2ee598554ab5eaec14ebf1e7f6"
+    }
+  ],
+  "status": "COMPLETE",
+  "ended_at": "2026-12-22T19:17:11.526187+00:00"
+}
