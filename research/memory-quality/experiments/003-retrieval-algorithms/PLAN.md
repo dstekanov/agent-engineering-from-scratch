@@ -1,6 +1,6 @@
 # Experiment 003 — Retrieval Algorithms Comparison
 
-**Status:** IN PROGRESS — lexical baseline published and readback verified; exact cosine reported and original artifacts pending; ANN arm pending.
+**Status:** IN PROGRESS — lexical baseline published and readback verified; exact cosine and ANN reported; original semantic/ANN artifacts and independent numerical verification pending.
 
 ## Question and decision
 
