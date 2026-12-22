@@ -1,8 +1,8 @@
 # Current priorities
 
-As of 2026-12-21.
+As of 2026-12-22.
 
-**Active parallel learning exercise:** [Experiment 003](../experiments/003-retrieval-algorithms/PLAN.md) — import and review the local BM25 originals, then run exact cosine and HNSW on shared frozen inputs. This does not close or change the evidence obligations for Experiment 001 or authorize Experiment 002.
+**Active parallel learning exercise:** [Experiment 003](../experiments/003-retrieval-algorithms/PLAN.md) — BM25 originals published and readback verified; next run exact cosine, then HNSW on shared frozen inputs. This does not close or change the evidence obligations for Experiment 001 or authorize Experiment 002.
 
 1. Recover the original Experiment 001 local artifacts. Review public-safety, verify file hashes, labels, runtime pins and metric denominator/repetition counts; independently review adjusted Q13/Q16 subsets. Import the existing harness and immutable outputs without rewriting or inventing history. See [artifact inventory](../experiments/001-native-memory-quality/ARTIFACTS.md).
 2. Close the missing evidence or explicitly preserve PARTIAL status. Do not reopen the shaping issue solely on current results.
