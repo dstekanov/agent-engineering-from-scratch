@@ -5,3 +5,5 @@
 - **2026-12-21** — [Session record](sessions/2026-12-21.md): Experiment 003 registered; BM25 baseline reported on ten fictional LinkedIn UI titles and three frozen queries. Arithmetic cross-check agrees; original notebook/raw evidence pending import. Exact cosine and HNSW pending. No production decision or upstream action.
 
 - **2026-12-22** — [Session record](sessions/2026-12-22.md): Experiment 003 BM25 original artifacts published and readback verified; baseline metrics unchanged. Full-title/full-query Nomic embeddings and exact cosine selected as next arm; HNSW to reuse vectors. No semantic run yet; no new contribution candidate.
+
+- **2026-12-22** — Experiment 003 exact cosine reported: Nomic 768-dimensional normalized vectors, Recall@3 1.0, Precision@3 4/9, MRR 1.0 on fixed ten titles/three queries. Missing einops recovered; raw semantic artifacts pending. Next preserve vectors then HNSW; no generalization or upstream action. See [results](experiments/003-retrieval-algorithms/RESULTS.md).
