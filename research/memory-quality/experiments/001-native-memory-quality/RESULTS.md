@@ -1,5 +1,23 @@
 # Experiment 001 — Native Memory Quality
 
+## 2026-12-22 — Captured evidence verified (addendum)
+
+The original report below is preserved as a historical snapshot. [Artifact import and corrections](ARTIFACTS.md) and [reproduction instructions](REPRODUCE.md) were published at [ef7c6523](https://github.com/dstekanov/agent-engineering-from-scratch/commit/ef7c65239ffe103eeede88a5fd2832ed60a88493). The manifest identifies the original run date (2026-12-17) and X-Ray pin `669eddbb8cbec7dfd10c4ca0596bfac861f2f586`. An independent GitHub readback of both raw retrieval JSONL files and frozen labels recalculated 176 numeric fields across all eight saved retrieval metric rows: all matched within 1e-12. All 24 Q12 calls returned no results. A fresh live MCP collection was not performed.
+
+At K=3/5/10 the paired comparison is:
+
+| All-required evidence coverage | Shaping on | Shaping off |
+| --- | ---: | ---: |
+| Completed repeated requests | 45/57 | 54/57 |
+| Completed distinct positive queries (all 3 repeats) | 15/19 | 18/19 |
+| Incomplete query IDs | Q10, Q11, Q16, Q19 | Q10 |
+
+The +15.79 percentage-point difference corresponds to three distinct query scenarios, not nine independent scenarios. Both arms miss required Q10 evidence even at K=10. This supports investigating grounded multi-step retrieval rather than merely increasing K. Q10's missing evidence does not prove that explicit graph context fixes that specific query; the separate graph fixture has different inputs. At K=10 misleading exposure rises from 18/60 to 21/60 when shaping is off, so completeness is not the only objective. A created 50 cells, C updated them after restart: a matched fresh-store or counterbalanced run would be needed for a stronger causal/configuration claim. No recommendation to disable shaping.
+
+**Status:** captured lexical baseline independently checked; original matrix PARTIAL; fresh live reproduction unverified; upstream NO-GO unchanged. Experiment 002 is still proposed. Current research priorities remain in the area index; no new run authorized.
+
+---
+
 Archived 2026-12-20 from the implementation agent's supplied final report. This is an independent engineering research record, not an upstream defect report. Original run date and exact runtime pins are pending the local manifest import.
 
 - **Execution:** reported complete for the lexical subset; original matrix PARTIAL.
