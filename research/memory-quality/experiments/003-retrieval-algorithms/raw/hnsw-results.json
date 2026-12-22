@@ -1,0 +1,77 @@
+{
+  "algorithm": "HNSW",
+  "version": "0.8.0",
+  "space": "cosine",
+  "M": 4,
+  "ef_construction": 40,
+  "ef_search": 10,
+  "random_seed": 42,
+  "num_threads": 1,
+  "embeddings_sha256": "56ecd51d9e5d12eb4e96186d0bcfec80452641f2840199efe8bb811fac97b1dc",
+  "mean_ann_recall_at_3": 1.0,
+  "queries": [
+    {
+      "query_id": "Q01",
+      "ann_recall_at_3": 1.0,
+      "ranking": [
+        {
+          "id": "TC02",
+          "distance": 0.22401058673858643,
+          "similarity": 0.7759894132614136
+        },
+        {
+          "id": "TC01",
+          "distance": 0.3911231756210327,
+          "similarity": 0.6088768243789673
+        },
+        {
+          "id": "TC03",
+          "distance": 0.4144417643547058,
+          "similarity": 0.5855582356452942
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "ann_recall_at_3": 1.0,
+      "ranking": [
+        {
+          "id": "TC06",
+          "distance": 0.3377055525779724,
+          "similarity": 0.6622944474220276
+        },
+        {
+          "id": "TC04",
+          "distance": 0.40679144859313965,
+          "similarity": 0.5932085514068604
+        },
+        {
+          "id": "TC05",
+          "distance": 0.42926132678985596,
+          "similarity": 0.570738673210144
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "ann_recall_at_3": 1.0,
+      "ranking": [
+        {
+          "id": "TC09",
+          "distance": 0.4123532772064209,
+          "similarity": 0.5876467227935791
+        },
+        {
+          "id": "TC08",
+          "distance": 0.4164919853210449,
+          "similarity": 0.5835080146789551
+        },
+        {
+          "id": "TC01",
+          "distance": 0.5275393128395081,
+          "similarity": 0.47246068716049194
+        }
+      ]
+    }
+  ]
+}

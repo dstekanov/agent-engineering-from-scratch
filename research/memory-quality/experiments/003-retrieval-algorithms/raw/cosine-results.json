@@ -1,0 +1,187 @@
+{
+  "algorithm": "exact_cosine",
+  "model": "nomic-ai/nomic-embed-text-v1.5",
+  "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
+  "model_code_module": "transformers_modules.nomic_hyphen_ai.nomic_hyphen_bert_hyphen_2048.7710840340a098cfb869c4f65e87cf2b1b70caca.modeling_hf_nomic_bert",
+  "config_code_module": "transformers_modules.nomic_hyphen_ai.nomic_hyphen_bert_hyphen_2048.7710840340a098cfb869c4f65e87cf2b1b70caca.configuration_hf_nomic_bert",
+  "dimensions": 768,
+  "normalized": true,
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.4.1",
+    "transformers": "4.57.6",
+    "sentence-transformers": "4.1.0",
+    "einops": "0.8.2"
+  },
+  "input_sha256": {
+    "dataset.json": "9380a32ee7d0604284bb1566fa505c94e0fec04fecb6a3953dbab364fc9bf5b7",
+    "queries.json": "4c20fd830f1e2a9de3de703e5e89f56ea6e7100ef48bc37fb563f27c2d09b2f6"
+  },
+  "queries": [
+    {
+      "query_id": "Q01",
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "TC02",
+          "score": 0.7759901881217957
+        },
+        {
+          "rank": 2,
+          "id": "TC01",
+          "score": 0.6088768243789673
+        },
+        {
+          "rank": 3,
+          "id": "TC03",
+          "score": 0.5855581760406494
+        },
+        {
+          "rank": 4,
+          "id": "TC04",
+          "score": 0.5328664183616638
+        },
+        {
+          "rank": 5,
+          "id": "TC06",
+          "score": 0.5066594481468201
+        },
+        {
+          "rank": 6,
+          "id": "TC07",
+          "score": 0.48786038160324097
+        },
+        {
+          "rank": 7,
+          "id": "TC05",
+          "score": 0.4669357240200043
+        },
+        {
+          "rank": 8,
+          "id": "TC08",
+          "score": 0.46013695001602173
+        },
+        {
+          "rank": 9,
+          "id": "TC10",
+          "score": 0.43024617433547974
+        },
+        {
+          "rank": 10,
+          "id": "TC09",
+          "score": 0.3925991654396057
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "TC06",
+          "score": 0.662294328212738
+        },
+        {
+          "rank": 2,
+          "id": "TC04",
+          "score": 0.5932082533836365
+        },
+        {
+          "rank": 3,
+          "id": "TC05",
+          "score": 0.5707385540008545
+        },
+        {
+          "rank": 4,
+          "id": "TC08",
+          "score": 0.5520294904708862
+        },
+        {
+          "rank": 5,
+          "id": "TC07",
+          "score": 0.546279788017273
+        },
+        {
+          "rank": 6,
+          "id": "TC10",
+          "score": 0.5230417251586914
+        },
+        {
+          "rank": 7,
+          "id": "TC03",
+          "score": 0.493954062461853
+        },
+        {
+          "rank": 8,
+          "id": "TC02",
+          "score": 0.47886741161346436
+        },
+        {
+          "rank": 9,
+          "id": "TC01",
+          "score": 0.4666503071784973
+        },
+        {
+          "rank": 10,
+          "id": "TC09",
+          "score": 0.39856526255607605
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "ranking": [
+        {
+          "rank": 1,
+          "id": "TC09",
+          "score": 0.5876469612121582
+        },
+        {
+          "rank": 2,
+          "id": "TC08",
+          "score": 0.5835078954696655
+        },
+        {
+          "rank": 3,
+          "id": "TC01",
+          "score": 0.47246086597442627
+        },
+        {
+          "rank": 4,
+          "id": "TC06",
+          "score": 0.46313929557800293
+        },
+        {
+          "rank": 5,
+          "id": "TC04",
+          "score": 0.4606669545173645
+        },
+        {
+          "rank": 6,
+          "id": "TC10",
+          "score": 0.454593300819397
+        },
+        {
+          "rank": 7,
+          "id": "TC05",
+          "score": 0.43205535411834717
+        },
+        {
+          "rank": 8,
+          "id": "TC02",
+          "score": 0.4208260178565979
+        },
+        {
+          "rank": 9,
+          "id": "TC03",
+          "score": 0.4072546362876892
+        },
+        {
+          "rank": 10,
+          "id": "TC07",
+          "score": 0.40083563327789307
+        }
+      ]
+    }
+  ]
+}

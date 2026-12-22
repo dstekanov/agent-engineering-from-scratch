@@ -1,6 +1,6 @@
 # Experiment 003 — Retrieval Algorithms Comparison
 
-**Status:** IN PROGRESS — lexical baseline published and readback verified; exact cosine and ANN reported; original semantic/ANN artifacts and independent numerical verification pending.
+**Status: COMPLETE for the frozen fixture.** All three arms met the [acceptance checks](RESULTS.md).
 
 ## Question and decision
 
@@ -16,15 +16,15 @@ This is a separate first-principles exercise from [Experiment 001](../001-native
 - H04: Exact semantic retrieval improves Recall@3 on Q02 and higher-labeled-recall Q03 compared with BM25.
 - H05: HNSW returns the same top-three set as exact cosine on this small corpus with identical vectors and distance metric.
 
-H01–H03 were stated in the interactive session before the respective searches; this written plan is retrospective for BM25. H04–H05 remain prospective. A failed hypothesis is a valid result.
+H01–H03 were stated in the interactive session before the respective searches; this written plan is retrospective for BM25. H04 and H05 were set before the semantic and ANN runs. A failed hypothesis is a valid result.
 
 ## Fixtures and controls
 
 Ten independently authored, fictional LinkedIn UI test titles (not internal LinkedIn or employer tests); three manually assigned query relevance sets frozen before BM25 execution. Q01 = TC02; Q02 = TC06; Q03 = TC08 and TC09 (the location condition is absent from Q03, so TC09's relevance is ambiguous). Preserve labels for this run; any revision must be versioned and separately evaluated.
 
 - BM25: rank-bm25 0.2.2, BM25Okapi, k1=1.5, b=0.75, epsilon=0.25, lowercase regex word tokens; no stemming, stop-word removal or synonyms.
-- Exact cosine: local `nomic-ai/nomic-embed-text-v1.5` candidate ([model card](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)); embed the entire title with `search_document:` and entire query with `search_query:`; retain one normalized vector per input, no token-level ranking; freeze actual model ID, immutable revision, preprocessing/prefixes, dimensions, normalization, environment and dependencies before execution.
-- HNSW: reuse precisely the stored query/document embeddings, cosine distance, record library version, construction/query parameters, seed, insertion order and threads. Do not claim a speed advantage on ten titles.
+- Exact cosine: local `nomic-ai/nomic-embed-text-v1.5` on CPU. It encodes the entire title with `search_document:` and the entire query with `search_query:`. The original run stores one normalized 768-dimensional vector per input and records the model revision, loaded code revision and dependency versions. [Artifact inventory](ARTIFACTS.md).
+- HNSW used the stored query and document embeddings in fixture order with hnswlib 0.8.0, cosine distance, M=4, efConstruction=40, efSearch=10, seed 42 and one thread. The corpus size was ten.
 - K=3; rank full score precision, breaking ties by ascending document ID where the algorithm exposes candidates. Report zero-score tie behavior and positive-score BM25 results separately. HNSW candidate availability and ties must be documented.
 - Track SHA-256 of both fixture files; stop if changes are unexplained.
 
@@ -36,4 +36,4 @@ Accept the exercise once all three arms complete or failure/stop is documented, 
 
 ## Execution and publication
 
-Use local Jupyter notebooks, one per arm (`notebooks/02-semantic-search.ipynb` for exact cosine), and preserve immutable run outputs. Review notebooks and outputs for private paths or data before publication. No paid calls, upstream contribution or production architecture decision. See [artifact inventory](ARTIFACTS.md) and [results](RESULTS.md).
+Each arm ran in a local Jupyter notebook. The [inventory](ARTIFACTS.md) records the original outputs, publication review and reproducible verification. The [verification receipt](verification/2026-12-22.json) confirms the input hashes, all three rankings and metrics, and the separate HNSW replay. H01–H05 are supported on this fixture. The limited corpus and Q03 label ambiguity constrain the conclusion.

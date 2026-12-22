@@ -2,7 +2,7 @@
 
 As of 2026-12-22.
 
-**Active parallel learning exercise:** [Experiment 003](../experiments/003-retrieval-algorithms/PLAN.md) — BM25 originals published and readback verified; all three arms reported; save/import and verify original full-precision semantic and HNSW artifacts. Inspect local X-Ray revision before any matched old/new native benchmark. This does not close or change the evidence obligations for Experiment 001 or authorize Experiment 002.
+[Experiment 003](../experiments/003-retrieval-algorithms/PLAN.md) is complete for the frozen fixture. The three arms and the separate HNSW replay are verified. A matched old/new X-Ray benchmark remains a source-review follow-up, contingent on identifying the local runtime revision.
 
 1. Experiment 001 originals have been imported. The fixture hashes, raw response counts, aggregates and adjusted Q13/Q16 subsets were independently checked. The [artifact inventory](../experiments/001-native-memory-quality/ARTIFACTS.md) records the limits of evidence and the build and reproduction checks.
 2. The original planned matrix remains PARTIAL and the upstream contribution decision remains NO-GO.
