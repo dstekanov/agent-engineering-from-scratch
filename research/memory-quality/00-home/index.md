@@ -5,7 +5,7 @@ Research question: How can an agent retrieve complete, condition-sensitive evide
 - [Current priorities](current-priorities.md)
 - [Experiment 001 — Native Memory Quality](../experiments/001-native-memory-quality/RESULTS.md) — reported lexical baseline, PARTIAL matrix, NO-GO for new upstream contribution.
 - [Experiment 002 — Evidence Preservation & Knowledge Evolution](../experiments/002-evidence-preservation/PLAN.md) — proposed; not started.
-- [Experiment 003 — Retrieval Algorithms Comparison](../experiments/003-retrieval-algorithms/RESULTS.md) — PARTIAL; BM25 baseline published, artifact readback and arithmetic checked; exact cosine next, HNSW pending.
+- [Experiment 003 — Retrieval Algorithms Comparison](../experiments/003-retrieval-algorithms/RESULTS.md) — PARTIAL; BM25 baseline published, artifact readback and arithmetic checked; exact cosine reported (Recall@3 1.0), original semantic artifacts pending; HNSW next.
 - [Decisions](../knowledge/decisions/001-contribution-decision.md)
 - [Patterns](../knowledge/patterns/evidence-completeness.md)
 - [Debugging and measurement traps](../knowledge/debugging/measurement-boundaries.md)
