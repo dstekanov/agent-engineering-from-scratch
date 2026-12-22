@@ -1,6 +1,6 @@
 # Experiment 003 — Retrieval Algorithms Comparison
 
-**Status: PARTIAL — BM25 baseline reported; exact cosine and HNSW not executed.**
+**Status: PARTIAL — BM25 baseline published and artifact readback verified; exact cosine and HNSW not executed.**
 
 ## 2026-12-21 — BM25 baseline (run 003-bm25-001)
 
@@ -48,3 +48,9 @@ A separate direct calculation using the ten disclosed titles, regex tokenization
 H01–H03 supported on these selected examples. BM25 baseline demonstrates exact matching, misleading overlap and absence of ranking signal; this does not establish that all lexical systems fail on paraphrases. No synonym expansion or alternative analyzer was tested. Only three intentionally selected queries, manually labeled without an independent relevance reviewer; Q03's TC09 label is ambiguous. No timing comparison, representative production sample, native X-Ray execution or generalizable effect size.
 
 Continue with exact cosine, then HNSW using identical frozen embeddings. No production architecture decision or upstream proposal.
+
+## 2026-12-22 — Published baseline verification and semantic arm preparation
+
+GitHub commit `17800629d624dcbae00081cc7b70cd9f7fab9485` preserves the original dataset, queries, BM25 notebook and raw JSON. Verified the two fixture SHA-256 values against the raw report and recorded notebook/raw SHA-256 in [ARTIFACTS.md](ARTIFACTS.md). Notebook cells and recorded outputs inspected; Python metadata 3.12.4. No notebook replay, no new measurement, no change to BM25 metrics. The original 2026-12-21 evidence limitations remain historical, superseded only for artifact availability and readback.
+
+Next: locally embed each full test title and each full query (10 document vectors, 3 query vectors), with Nomic retrieval-role prefixes. Exact cosine scores every query against all ten documents (30 comparisons). Preserve the vectors and rankings for HNSW. Specific model revision and actual runtime configuration must be recorded before execution. Test H04, especially whether Q02 ranks withdrawing a pending invitation above accepting it. No new OSS opportunity or production decision.
