@@ -9,3 +9,5 @@ As of 2026-12-22.
 3. [Experiment 002](../experiments/002-evidence-preservation/RESULTS.md) is COMPLETE. Compare a narrow evidence-only guard with generic conditional exact-ID update for OSS-024. The stock Native test lost an acknowledged ref in 3/3 runs and restored stale content after an in-place correction in 3/3. The separately authorized Kubernetes control rejected stale resource versions in 3/3. The next decision is design scope after reviewing the baseline with the operator.
 
 No upstream publication or paid calls authorized. No assumption that a larger corpus alone solves confounding. This file owns current research priorities; the dated log preserves historical decisions.
+
+4. OSS-024: [design proposal for opt-in conditional exact-ID update](../knowledge/decisions/002-native-conditional-memory-update.md). Raw critical trace readback agrees with Experiment 002; prefer generic guard as interface direction, feasibility remains open (durable acknowledgement, async writes and multi-replica paths), related OSS-030. No upstream action pending owner review.
