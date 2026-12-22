@@ -1,6 +1,6 @@
 # Experiment 003 — Retrieval Algorithms Comparison
 
-**Status:** IN PROGRESS — lexical baseline reported; semantic and ANN arms pending.
+**Status:** IN PROGRESS — lexical baseline published and readback verified; semantic and ANN arms pending.
 
 ## Question and decision
 
@@ -23,7 +23,7 @@ H01–H03 were stated in the interactive session before the respective searches;
 Ten independently authored, fictional LinkedIn UI test titles (not internal LinkedIn or employer tests); three manually assigned query relevance sets frozen before BM25 execution. Q01 = TC02; Q02 = TC06; Q03 = TC08 and TC09 (the location condition is absent from Q03, so TC09's relevance is ambiguous). Preserve labels for this run; any revision must be versioned and separately evaluated.
 
 - BM25: rank-bm25 0.2.2, BM25Okapi, k1=1.5, b=0.75, epsilon=0.25, lowercase regex word tokens; no stemming, stop-word removal or synonyms.
-- Exact cosine: local Nomic embedding candidate; freeze actual model ID, immutable revision, preprocessing/prefixes, dimensions, normalization, environment and dependencies before execution.
+- Exact cosine: local `nomic-ai/nomic-embed-text-v1.5` candidate ([model card](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)); embed the entire title with `search_document:` and entire query with `search_query:`; retain one normalized vector per input, no token-level ranking; freeze actual model ID, immutable revision, preprocessing/prefixes, dimensions, normalization, environment and dependencies before execution.
 - HNSW: reuse precisely the stored query/document embeddings, cosine distance, record library version, construction/query parameters, seed, insertion order and threads. Do not claim a speed advantage on ten titles.
 - K=3; rank full score precision, breaking ties by ascending document ID where the algorithm exposes candidates. Report zero-score tie behavior and positive-score BM25 results separately. HNSW candidate availability and ties must be documented.
 - Track SHA-256 of both fixture files; stop if changes are unexplained.
@@ -36,4 +36,4 @@ Accept the exercise once all three arms complete or failure/stop is documented, 
 
 ## Execution and publication
 
-Use local Jupyter notebooks, one per arm, and preserve immutable run outputs. Review notebooks and outputs for private paths or data before publication. No paid calls, upstream contribution or production architecture decision. See [artifact inventory](ARTIFACTS.md) and [results](RESULTS.md).
+Use local Jupyter notebooks, one per arm (`notebooks/02-semantic-search.ipynb` for exact cosine), and preserve immutable run outputs. Review notebooks and outputs for private paths or data before publication. No paid calls, upstream contribution or production architecture decision. See [artifact inventory](ARTIFACTS.md) and [results](RESULTS.md).
