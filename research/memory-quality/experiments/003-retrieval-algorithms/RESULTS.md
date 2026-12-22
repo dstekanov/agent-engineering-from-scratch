@@ -1,6 +1,6 @@
 # Experiment 003 — Retrieval Algorithms Comparison
 
-**Status: PARTIAL — BM25 baseline published and artifact readback verified; exact cosine and HNSW not executed.**
+**Status: PARTIAL — BM25 published and verified; exact cosine reported and arithmetic checked; original cosine artifacts and HNSW pending.**
 
 ## 2026-12-21 — BM25 baseline (run 003-bm25-001)
 
@@ -54,3 +54,24 @@ Continue with exact cosine, then HNSW using identical frozen embeddings. No prod
 GitHub commit `17800629d624dcbae00081cc7b70cd9f7fab9485` preserves the original dataset, queries, BM25 notebook and raw JSON. Verified the two fixture SHA-256 values against the raw report and recorded notebook/raw SHA-256 in [ARTIFACTS.md](ARTIFACTS.md). Notebook cells and recorded outputs inspected; Python metadata 3.12.4. No notebook replay, no new measurement, no change to BM25 metrics. The original 2026-12-21 evidence limitations remain historical, superseded only for artifact availability and readback.
 
 Next: locally embed each full test title and each full query (10 document vectors, 3 query vectors), with Nomic retrieval-role prefixes. Exact cosine scores every query against all ten documents (30 comparisons). Preserve the vectors and rankings for HNSW. Specific model revision and actual runtime configuration must be recorded before execution. Test H04, especially whether Q02 ranks withdrawing a pending invitation above accepting it. No new OSS opportunity or production decision.
+
+## 2026-12-22 — Exact cosine (003-cosine-001, operator-reported)
+
+Preflight fixture SHA-256 matched the BM25 originals. Python 3.12.4, NumPy 1.26.4, Torch 2.4.1, Transformers 4.57.6, Sentence Transformers 4.1.0. First loading attempt failed on missing `einops`; operator installed it and successfully retried. The externally referenced `nomic-bert-2048` code revision and final einops version remain to be retrieved from the runtime. Jupyter widget warnings did not prevent the successful run. Model `nomic-ai/nomic-embed-text-v1.5`, revision `e9b6763023c676ca8431644204f50c2b100d9aab`, CPU, document/query retrieval prefixes, L2-normalized vectors (reported TC01 norm 1.0). Shapes: 10x768 and 3x768. All 30 dot products reported; exact underlying floats and vectors pending import.
+
+| Query | Top 3 (score) | Recall@3 | Precision@3 | RR |
+| --- | --- | ---: | ---: | ---: |
+| Q01 | TC02 .7760; TC01 .6089; TC03 .5856 | 1 | 1/3 | 1 |
+| Q02 | TC06 .6623; TC04 .5932; TC05 .5707 | 1 | 1/3 | 1 |
+| Q03 | TC09 .5876; TC08 .5835; TC01 .4725 | 1 | 2/3 | 1 |
+
+| Metric | BM25 | Exact cosine | HNSW |
+| --- | ---: | ---: | --- |
+| Macro Recall@3 | 0.333333 | 1.000000 | Pending |
+| Macro Precision@3 | 0.111111 | 0.444444 | Pending |
+| MRR | 0.430556 | 1.000000 | Pending |
+| Relevant hits | 1/4 | 4/4 | Pending |
+
+Independent arithmetic from operator-reported rankings: (1+1+1)/3 = 1 recall; (1+1+2)/9 = 4/9 precision; all first relevant ranks equal 1. H04 supported on this small fixture. Q02 correct withdrawal outranks acceptance by approximately .0916; nevertheless both sending and acceptance remain in top three. Semantic similarity is not equivalence of actions or business conditions. Q03 TC09 location qualifier remains ambiguous, and the ranking gap .0041 is small. No production generalization or speed claim. No upstream proposal.
+
+Next: save original notebook, full-precision normalized embeddings and cosine ranking report, verify hashes, then HNSW using those same vectors without re-encoding. Independent numerical replay and HNSW remain pending.
