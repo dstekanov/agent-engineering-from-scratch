@@ -31,3 +31,5 @@
 - **2026-12-23** — 002-B first runtime checkpoint. A replay complete. Local TCP port exhaustion interrupted S03, some control and focused checks. S17 reset raced legacy status. Preserve failed attempts and repeat with connection reuse and conditional fixture reset.
 
 - **2026-12-23** — 002-B checkpoint. All 300 guarded waves completed after connection reuse. Delayed mixed writers and ordinary mirror divergence reproduced. Rejected an S17 archive on CRC error despite a zero process exit. Repeat after synchronized trace close. [Session](sessions/2026-12-23.md).
+
+2026-12-23 · Resumed 002-B. Inspected earlier originals including serial benchmark, verified the existing reader, confirmed remote main at cd5df3b and fork at 5a5057e. Freeze reporting supplement before new runtime.

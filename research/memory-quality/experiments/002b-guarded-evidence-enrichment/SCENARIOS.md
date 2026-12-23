@@ -21,3 +21,5 @@ Each entry inherits its assertion class from [expected.json](fixtures/expected.j
 | S15 | Replay all 17 original cases in A/B, compare schemas, SDK results, persisted and ordinary state |
 | S16 | Valid, missing, duplicate, wet-mode and obsolete evidence under a fresh token |
 | S17 | Same initial sizes. Legacy union and guarded addition, rejected stale attempt and full fresh retry. Warm up separately. Target 1000 measured samples per size/path. Record MCP times, backing requests, throughput, retries, convergence and resource cost where feasible |
+
+[Reporting-service supplement](REPORTING-PROTOCOL.md) · separate request numbering, hypotheses, schedule and scoring frozen before the additional runs.

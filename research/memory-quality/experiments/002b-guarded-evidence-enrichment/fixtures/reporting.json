@@ -1,0 +1,13 @@
+{
+  "claims": {
+    "c1": {"title":"Reporting schedule","content":"The fictional reporting service produces a daily summary."},
+    "old": {"title":"Reporting schedule","content":"The fictional reporting service runs every 60 minutes."},
+    "corrected": {"title":"Reporting schedule","content":"The fictional reporting service runs every 30 minutes."}
+  },
+  "initial":["E1"], "a":"E2", "b":"E3", "correct":["E2"], "obsolete":"E3",
+  "sequential":["E1","E2","E3"], "stale_legacy":["E1","E3"],
+  "writers":[2,5,10,25], "rounds":20, "prefix":"W", "max_retries":3,
+  "idempotency":[["E1"],["E2"],["E2"],["E3","E3"],["E2","E3","E4"],["E2","E3","E4"]],
+  "ordered_union":["E1","E2","E3","E4"],
+  "stores":{"S01":3,"S02":10,"S03":2,"S04":10,"S05":3,"S06":3,"S08":3}
+}

@@ -58,6 +58,9 @@ func check(e error) {
 func emit(op string, r row) {
 	lock.Lock()
 	defer lock.Unlock()
+	if enc == nil {
+		return
+	}
 	r["at"] = time.Now().UnixNano()
 	r["op"] = op
 	r["case"] = scenario
@@ -583,7 +586,8 @@ func performance(size int, mode string, count int) {
 		ref := fmt.Sprint("extra", j)
 		want := append(slices.Clone(base), ref)
 		emit("sample", row{"cr": before, "index": j, "mode": mode, "size": size, "ref": ref})
-		st := time.Now()
+		workflow := time.Now()
+		st := workflow
 		var result any
 		var e error
 		var seen sdk.Item
@@ -591,7 +595,14 @@ func performance(size int, mode string, count int) {
 		var why string
 		switch mode {
 		case "legacy":
-			w := write(id, "c1", want)
+			items, err := a.Fetch(ctx, []string{id})
+			check(err)
+			if len(items) != 1 || items[0].Content != fixture.Claims["c1"].Content || !slices.Equal(items[0].EvidenceRefs, base) {
+				panic("benchmark snapshot")
+			}
+			emit("ordinary", row{"client": "A", "items": items, "start": workflow.UnixNano()})
+			w := write(id, "c1", append(items[0].EvidenceRefs, ref))
+			st = time.Now()
 			result, e = a.Upsert(ctx, w)
 		case "guard":
 			seen = fetch(a, id)
@@ -612,7 +623,7 @@ func performance(size int, mode string, count int) {
 		y := until(x, func(y *m.MemoryCell) bool { return slices.Equal(y.Spec.EvidenceRefs, want) })
 		durable := time.Since(st).Microseconds()
 		mirror(a, y)
-		emit("measurement", row{"index": j, "client": "A", "start": st.UnixNano(), "revision": seen.Revision, "stale": stale.Revision, "conflict": why, "reject_us": rejected, "reply": result, "error": errstr(e), "ack_us": ack, "readback_us": durable, "total_us": time.Since(st).Microseconds(), "cr": y})
+		emit("measurement", row{"workflow": workflow.UnixNano(), "workflow_us": time.Since(workflow).Microseconds(), "index": j, "client": "A", "start": st.UnixNano(), "revision": seen.Revision, "stale": stale.Revision, "conflict": why, "reject_us": rejected, "reply": result, "error": errstr(e), "ack_us": ack, "readback_us": durable, "total_us": time.Since(st).Microseconds(), "cr": y})
 	}
 }
 func main() {
@@ -624,7 +635,7 @@ func main() {
 	check(e)
 	defer f.Close()
 	g, _ := gzip.NewWriterLevel(f, 1)
-	defer g.Close()
+	defer func() { lock.Lock(); defer lock.Unlock(); enc = nil; check(g.Close()) }()
 	enc = json.NewEncoder(g)
 	data, e := os.ReadFile("fixture.json")
 	check(e)

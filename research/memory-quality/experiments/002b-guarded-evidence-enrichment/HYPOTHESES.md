@@ -7,3 +7,5 @@
 - H5 (exploratory) Legacy persistence can still erase guarded evidence. A delayed PUT carrying an old resourceVersion should conflict. A stale queued payload taking a new version later may succeed.
 - H6 (known limitation) Index churn may invalidate a token and supplied refs may be unrelated. Neither alone implies data corruption.
 - H7 (performance) Direct persistence increases acknowledgement latency versus legacy. Measure end-to-end separately.
+
+[Reporting-service supplement](REPORTING-PROTOCOL.md) · separate request numbering, hypotheses, schedule and scoring frozen before the additional runs.
