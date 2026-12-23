@@ -1,0 +1,20 @@
+{
+ "safety":{
+ "S02":["conflict",["e1","e2"],["e1","e2","e3"]],
+ "S03":"one winner per stable revision, acknowledged subset retained, all writers on successful retry",
+ "S04":"conflict, corrected + ec unchanged",
+ "S05":"superseded unchanged, replacement cites original",
+ "S06":"inactive unchanged",
+ "S07":"reject blank or empty, append first occurrences in input order, unchanged no-op RV and updatedAt",
+ "S08":"no creation or mutation",
+ "S09":"only eligible public derived targets visible on persisted path, full write only, no denied change",
+ "S10":"same UID, content, refs and revision if unchanged, stale rejected",
+ "S11":"one winner, retained union, both ordinary mirrors converge",
+ "S12":"indexing alone cannot erase evidence",
+ "S14":"no confirmed success without persistence"
+ },
+ "compatibility":{"S15":"A and B equivalent on stable semantic fields and existing schemas except additive fetch flag and tool"},
+ "performance":{"S17":"descriptive, no threshold"},
+ "exploratory":{"S01":"compare historical observations","S13":"measure loss, distinguish pre-GET from post-GET delay"},
+ "known_limitation":{"S12":"metadata changes may conflict","S16":"no semantic or existence guarantee","S13":"unguarded replacement remains possible"}
+}

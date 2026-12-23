@@ -12,3 +12,4 @@ Research question: How can an agent retrieve complete, condition-sensitive evide
 - [Raw evidence inventory](../raw/README.md), [session 2026-12-20](../sessions/2026-12-20.md), [session 2026-12-21](../sessions/2026-12-21.md), [session 2026-12-22](../sessions/2026-12-22.md), [append-only log](../log.md)
 
 Stay grounded in [research protocol](../../PROTOCOL.md). Do not equate a small fixture with production acceptance.
+- [Experiment 002-B — guarded evidence enrichment](../experiments/002b-guarded-evidence-enrichment/PLAN.md) · protocol frozen, execution pending.

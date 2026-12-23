@@ -1,0 +1,13 @@
+{
+ "version":1,"seed":null,
+ "legacy":"../../002-evidence-preservation/datasets/labels.json",
+ "data":"../../002-evidence-preservation/datasets/fixture.json",
+ "default_repetitions":3, "extra_to_ten":["E07","E08-correct","S02","S04","S13"],
+ "admin_repetitions":10,
+ "writers":[2,5,10,25,50],"rounds":30,"modes":["single","retry"],"max_retries_per_writer":3,
+ "sizes":[1,10,100,1000],"warmup_min":5,"samples_per_size_path":1000,
+ "target":{"kind":"stable_fact","scope":"public","origin":"derived","confidence":"high","status":"active","claim":"c1","refs":["e1"]},
+ "correction":{"claim":"corrected","refs":["ec"]},
+ "add":["e2","e3"],"negative":[""," ","missing","ew"],"writer_ref":"w<writer number>","padding":"synthetic event IDs",
+ "protected":["private","human","observed","verified","server-managed","other namespace"]
+}

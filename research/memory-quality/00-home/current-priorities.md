@@ -11,3 +11,4 @@ As of 2026-12-22.
 No upstream publication or paid calls authorized. No assumption that a larger corpus alone solves confounding. This file owns current research priorities; the dated log preserves historical decisions.
 
 4. OSS-024: [design proposal for opt-in conditional exact-ID update](../knowledge/decisions/002-native-conditional-memory-update.md). Raw critical trace readback agrees with Experiment 002; prefer generic guard as interface direction, feasibility remains open (durable acknowledgement, async writes and multi-replica paths), related OSS-030. No upstream action pending owner review.
+5. Validate OSS-024 on matched v2.22.2 with [002-B](../experiments/002b-guarded-evidence-enrichment/PLAN.md).
