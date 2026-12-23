@@ -1,0 +1,31 @@
+{
+  "additional": {
+    "admin": 10,
+    "handler_stores": 10,
+    "original_waves": 300,
+    "other_complete": 65,
+    "serial_samples": 12000,
+    "warmups": 60
+  },
+  "attempts": {
+    "excluded_benchmark_stores": 20,
+    "incomplete": 13,
+    "raw_files": 429
+  },
+  "original": {
+    "match": true,
+    "reader": "scripts/verify.py",
+    "sha256": "d249eb48fb1c47e8488c08cf7b4eaf4919b768245a39fa2ddd5dbb00946bbc39"
+  },
+  "reporting": {
+    "match": true,
+    "reader": "scripts/reporting.py",
+    "sha256": "42305afc4e91d2ec6cb7c4b347ec9e51a11fd21695d1c1c9aa867c1f0da43361"
+  },
+  "requested": {
+    "compatibility_pairs": 65,
+    "simple": 90,
+    "total": 700,
+    "waves": 480
+  }
+}

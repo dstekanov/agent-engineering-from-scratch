@@ -3,3 +3,5 @@
 The reviewed Experiment 001 originals live beside the [frozen dataset](../experiments/001-native-memory-quality/datasets/) and [result records](../experiments/001-native-memory-quality/results/). The [artifact inventory](../experiments/001-native-memory-quality/ARTIFACTS.md) records the byte hashes, excluded metadata and independent checks. Keep evidence with its experiment, preserve the original byte hashes and use immutable run IDs. Larger reviewed evidence may use content-hashed public artifact links.
 
 - [Experiment 002](../experiments/002-evidence-preservation/ARTIFACTS.md) preserves the original Native MCP traces and Kubernetes readbacks from 51 baseline stores and three separate admin controls, with fixture hashes and an independent verification receipt.
+
+- [Experiment 002-B](../experiments/002b-guarded-evidence-enrichment/ARTIFACTS.md) includes matched A/B traces, guarded and mixed-writer schedules, reporting-service replication and preserved incomplete batches.
