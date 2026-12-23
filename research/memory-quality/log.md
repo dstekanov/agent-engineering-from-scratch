@@ -33,3 +33,5 @@
 - **2026-12-23** — 002-B checkpoint. All 300 guarded waves completed after connection reuse. Delayed mixed writers and ordinary mirror divergence reproduced. Rejected an S17 archive on CRC error despite a zero process exit. Repeat after synchronized trace close. [Session](sessions/2026-12-23.md).
 
 2026-12-23 · Resumed 002-B. Inspected earlier originals including serial benchmark, verified the existing reader, confirmed remote main at cd5df3b and fork at 5a5057e. Freeze reporting supplement before new runtime.
+
+- **2026-12-23** · 002-B reporting service scenarios except waves complete. Guarded persisted state passed stale correction and restart. Ordinary cache mismatch observed. Expanded compatibility audit found ancillary source-note inventory differences. See [session](sessions/2026-12-23.md).

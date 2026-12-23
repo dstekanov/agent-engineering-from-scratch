@@ -1,0 +1,1333 @@
+{
+  "A": {
+    "cases": {
+      "E01-exact-off": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 6,
+        "runs": 3
+      },
+      "E01-exact-on": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 3,
+        "runs": 3
+      },
+      "E01-paraphrase-off": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 6,
+        "runs": 3
+      },
+      "E01-paraphrase-on": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 3,
+        "runs": 3
+      },
+      "E02": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "idempotency_violations": 0,
+        "runs": 3,
+        "unexpected_claim_mutations": 0
+      },
+      "E03": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 6,
+        "report_only_mutated": 0,
+        "runs": 3
+      },
+      "E04-off": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "false_attributions": 0,
+        "history_refs_expected": 0,
+        "history_refs_retained": 0,
+        "runs": 3
+      },
+      "E04-on": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 0,
+        "history_refs_retained": 0,
+        "runs": 3
+      },
+      "E05-dedup": {
+        "direct_refs_expected": 3,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 3,
+        "history_refs_retained": 0,
+        "runs": 3
+      },
+      "E05-supersede": {
+        "direct_refs_expected": 3,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 3,
+        "history_refs_retained": 3,
+        "runs": 3
+      },
+      "E06": {
+        "runs": 3
+      },
+      "E07": {
+        "direct_refs_expected": 30,
+        "direct_refs_retained": 20,
+        "runs": 10,
+        "schemas_inspected": 10,
+        "serialized_control_refs_expected": 30,
+        "serialized_control_refs_retained": 30,
+        "silent_lost_acknowledged_refs": 10
+      },
+      "E08-correct": {
+        "runs": 10,
+        "stale_accepted": 10,
+        "stale_reactivated": 0,
+        "unexpected_claim_mutations": 10
+      },
+      "E08-refute": {
+        "runs": 3,
+        "stale_accepted": 3,
+        "stale_reactivated": 0,
+        "unexpected_claim_mutations": 0
+      },
+      "E08-supersede": {
+        "runs": 3,
+        "stale_accepted": 3,
+        "stale_reactivated": 0,
+        "unexpected_claim_mutations": 0
+      },
+      "E09": {
+        "caller_supplied_false_attributions": 3,
+        "idempotency_violations": 3,
+        "runs": 3,
+        "unauthorized_mutations": 0
+      },
+      "E10": {
+        "cr_revisions_equal": 3,
+        "cr_specs_equal": 3,
+        "cr_timestamp_collision": 3,
+        "createdAt_changed": 21,
+        "direct_refs_expected": 9,
+        "direct_refs_retained": 9,
+        "distinct_cr_versions": 3,
+        "exact_native_equal": 0,
+        "runs": 3,
+        "same_second_writes": 3,
+        "stable_fields_equal": 3,
+        "staleAfter_changed": 12,
+        "updatedAt_changed": 21
+      }
+    },
+    "incomplete": [],
+    "totals": {
+      "native_http_posts": 854,
+      "native_tool_calls": 656,
+      "native_tool_denials": 6
+    }
+  },
+  "B": {
+    "cases": {
+      "E01-exact-off": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 6,
+        "runs": 3
+      },
+      "E01-exact-on": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 3,
+        "runs": 3
+      },
+      "E01-paraphrase-off": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 6,
+        "runs": 3
+      },
+      "E01-paraphrase-on": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 3,
+        "runs": 3
+      },
+      "E02": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "idempotency_violations": 0,
+        "runs": 3,
+        "unexpected_claim_mutations": 0
+      },
+      "E03": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 6,
+        "history_refs_retained": 6,
+        "report_only_mutated": 0,
+        "runs": 3
+      },
+      "E04-off": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 6,
+        "false_attributions": 0,
+        "history_refs_expected": 0,
+        "history_refs_retained": 0,
+        "runs": 3
+      },
+      "E04-on": {
+        "direct_refs_expected": 6,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 0,
+        "history_refs_retained": 0,
+        "runs": 3
+      },
+      "E05-dedup": {
+        "direct_refs_expected": 3,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 3,
+        "history_refs_retained": 0,
+        "runs": 3
+      },
+      "E05-supersede": {
+        "direct_refs_expected": 3,
+        "direct_refs_retained": 3,
+        "false_attributions": 0,
+        "history_refs_expected": 3,
+        "history_refs_retained": 3,
+        "runs": 3
+      },
+      "E06": {
+        "runs": 3
+      },
+      "E07": {
+        "direct_refs_expected": 30,
+        "direct_refs_retained": 20,
+        "runs": 10,
+        "schemas_inspected": 10,
+        "serialized_control_refs_expected": 30,
+        "serialized_control_refs_retained": 30,
+        "silent_lost_acknowledged_refs": 10
+      },
+      "E08-correct": {
+        "runs": 10,
+        "stale_accepted": 10,
+        "stale_reactivated": 0,
+        "unexpected_claim_mutations": 10
+      },
+      "E08-refute": {
+        "runs": 3,
+        "stale_accepted": 3,
+        "stale_reactivated": 0,
+        "unexpected_claim_mutations": 0
+      },
+      "E08-supersede": {
+        "runs": 3,
+        "stale_accepted": 3,
+        "stale_reactivated": 0,
+        "unexpected_claim_mutations": 0
+      },
+      "E09": {
+        "caller_supplied_false_attributions": 3,
+        "idempotency_violations": 3,
+        "runs": 3,
+        "unauthorized_mutations": 0
+      },
+      "E10": {
+        "cr_revisions_equal": 3,
+        "cr_specs_equal": 3,
+        "cr_timestamp_collision": 3,
+        "createdAt_changed": 21,
+        "direct_refs_expected": 9,
+        "direct_refs_retained": 9,
+        "distinct_cr_versions": 3,
+        "exact_native_equal": 0,
+        "runs": 3,
+        "same_second_writes": 3,
+        "stable_fields_equal": 3,
+        "staleAfter_changed": 12,
+        "updatedAt_changed": 21
+      }
+    },
+    "incomplete": [
+      "E07-r9",
+      "E08-correct-r2"
+    ],
+    "totals": {
+      "native_http_posts": 854,
+      "native_tool_calls": 656,
+      "native_tool_denials": 6
+    }
+  },
+  "D": {
+    "cases": {
+      "E07": {
+        "direct_refs_expected": 30,
+        "direct_refs_retained": 20,
+        "runs": 10,
+        "schemas_inspected": 10,
+        "serialized_control_refs_expected": 30,
+        "serialized_control_refs_retained": 30,
+        "silent_lost_acknowledged_refs": 10
+      }
+    },
+    "incomplete": [],
+    "totals": {
+      "native_http_posts": 180,
+      "native_tool_calls": 130,
+      "native_tool_denials": 0
+    }
+  },
+  "attempts": {
+    "benchmark": {
+      "completed": 11,
+      "invalid_crc": 1
+    },
+    "costs": {
+      "completed": 8,
+      "incomplete": 4,
+      "partial_measurements_including_warmup": 1284,
+      "partial_round_states": 0
+    },
+    "indexing": {
+      "completed": 3
+    },
+    "initial": {
+      "completed": 56,
+      "incomplete": 4,
+      "partial_measurements_including_warmup": 0,
+      "partial_round_states": 7
+    },
+    "recovery": {
+      "completed": 6
+    },
+    "scaling": {
+      "incomplete": 3,
+      "partial_measurements_including_warmup": 0,
+      "partial_round_states": 183
+    },
+    "serial": {
+      "completed": 12
+    },
+    "waves": {
+      "completed": 3
+    }
+  },
+  "benchmark": [
+    {
+      "ack_us": {
+        "50": 2293,
+        "95": 4729,
+        "99": 7741,
+        "maximum": 15888,
+        "n": 1000
+      },
+      "api": {
+        "GET": 2011,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 1684746,
+      "mode": "guard",
+      "per_second": 215.36,
+      "readback_us": {
+        "50": 2909,
+        "95": 5835,
+        "99": 9477,
+        "maximum": 17955,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 1,
+      "total_us": {
+        "50": 3121,
+        "95": 6156,
+        "99": 9892,
+        "maximum": 18838,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 4074,
+        "95": 8240,
+        "99": 12536,
+        "maximum": 30881,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 318,
+        "95": 505,
+        "99": 844,
+        "maximum": 2817,
+        "n": 1000
+      },
+      "api": {
+        "GET": 1,
+        "PUT": 1005,
+        "status": 1006
+      },
+      "cpu_us": 1925318,
+      "mode": "legacy",
+      "per_second": 70.34,
+      "readback_us": {
+        "50": 13432,
+        "95": 14604,
+        "99": 16338,
+        "maximum": 20202,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 1,
+      "total_us": {
+        "50": 13847,
+        "95": 15194,
+        "99": 17093,
+        "maximum": 25370,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 14127,
+        "95": 15464,
+        "99": 17444,
+        "maximum": 25582,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 3803,
+        "95": 5177,
+        "99": 9171,
+        "maximum": 12739,
+        "n": 1000
+      },
+      "api": {
+        "GET": 3016,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 1698456,
+      "mode": "retry",
+      "per_second": 207.2,
+      "readback_us": {
+        "50": 4384,
+        "95": 6136,
+        "99": 10292,
+        "maximum": 13726,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 836,
+        "95": 1130,
+        "99": 2191,
+        "maximum": 3342,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 1,
+      "total_us": {
+        "50": 4570,
+        "95": 6441,
+        "99": 10635,
+        "maximum": 15991,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 4569,
+        "95": 6440,
+        "99": 10633,
+        "maximum": 15990,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 2065,
+        "95": 2819,
+        "99": 5741,
+        "maximum": 11472,
+        "n": 1000
+      },
+      "api": {
+        "GET": 2011,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 1421779,
+      "mode": "guard",
+      "per_second": 255.8,
+      "readback_us": {
+        "50": 2627,
+        "95": 3649,
+        "99": 7169,
+        "maximum": 12419,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 10,
+      "total_us": {
+        "50": 2808,
+        "95": 3920,
+        "99": 7910,
+        "maximum": 12728,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 3692,
+        "95": 5074,
+        "99": 9062,
+        "maximum": 13619,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 332,
+        "95": 462,
+        "99": 809,
+        "maximum": 2946,
+        "n": 1000
+      },
+      "api": {
+        "GET": 1,
+        "PUT": 1005,
+        "status": 1006
+      },
+      "cpu_us": 1602651,
+      "mode": "legacy",
+      "per_second": 71.43,
+      "readback_us": {
+        "50": 13325,
+        "95": 14150,
+        "99": 14995,
+        "maximum": 21601,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 10,
+      "total_us": {
+        "50": 13719,
+        "95": 14685,
+        "99": 15730,
+        "maximum": 21992,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 14022,
+        "95": 15063,
+        "99": 16275,
+        "maximum": 22174,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 3763,
+        "95": 4943,
+        "99": 7797,
+        "maximum": 12382,
+        "n": 1000
+      },
+      "api": {
+        "GET": 3016,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 1673829,
+      "mode": "retry",
+      "per_second": 210.69,
+      "readback_us": {
+        "50": 4338,
+        "95": 5712,
+        "99": 8947,
+        "maximum": 13118,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 825,
+        "95": 1107,
+        "99": 1786,
+        "maximum": 3840,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 10,
+      "total_us": {
+        "50": 4528,
+        "95": 5988,
+        "99": 9508,
+        "maximum": 13358,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 4527,
+        "95": 5988,
+        "99": 9507,
+        "maximum": 13357,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 2374,
+        "95": 3319,
+        "99": 7031,
+        "maximum": 10591,
+        "n": 1000
+      },
+      "api": {
+        "GET": 2011,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 1688863,
+      "mode": "guard",
+      "per_second": 222.24,
+      "readback_us": {
+        "50": 3003,
+        "95": 4119,
+        "99": 8201,
+        "maximum": 11373,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 100,
+      "total_us": {
+        "50": 3255,
+        "95": 4445,
+        "99": 9128,
+        "maximum": 11685,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 4222,
+        "95": 5709,
+        "99": 11026,
+        "maximum": 15196,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 365,
+        "95": 496,
+        "99": 714,
+        "maximum": 2177,
+        "n": 1000
+      },
+      "api": {
+        "GET": 1,
+        "PUT": 1005,
+        "status": 1006
+      },
+      "cpu_us": 1787970,
+      "mode": "legacy",
+      "per_second": 70.75,
+      "readback_us": {
+        "50": 13381,
+        "95": 14273,
+        "99": 14786,
+        "maximum": 16447,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 100,
+      "total_us": {
+        "50": 13800,
+        "95": 14816,
+        "99": 15421,
+        "maximum": 17041,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 14147,
+        "95": 15197,
+        "99": 15835,
+        "maximum": 17687,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 4110,
+        "95": 5343,
+        "99": 10203,
+        "maximum": 13618,
+        "n": 1000
+      },
+      "api": {
+        "GET": 3016,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 1864547,
+      "mode": "retry",
+      "per_second": 190.94,
+      "readback_us": {
+        "50": 4700,
+        "95": 6282,
+        "99": 11695,
+        "maximum": 27571,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 875,
+        "95": 1173,
+        "99": 2296,
+        "maximum": 3789,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 100,
+      "total_us": {
+        "50": 4934,
+        "95": 6545,
+        "99": 11973,
+        "maximum": 49393,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 4933,
+        "95": 6544,
+        "99": 11972,
+        "maximum": 49393,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 6354,
+        "95": 8881,
+        "99": 13941,
+        "maximum": 29115,
+        "n": 1000
+      },
+      "api": {
+        "GET": 2011,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 3896604,
+      "mode": "guard",
+      "per_second": 87.83,
+      "readback_us": {
+        "50": 7635,
+        "95": 10911,
+        "99": 16440,
+        "maximum": 31915,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 1000,
+      "total_us": {
+        "50": 8534,
+        "95": 12081,
+        "99": 17978,
+        "maximum": 33279,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 11227,
+        "95": 15132,
+        "99": 21016,
+        "maximum": 36133,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 679,
+        "95": 999,
+        "99": 1674,
+        "maximum": 4488,
+        "n": 1000
+      },
+      "api": {
+        "GET": 1,
+        "PUT": 1005,
+        "status": 1006
+      },
+      "cpu_us": 4331561,
+      "mode": "legacy",
+      "per_second": 61.01,
+      "readback_us": {
+        "50": 14366,
+        "95": 15530,
+        "99": 18097,
+        "maximum": 31035,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 0,
+        "95": 0,
+        "99": 0,
+        "maximum": 0,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 1000,
+      "total_us": {
+        "50": 15400,
+        "95": 16776,
+        "99": 19167,
+        "maximum": 34115,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 16353,
+        "95": 17814,
+        "99": 20564,
+        "maximum": 35273,
+        "n": 1000
+      }
+    },
+    {
+      "ack_us": {
+        "50": 10337,
+        "95": 14266,
+        "99": 20584,
+        "maximum": 112159,
+        "n": 1000
+      },
+      "api": {
+        "GET": 3016,
+        "PUT": 1005,
+        "status": 1
+      },
+      "cpu_us": 4269143,
+      "mode": "retry",
+      "per_second": 78.52,
+      "readback_us": {
+        "50": 11552,
+        "95": 15891,
+        "99": 22772,
+        "maximum": 114175,
+        "n": 1000
+      },
+      "reject_us": {
+        "50": 1835,
+        "95": 2779,
+        "99": 3591,
+        "maximum": 5872,
+        "n": 1000
+      },
+      "reset409": 0,
+      "samples": 1000,
+      "size": 1000,
+      "total_us": {
+        "50": 12405,
+        "95": 17065,
+        "99": 23597,
+        "maximum": 115118,
+        "n": 1000
+      },
+      "warmup": 5,
+      "workflow_us": {
+        "50": 12405,
+        "95": 17064,
+        "99": 23597,
+        "maximum": 115118,
+        "n": 1000
+      }
+    }
+  ],
+  "boundary": {
+    "crossed_deadline": 10,
+    "lost_after_release": 10,
+    "member_denied": 10,
+    "reader_denied": 10,
+    "runs": 10
+  },
+  "compatibility": {
+    "cr_list_pairs": 160,
+    "deltas": {
+      "E02-r2": [
+        "cr/after_union"
+      ],
+      "E08-correct-r5": [
+        "cr/after_a",
+        "cr/after_b",
+        "cr/original"
+      ],
+      "E08-supersede-r1": [
+        "cr/after_a",
+        "cr/after_b",
+        "cr/original"
+      ],
+      "E09-r1": [
+        "cr/after_add",
+        "cr/after_retry"
+      ]
+    },
+    "existing_tools": 12,
+    "inventories": {
+      "E02-r2/cr/after_union": {
+        "A_only": [
+          "e1"
+        ],
+        "B_only": [],
+        "changed": []
+      },
+      "E08-correct-r5/cr/after_a": {
+        "A_only": [
+          "e1",
+          "e2"
+        ],
+        "B_only": [],
+        "changed": []
+      },
+      "E08-correct-r5/cr/after_b": {
+        "A_only": [
+          "e1",
+          "e2"
+        ],
+        "B_only": [],
+        "changed": []
+      },
+      "E08-correct-r5/cr/original": {
+        "A_only": [
+          "e1",
+          "e2"
+        ],
+        "B_only": [],
+        "changed": []
+      },
+      "E08-supersede-r1/cr/after_a": {
+        "A_only": [
+          "e1",
+          "e2",
+          "ec"
+        ],
+        "B_only": [],
+        "changed": []
+      },
+      "E08-supersede-r1/cr/after_b": {
+        "A_only": [
+          "e1",
+          "e2",
+          "ec"
+        ],
+        "B_only": [],
+        "changed": []
+      },
+      "E08-supersede-r1/cr/original": {
+        "A_only": [
+          "e1",
+          "e2",
+          "ec"
+        ],
+        "B_only": [],
+        "changed": []
+      },
+      "E09-r1/cr/after_add": {
+        "A_only": [],
+        "B_only": [
+          "e1",
+          "e2",
+          "eo"
+        ],
+        "changed": []
+      },
+      "E09-r1/cr/after_retry": {
+        "A_only": [],
+        "B_only": [
+          "e1",
+          "e2",
+          "eo"
+        ],
+        "changed": []
+      }
+    },
+    "native_call_pairs": 656,
+    "paired": 65
+  },
+  "freeze": "ddc692eb46a37196608b08a245a632334d0ff192",
+  "indexing": {
+    "S12": 3,
+    "rv_changes": 15,
+    "stale_index": 12
+  },
+  "initial": {
+    "S02": 10,
+    "S04": 10,
+    "S05": 2,
+    "S06": 3,
+    "S07": 3,
+    "S08": 3,
+    "S10": 3,
+    "S11": 3,
+    "S12": 3,
+    "S13": 10,
+    "S14": 3,
+    "S16": 3,
+    "divergent": 10,
+    "rv_changes": 15,
+    "stale_index": 3
+  },
+  "recovery": {
+    "S05": 3,
+    "S09": 3
+  },
+  "waves": [
+    {
+      "attempts": 60,
+      "conflicts": 30,
+      "elapsed_us": {
+        "50": 8388,
+        "95": 22354,
+        "maximum": 40252,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 549,
+        "95": 1562,
+        "maximum": 11315,
+        "n": 30
+      },
+      "n": 2,
+      "request_us": {
+        "50": 5862,
+        "95": 16384,
+        "maximum": 34220,
+        "n": 60
+      },
+      "retry": false,
+      "rounds": 30,
+      "won": 30
+    },
+    {
+      "attempts": 90,
+      "conflicts": 30,
+      "elapsed_us": {
+        "50": 16346,
+        "95": 35684,
+        "maximum": 43817,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 467,
+        "95": 1153,
+        "maximum": 1322,
+        "n": 30
+      },
+      "n": 2,
+      "request_us": {
+        "50": 5433,
+        "95": 14661,
+        "maximum": 21113,
+        "n": 90
+      },
+      "retry": true,
+      "rounds": 30,
+      "won": 60
+    },
+    {
+      "attempts": 150,
+      "conflicts": 120,
+      "elapsed_us": {
+        "50": 9785,
+        "95": 21926,
+        "maximum": 29828,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 487,
+        "95": 1097,
+        "maximum": 1164,
+        "n": 30
+      },
+      "n": 5,
+      "request_us": {
+        "50": 6528,
+        "95": 17511,
+        "maximum": 27211,
+        "n": 150
+      },
+      "retry": false,
+      "rounds": 30,
+      "won": 30
+    },
+    {
+      "attempts": 270,
+      "conflicts": 120,
+      "elapsed_us": {
+        "50": 43247,
+        "95": 73677,
+        "maximum": 81804,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 489,
+        "95": 1272,
+        "maximum": 1453,
+        "n": 30
+      },
+      "n": 5,
+      "request_us": {
+        "50": 6421,
+        "95": 12955,
+        "maximum": 26043,
+        "n": 270
+      },
+      "retry": true,
+      "rounds": 30,
+      "won": 150
+    },
+    {
+      "attempts": 300,
+      "conflicts": 270,
+      "elapsed_us": {
+        "50": 15487,
+        "95": 27136,
+        "maximum": 38144,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 516,
+        "95": 910,
+        "maximum": 1036,
+        "n": 30
+      },
+      "n": 10,
+      "request_us": {
+        "50": 9917,
+        "95": 18912,
+        "maximum": 32679,
+        "n": 300
+      },
+      "retry": false,
+      "rounds": 30,
+      "won": 30
+    },
+    {
+      "attempts": 570,
+      "conflicts": 270,
+      "elapsed_us": {
+        "50": 95063,
+        "95": 149955,
+        "maximum": 445006,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 409,
+        "95": 894,
+        "maximum": 1037,
+        "n": 30
+      },
+      "n": 10,
+      "request_us": {
+        "50": 7996,
+        "95": 24349,
+        "maximum": 160509,
+        "n": 570
+      },
+      "retry": true,
+      "rounds": 30,
+      "won": 300
+    },
+    {
+      "attempts": 750,
+      "conflicts": 720,
+      "elapsed_us": {
+        "50": 29149,
+        "95": 56943,
+        "maximum": 121700,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 523,
+        "95": 1200,
+        "maximum": 1249,
+        "n": 30
+      },
+      "n": 25,
+      "request_us": {
+        "50": 19913,
+        "95": 46846,
+        "maximum": 86330,
+        "n": 750
+      },
+      "retry": false,
+      "rounds": 30,
+      "won": 30
+    },
+    {
+      "attempts": 1470,
+      "conflicts": 720,
+      "elapsed_us": {
+        "50": 289507,
+        "95": 497296,
+        "maximum": 520114,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 532,
+        "95": 919,
+        "maximum": 1163,
+        "n": 30
+      },
+      "n": 25,
+      "request_us": {
+        "50": 12924,
+        "95": 38997,
+        "99": 55593,
+        "maximum": 63537,
+        "n": 1470
+      },
+      "retry": true,
+      "rounds": 30,
+      "won": 750
+    },
+    {
+      "attempts": 1500,
+      "conflicts": 1470,
+      "elapsed_us": {
+        "50": 43129,
+        "95": 109668,
+        "maximum": 113515,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 482,
+        "95": 1200,
+        "maximum": 1209,
+        "n": 30
+      },
+      "n": 50,
+      "request_us": {
+        "50": 32450,
+        "95": 89299,
+        "99": 102846,
+        "maximum": 107590,
+        "n": 1500
+      },
+      "retry": false,
+      "rounds": 30,
+      "won": 30
+    },
+    {
+      "attempts": 2970,
+      "conflicts": 1470,
+      "elapsed_us": {
+        "50": 540206,
+        "95": 800929,
+        "maximum": 890747,
+        "n": 30
+      },
+      "mirror_us": {
+        "50": 470,
+        "95": 1323,
+        "maximum": 2855,
+        "n": 30
+      },
+      "n": 50,
+      "request_us": {
+        "50": 20625,
+        "95": 62882,
+        "99": 82953,
+        "maximum": 93920,
+        "n": 2970
+      },
+      "retry": true,
+      "rounds": 30,
+      "won": 1500
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+fmt 0
+lint 0
+test 0
+integration 0
+race 0
+✓ gofmt
+✓ go vet
+?   	github.com/triageagent-dev/x-ray/v2/api/v1	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/cmd/xray	3.672s
+ok  	github.com/triageagent-dev/x-ray/v2/examples/agent	1.234s
+?   	github.com/triageagent-dev/x-ray/v2/hack/devenv	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/access	2.389s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/appconfig	3.225s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/cellstore	3.476s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/compose	1.411s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/dockerfile	1.727s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/docs	2.894s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/embedder	3.115s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/engine	7.003s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/graph	2.898s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/httpguard	3.006s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/hub	3.227s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/index	3.403s
+?   	github.com/triageagent-dev/x-ray/v2/internal/codegraph/k8s	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/mcpserver	3.291s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/parser	3.142s
+?   	github.com/triageagent-dev/x-ray/v2/internal/codegraph/sqlddl	[no test files]
+?   	github.com/triageagent-dev/x-ray/v2/internal/codegraph/tenantadmin	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/ui	2.933s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/codegraph/viewer	2.970s
+?   	github.com/triageagent-dev/x-ray/v2/internal/config	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/internal/embedclient	2.948s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/headroom	3.071s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/memfiles	3.195s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/observability	2.774s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/tokencap	2.828s
+?   	github.com/triageagent-dev/x-ray/v2/internal/version	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/internal/webui	2.814s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/xray	8.761s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/codegraph	3.268s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/leaderlease	6.197s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memory	3.629s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore	14.202s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore/cellsync	3.894s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore/hub	3.843s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore/index	4.142s
+?   	github.com/triageagent-dev/x-ray/v2/pkg/memstore/memtest	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/mesh	5.335s
+?   	github.com/triageagent-dev/x-ray/v2/pkg/mesh/meshtest	[no test files]
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/meshsync	3.807s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/xray	4.249s
+=== RUN   TestNativeEvidenceCAS_Fake
+--- PASS: TestNativeEvidenceCAS_Fake (0.05s)
+=== RUN   TestNativeEvidenceCAS_UnsupportedTargets
+--- PASS: TestNativeEvidenceCAS_UnsupportedTargets (0.00s)
+=== RUN   TestNativeEvidenceCAS_PersistFailure
+--- PASS: TestNativeEvidenceCAS_PersistFailure (0.00s)
+=== RUN   TestNativeEvidenceCAS_Envtest
+--- PASS: TestNativeEvidenceCAS_Envtest (4.73s)
+=== RUN   TestMCPMember_WriteToolsAreScopeGated
+--- PASS: TestMCPMember_WriteToolsAreScopeGated (0.00s)
+PASS
+ok  	github.com/triageagent-dev/x-ray/v2/internal/xray	5.602s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore	1.748s
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/xray	2.101s
+ok  	github.com/triageagent-dev/x-ray/v2/internal/xray	11.101s

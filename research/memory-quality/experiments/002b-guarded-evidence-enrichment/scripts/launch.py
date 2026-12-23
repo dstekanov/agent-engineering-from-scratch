@@ -8,16 +8,19 @@ batch.mkdir()
 def execute(task):
     case, index, *args = task
     run = '-'.join(map(str, task))
+    reporting = os.environ.get("DRIVER") == "report"
+    tree = "base" if reporting and args[0]=="A" else "src"
+    binaries = work/(tree+"-bin")
     d = batch / run
     d.mkdir()
-    (d/'config').symlink_to(work/'src/config')
-    (d/'fixture.json').symlink_to(root.parent/'002-evidence-preservation/datasets/fixture.json')
+    (d/'config').symlink_to(work/tree/'config')
+    (d/'fixture.json').symlink_to(root/'fixtures/reporting.json' if reporting else root.parent/'002-evidence-preservation/datasets/fixture.json')
     env = dict(PATH=os.environ['PATH'], HOME=str(d), TMPDIR='/tmp', GOGC='100',
-               KUBEBUILDER_ASSETS=os.environ['KUBEBUILDER_ASSETS'], XRAY_BIN=str(work/'src-bin/xray'))
+               KUBEBUILDER_ASSETS=os.environ['KUBEBUILDER_ASSETS'], XRAY_BIN=str(binaries/'xray'))
     start=time.time()
     status='bootstrap'
     with (d/'dev.log').open('x') as log:
-        dev=subprocess.Popen([work/'src-bin/devenv'],cwd=d,env=env,stdout=log,stderr=log)
+        dev=subprocess.Popen([binaries/'devenv'],cwd=d,env=env,stdout=log,stderr=log)
         try:
             for _ in range(400):
                 if 'MCP token secret ready' in (d/'dev.log').read_text(): break
@@ -37,7 +40,13 @@ def execute(task):
             (d/'run.json').write_text(json.dumps(dict(run=run,start=start,end=time.time(),exit=status)))
 jobs=[]
 for case in sys.argv[4:]:
-    if case=='S17':
+    if os.environ.get("DRIVER") == "report":
+        stores=json.loads((root/'fixtures/reporting.json').read_text())['stores']
+        if '-' in case:
+            jobs.append(tuple(case.split('-')))
+        else:
+            jobs.extend((case,i+1,arm) for i in range(stores[case]) for arm in ('C' if case=='S08' else 'ABC'))
+    elif case=='S17':
         jobs += [(case,1,n,m,1000) for n in (1,10,100,1000) for m in ('legacy','guard','retry')]
     else:
         jobs += [(case,i+1) for i in range(10 if case in ('S02','S04','S13') else 3)]

@@ -35,6 +35,8 @@ import (
 
 type row map[string]any
 
+var supplement func(string)
+var observeAPI func(*http.Response)
 var ctx = context.Background()
 var k client.Client
 var enc *json.Encoder
@@ -95,6 +97,9 @@ func relay(cfg *rest.Config) {
 	fault.Store("")
 	p.ModifyResponse = func(r *http.Response) error {
 		if strings.Contains(r.Request.URL.Path, "/memorycells/") {
+			if observeAPI != nil {
+				observeAPI(r)
+			}
 			emit("api", row{"path": r.Request.URL.Path, "method": r.Request.Method, "code": r.StatusCode})
 			if r.Request.Method == "PUT" && fault.CompareAndSwap("lost", "") {
 				return fmt.Errorf("injected response loss")
@@ -671,6 +676,11 @@ func main() {
 		b = connect(addr)
 	} else {
 		b = connect(other)
+	}
+	if supplement != nil {
+		supplement(addr)
+		emit("done", row{})
+		return
 	}
 	if scenario != "S17" && scenario != "S03" && scenario != "S12" {
 		for _, id := range []string{"e1", "e2", "e3", "ew", "ec"} {
