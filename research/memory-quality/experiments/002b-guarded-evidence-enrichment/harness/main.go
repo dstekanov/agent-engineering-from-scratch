@@ -25,6 +25,7 @@ import (
 
 	m "github.com/triageagent-dev/x-ray/v2/api/v1"
 	sdk "github.com/triageagent-dev/x-ray/v2/pkg/xray"
+	apierrors "k8s.io/apimachinery/pkg/api/errors"
 	meta "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/runtime"
 	"k8s.io/client-go/rest"
@@ -47,6 +48,7 @@ var arrived, release chan struct{}
 var seq atomic.Int64
 var services []*exec.Cmd
 var a, b *sdk.Client
+var clients [50]*sdk.Client
 
 func check(e error) {
 	if e != nil {
@@ -459,8 +461,8 @@ func competition(addr, second string, n int, retry bool, round int) {
 		if second != "" {
 			cs[i] = []*sdk.Client{a, b}[i]
 		} else {
-			cs[i] = connect(addr)
-			defer cs[i].Close()
+			cs[i] = clients[i]
+
 		}
 	}
 	var group sync.WaitGroup
@@ -554,9 +556,17 @@ func performance(size int, mode string, count int) {
 	check(k.Update(ctx, x))
 	for j := -5; j < count; j++ {
 		if j > -5 {
-			x = read(x)
-			x.Spec.EvidenceRefs = base
-			check(k.Update(ctx, x))
+			for tries := 0; ; tries++ {
+				x = read(x)
+				x.Spec.EvidenceRefs = base
+				err := k.Update(ctx, x)
+				if apierrors.IsConflict(err) && tries < 5 {
+					emit("reset409", row{"index": j})
+					continue
+				}
+				check(err)
+				break
+			}
 		}
 		before := read(x)
 		mirror(a, before)
@@ -596,6 +606,8 @@ func performance(size int, mode string, count int) {
 	}
 }
 func main() {
+	http.DefaultTransport.(*http.Transport).MaxIdleConnsPerHost = 128
+	http.DefaultTransport.(*http.Transport).MaxIdleConns = 512
 	scenario = os.Args[1]
 	run = os.Args[2]
 	f, e := os.OpenFile("trace.gz", os.O_CREATE|os.O_EXCL|os.O_WRONLY, 0600)
@@ -648,6 +660,10 @@ func main() {
 	}
 	switch scenario {
 	case "S03":
+		for i := range clients {
+			clients[i] = connect(addr)
+			defer clients[i].Close()
+		}
 		for r := 0; r < 10; r++ {
 			for _, n := range []int{2, 5, 10, 25, 50} {
 				for _, retry := range []bool{false, true} {

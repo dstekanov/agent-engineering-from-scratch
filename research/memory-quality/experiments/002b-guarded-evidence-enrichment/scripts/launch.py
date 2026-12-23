@@ -27,7 +27,7 @@ def execute(task):
             token=subprocess.check_output(['kubectl','--kubeconfig','.devenv/kubeconfig','-n','xray','get','secret','xray-mcp-token','-o','jsonpath={.data.token}'],cwd=d,env=env)
             env['MCP_TEST']=base64.b64decode(token).decode()
             with (d/'client.log').open('x') as out:
-                status=subprocess.call([work/'driver',case,run,*map(str,args)],cwd=d,env=env,stdout=out,stderr=out)
+                status=subprocess.call([work/os.environ.get('DRIVER','driver'),case,run,*map(str,args)],cwd=d,env=env,stdout=out,stderr=out)
         except Exception as exc:
             status=type(exc).__name__
         finally:
