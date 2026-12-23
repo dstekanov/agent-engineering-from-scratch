@@ -380,7 +380,7 @@ func basic() {
 				x.Spec.Origin = v
 			}
 			check(k.Create(ctx, x))
-			if v != "other" && v != "private" {
+			if v != "other" && v != "private" && v != "managed" {
 				ready(x)
 			}
 			emit("before", row{"cr": read(x)})
