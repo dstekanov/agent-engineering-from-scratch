@@ -513,13 +513,22 @@ func competition(addr, second string, n int, retry bool, round int) {
 }
 func indexing() {
 	x := cell("c1")
-	check(k.Create(ctx, x))
 	for j := 0; j < 5; j++ {
-		if j > 0 {
+		arrived = make(chan struct{})
+		release = make(chan struct{})
+		fault.Store("hold")
+		if j == 0 {
+			check(k.Create(ctx, x))
+		} else {
 			x = read(x)
 			x.Spec.Embedding = ""
 			x.Annotations = nil
 			check(k.Update(ctx, x))
+		}
+		select {
+		case <-arrived:
+		case <-time.After(8 * time.Second):
+			panic("index write")
 		}
 		before := read(x)
 		emit("before", row{"cr": before})
@@ -527,6 +536,7 @@ func indexing() {
 		if j == 4 {
 			attempt(ctx, a, old, "parallel")
 		}
+		close(release)
 		y := until(x, func(y *m.MemoryCell) bool { return y.Spec.Embedding != "" && y.Status.Indexed })
 		emit("indexed", row{"cr": y})
 		if j < 4 {
