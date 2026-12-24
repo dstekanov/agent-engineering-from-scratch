@@ -5,3 +5,5 @@ The reviewed Experiment 001 originals live beside the [frozen dataset](../experi
 - [Experiment 002](../experiments/002-evidence-preservation/ARTIFACTS.md) preserves the original Native MCP traces and Kubernetes readbacks from 51 baseline stores and three separate admin controls, with fixture hashes and an independent verification receipt.
 
 - [Experiment 002-B](../experiments/002b-guarded-evidence-enrichment/ARTIFACTS.md) includes matched A/B traces, guarded and mixed-writer schedules, reporting-service replication and preserved incomplete batches.
+
+- [Experiment 004](../experiments/004-relation-aware-memory-refutation/ARTIFACTS.md) preserves three Go and three Native passes, including raw SDK transport bodies, persisted lifecycle snapshots, simulated decisions and a separate [verification receipt](../experiments/004-relation-aware-memory-refutation/verification/receipt.json).
