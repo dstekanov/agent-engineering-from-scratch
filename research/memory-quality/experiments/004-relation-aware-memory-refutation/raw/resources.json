@@ -1,0 +1,62 @@
+{
+  "go-1.jsonl.gz": {
+    "rows": 537,
+    "clock_user_sys_seconds": [
+      0.8,
+      0.03,
+      0.02
+    ],
+    "rss_bytes": 36847616,
+    "posts": 0
+  },
+  "go-2.jsonl.gz": {
+    "rows": 537,
+    "clock_user_sys_seconds": [
+      0.03,
+      0.02,
+      0.0
+    ],
+    "rss_bytes": 37158912,
+    "posts": 0
+  },
+  "go-3.jsonl.gz": {
+    "rows": 537,
+    "clock_user_sys_seconds": [
+      0.02,
+      0.02,
+      0.0
+    ],
+    "rss_bytes": 37257216,
+    "posts": 0
+  },
+  "native-1.jsonl.gz": {
+    "rows": 4293,
+    "clock_user_sys_seconds": [
+      18.45,
+      8.54,
+      4.51
+    ],
+    "rss_bytes": 289701888,
+    "posts": 2420
+  },
+  "native-2.jsonl.gz": {
+    "rows": 4289,
+    "clock_user_sys_seconds": [
+      16.41,
+      9.55,
+      5.02
+    ],
+    "rss_bytes": 279134208,
+    "posts": 2416
+  },
+  "native-3.jsonl.gz": {
+    "rows": 4290,
+    "clock_user_sys_seconds": [
+      16.6,
+      8.26,
+      4.42
+    ],
+    "rss_bytes": 284360704,
+    "posts": 2417
+  }
+}
