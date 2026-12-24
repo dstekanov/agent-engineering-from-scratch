@@ -1,0 +1,16 @@
+=== RUN   TestStore_ContextSpreadsActivationOverLinks
+--- PASS: TestStore_ContextSpreadsActivationOverLinks (0.00s)
+=== RUN   TestStore_AddLinkRulesCapAndEviction
+--- PASS: TestStore_AddLinkRulesCapAndEviction (0.00s)
+=== RUN   TestStore_RefuteCascadesOneHopToDerivedCitations
+--- PASS: TestStore_RefuteCascadesOneHopToDerivedCitations (0.00s)
+PASS
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore	0.703s
+=== RUN   TestMCPMember_RefuteNeverCascadesOntoOthersCells
+--- PASS: TestMCPMember_RefuteNeverCascadesOntoOthersCells (0.00s)
+=== RUN   TestRefute_RetiresCellAndCascadesToDerivedCitations
+--- PASS: TestRefute_RetiresCellAndCascadesToDerivedCitations (0.00s)
+=== RUN   TestMCP_RefuteAndConsolidateTools
+--- PASS: TestMCP_RefuteAndConsolidateTools (0.00s)
+PASS
+ok  	github.com/triageagent-dev/x-ray/v2/internal/xray	0.864s
