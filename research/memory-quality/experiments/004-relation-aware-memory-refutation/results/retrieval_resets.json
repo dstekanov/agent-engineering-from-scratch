@@ -1,0 +1,692 @@
+{
+ "1": {
+  "after": {
+   "KEEP_ACTIVE_active": [
+    140,
+    245
+   ],
+   "KEEP_ACTIVE_active_missing_search": [
+    110,
+    140
+   ],
+   "KEEP_ACTIVE_context": [
+    25,
+    245
+   ],
+   "KEEP_ACTIVE_fetch": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_search": [
+    30,
+    245
+   ],
+   "REQUIRES_REEVALUATION_active": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_active_missing_search": [
+    0,
+    0
+   ],
+   "REQUIRES_REEVALUATION_context": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_fetch": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_search": [
+    0,
+    15
+   ],
+   "RETIRE_active": [
+    70,
+    155
+   ],
+   "RETIRE_active_missing_search": [
+    35,
+    70
+   ],
+   "RETIRE_context": [
+    35,
+    155
+   ],
+   "RETIRE_fetch": [
+    155,
+    155
+   ],
+   "RETIRE_search": [
+    35,
+    155
+   ],
+   "context_graph": [
+    70,
+    555
+   ],
+   "correction10": [
+    5,
+    10
+   ],
+   "correction3": [
+    5,
+    10
+   ],
+   "correction5": [
+    5,
+    10
+   ],
+   "evidence_active": [
+    205,
+    205
+   ],
+   "evidence_context": [
+    0,
+    205
+   ],
+   "evidence_fetch": [
+    205,
+    205
+   ],
+   "evidence_search": [
+    135,
+    205
+   ],
+   "links_unchanged": [
+    235,
+    235
+   ],
+   "sufficient_source_active": [
+    185,
+    185
+   ],
+   "sufficient_source_context": [
+    0,
+    185
+   ],
+   "sufficient_source_fetch": [
+    185,
+    185
+   ],
+   "sufficient_source_search": [
+    130,
+    185
+   ]
+  },
+  "before": {
+   "KEEP_ACTIVE_active": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_active_missing_search": [
+    115,
+    245
+   ],
+   "KEEP_ACTIVE_context": [
+    135,
+    245
+   ],
+   "KEEP_ACTIVE_fetch": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_search": [
+    130,
+    245
+   ],
+   "REQUIRES_REEVALUATION_active": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_active_missing_search": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_context": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_fetch": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_search": [
+    15,
+    15
+   ],
+   "RETIRE_active": [
+    155,
+    155
+   ],
+   "RETIRE_active_missing_search": [
+    35,
+    155
+   ],
+   "RETIRE_context": [
+    120,
+    155
+   ],
+   "RETIRE_fetch": [
+    155,
+    155
+   ],
+   "RETIRE_search": [
+    120,
+    155
+   ],
+   "context_graph": [
+    555,
+    555
+   ],
+   "correction10": [
+    10,
+    10
+   ],
+   "correction3": [
+    10,
+    10
+   ],
+   "correction5": [
+    10,
+    10
+   ],
+   "evidence_active": [
+    205,
+    205
+   ],
+   "evidence_context": [
+    0,
+    205
+   ],
+   "evidence_fetch": [
+    205,
+    205
+   ],
+   "evidence_search": [
+    135,
+    205
+   ],
+   "links_unchanged": [
+    235,
+    235
+   ],
+   "sufficient_source_active": [
+    185,
+    185
+   ],
+   "sufficient_source_context": [
+    0,
+    185
+   ],
+   "sufficient_source_fetch": [
+    185,
+    185
+   ],
+   "sufficient_source_search": [
+    130,
+    185
+   ]
+  }
+ },
+ "2": {
+  "after": {
+   "KEEP_ACTIVE_active": [
+    140,
+    245
+   ],
+   "KEEP_ACTIVE_active_missing_search": [
+    110,
+    140
+   ],
+   "KEEP_ACTIVE_context": [
+    25,
+    245
+   ],
+   "KEEP_ACTIVE_fetch": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_search": [
+    30,
+    245
+   ],
+   "REQUIRES_REEVALUATION_active": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_active_missing_search": [
+    0,
+    0
+   ],
+   "REQUIRES_REEVALUATION_context": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_fetch": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_search": [
+    0,
+    15
+   ],
+   "RETIRE_active": [
+    70,
+    155
+   ],
+   "RETIRE_active_missing_search": [
+    35,
+    70
+   ],
+   "RETIRE_context": [
+    35,
+    155
+   ],
+   "RETIRE_fetch": [
+    155,
+    155
+   ],
+   "RETIRE_search": [
+    35,
+    155
+   ],
+   "context_graph": [
+    70,
+    555
+   ],
+   "correction10": [
+    5,
+    10
+   ],
+   "correction3": [
+    5,
+    10
+   ],
+   "correction5": [
+    5,
+    10
+   ],
+   "evidence_active": [
+    205,
+    205
+   ],
+   "evidence_context": [
+    0,
+    205
+   ],
+   "evidence_fetch": [
+    205,
+    205
+   ],
+   "evidence_search": [
+    135,
+    205
+   ],
+   "links_unchanged": [
+    235,
+    235
+   ],
+   "sufficient_source_active": [
+    185,
+    185
+   ],
+   "sufficient_source_context": [
+    0,
+    185
+   ],
+   "sufficient_source_fetch": [
+    185,
+    185
+   ],
+   "sufficient_source_search": [
+    130,
+    185
+   ]
+  },
+  "before": {
+   "KEEP_ACTIVE_active": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_active_missing_search": [
+    115,
+    245
+   ],
+   "KEEP_ACTIVE_context": [
+    135,
+    245
+   ],
+   "KEEP_ACTIVE_fetch": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_search": [
+    130,
+    245
+   ],
+   "REQUIRES_REEVALUATION_active": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_active_missing_search": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_context": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_fetch": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_search": [
+    15,
+    15
+   ],
+   "RETIRE_active": [
+    155,
+    155
+   ],
+   "RETIRE_active_missing_search": [
+    35,
+    155
+   ],
+   "RETIRE_context": [
+    120,
+    155
+   ],
+   "RETIRE_fetch": [
+    155,
+    155
+   ],
+   "RETIRE_search": [
+    120,
+    155
+   ],
+   "context_graph": [
+    555,
+    555
+   ],
+   "correction10": [
+    10,
+    10
+   ],
+   "correction3": [
+    10,
+    10
+   ],
+   "correction5": [
+    10,
+    10
+   ],
+   "evidence_active": [
+    205,
+    205
+   ],
+   "evidence_context": [
+    0,
+    205
+   ],
+   "evidence_fetch": [
+    205,
+    205
+   ],
+   "evidence_search": [
+    135,
+    205
+   ],
+   "links_unchanged": [
+    235,
+    235
+   ],
+   "sufficient_source_active": [
+    185,
+    185
+   ],
+   "sufficient_source_context": [
+    0,
+    185
+   ],
+   "sufficient_source_fetch": [
+    185,
+    185
+   ],
+   "sufficient_source_search": [
+    130,
+    185
+   ]
+  }
+ },
+ "3": {
+  "after": {
+   "KEEP_ACTIVE_active": [
+    140,
+    245
+   ],
+   "KEEP_ACTIVE_active_missing_search": [
+    110,
+    140
+   ],
+   "KEEP_ACTIVE_context": [
+    25,
+    245
+   ],
+   "KEEP_ACTIVE_fetch": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_search": [
+    30,
+    245
+   ],
+   "REQUIRES_REEVALUATION_active": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_active_missing_search": [
+    0,
+    0
+   ],
+   "REQUIRES_REEVALUATION_context": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_fetch": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_search": [
+    0,
+    15
+   ],
+   "RETIRE_active": [
+    70,
+    155
+   ],
+   "RETIRE_active_missing_search": [
+    35,
+    70
+   ],
+   "RETIRE_context": [
+    35,
+    155
+   ],
+   "RETIRE_fetch": [
+    155,
+    155
+   ],
+   "RETIRE_search": [
+    35,
+    155
+   ],
+   "context_graph": [
+    70,
+    555
+   ],
+   "correction10": [
+    5,
+    10
+   ],
+   "correction3": [
+    5,
+    10
+   ],
+   "correction5": [
+    5,
+    10
+   ],
+   "evidence_active": [
+    205,
+    205
+   ],
+   "evidence_context": [
+    0,
+    205
+   ],
+   "evidence_fetch": [
+    205,
+    205
+   ],
+   "evidence_search": [
+    135,
+    205
+   ],
+   "links_unchanged": [
+    235,
+    235
+   ],
+   "sufficient_source_active": [
+    185,
+    185
+   ],
+   "sufficient_source_context": [
+    0,
+    185
+   ],
+   "sufficient_source_fetch": [
+    185,
+    185
+   ],
+   "sufficient_source_search": [
+    130,
+    185
+   ]
+  },
+  "before": {
+   "KEEP_ACTIVE_active": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_active_missing_search": [
+    115,
+    245
+   ],
+   "KEEP_ACTIVE_context": [
+    135,
+    245
+   ],
+   "KEEP_ACTIVE_fetch": [
+    245,
+    245
+   ],
+   "KEEP_ACTIVE_search": [
+    130,
+    245
+   ],
+   "REQUIRES_REEVALUATION_active": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_active_missing_search": [
+    0,
+    15
+   ],
+   "REQUIRES_REEVALUATION_context": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_fetch": [
+    15,
+    15
+   ],
+   "REQUIRES_REEVALUATION_search": [
+    15,
+    15
+   ],
+   "RETIRE_active": [
+    155,
+    155
+   ],
+   "RETIRE_active_missing_search": [
+    35,
+    155
+   ],
+   "RETIRE_context": [
+    120,
+    155
+   ],
+   "RETIRE_fetch": [
+    155,
+    155
+   ],
+   "RETIRE_search": [
+    120,
+    155
+   ],
+   "context_graph": [
+    555,
+    555
+   ],
+   "correction10": [
+    10,
+    10
+   ],
+   "correction3": [
+    10,
+    10
+   ],
+   "correction5": [
+    10,
+    10
+   ],
+   "evidence_active": [
+    205,
+    205
+   ],
+   "evidence_context": [
+    0,
+    205
+   ],
+   "evidence_fetch": [
+    205,
+    205
+   ],
+   "evidence_search": [
+    135,
+    205
+   ],
+   "links_unchanged": [
+    235,
+    235
+   ],
+   "sufficient_source_active": [
+    185,
+    185
+   ],
+   "sufficient_source_context": [
+    0,
+    185
+   ],
+   "sufficient_source_fetch": [
+    185,
+    185
+   ],
+   "sufficient_source_search": [
+    130,
+    185
+   ]
+  }
+ }
+}

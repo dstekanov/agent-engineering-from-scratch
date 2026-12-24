@@ -1,0 +1,9277 @@
+{
+ "g001": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 8250,
+   "native_ns": 382792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 7833,
+   "native_ns": 503375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 7125,
+   "native_ns": 1107125,
+   "reset": 3
+  }
+ ],
+ "g002": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 642833,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2708,
+   "native_ns": 417958,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 269958,
+   "reset": 3
+  }
+ ],
+ "g003": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4792,
+   "native_ns": 392625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3709,
+   "native_ns": 371500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3417,
+   "native_ns": 289625,
+   "reset": 3
+  }
+ ],
+ "g004": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 252416,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 369708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 277750,
+   "reset": 3
+  }
+ ],
+ "g005": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 283000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2916,
+   "native_ns": 898917,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 262083,
+   "reset": 3
+  }
+ ],
+ "g006": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 259750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 381708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 195625,
+   "reset": 3
+  }
+ ],
+ "g007": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2625,
+   "native_ns": 215083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 343583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 210958,
+   "reset": 3
+  }
+ ],
+ "g008": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1791,
+   "native_ns": 220542,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 300167,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 199583,
+   "reset": 3
+  }
+ ],
+ "g009": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 228917,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 263000,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 209708,
+   "reset": 3
+  }
+ ],
+ "g010": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1709,
+   "native_ns": 249250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 293125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 218750,
+   "reset": 3
+  }
+ ],
+ "g011": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 225584,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 307916,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 206292,
+   "reset": 3
+  }
+ ],
+ "g012": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 217583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 278000,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 205125,
+   "reset": 3
+  }
+ ],
+ "g013": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 268625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 888167,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 486083,
+   "reset": 3
+  }
+ ],
+ "g014": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 280583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 248125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 199833,
+   "reset": 3
+  }
+ ],
+ "g015": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 280541,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1292,
+   "native_ns": 260250,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 178416,
+   "reset": 3
+  }
+ ],
+ "g016": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 289542,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 284458,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 222750,
+   "reset": 3
+  }
+ ],
+ "g017": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 419667,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 241625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 257541,
+   "reset": 3
+  }
+ ],
+ "g018": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4125,
+   "native_ns": 272083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 304583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 186458,
+   "reset": 3
+  }
+ ],
+ "g019": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 254375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 263125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 220000,
+   "reset": 3
+  }
+ ],
+ "g020": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 307791,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 238208,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 232625,
+   "reset": 3
+  }
+ ],
+ "g021": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 262125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2459,
+   "native_ns": 258083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 295375,
+   "reset": 3
+  }
+ ],
+ "g022": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 233375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 226833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 276417,
+   "reset": 3
+  }
+ ],
+ "g023": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 301042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2541,
+   "native_ns": 203625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 286417,
+   "reset": 3
+  }
+ ],
+ "g024": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2625,
+   "native_ns": 270875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 214250,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 318041,
+   "reset": 3
+  }
+ ],
+ "g025": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 261792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 273875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 263459,
+   "reset": 3
+  }
+ ],
+ "g026": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 275875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1834,
+   "native_ns": 234084,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 192250,
+   "reset": 3
+  }
+ ],
+ "g027": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 333708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 274750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 236209,
+   "reset": 3
+  }
+ ],
+ "g028": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 337750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 270500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2750,
+   "native_ns": 253291,
+   "reset": 3
+  }
+ ],
+ "g029": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 208792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 242416,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2209,
+   "native_ns": 264083,
+   "reset": 3
+  }
+ ],
+ "g030": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 406083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 434584,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 214875,
+   "reset": 3
+  }
+ ],
+ "g031": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3750,
+   "native_ns": 227250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3583,
+   "native_ns": 321583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3084,
+   "native_ns": 274375,
+   "reset": 3
+  }
+ ],
+ "g032": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2209,
+   "native_ns": 234125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 222083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3625,
+   "native_ns": 199042,
+   "reset": 3
+  }
+ ],
+ "g033": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 200250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2917,
+   "native_ns": 248708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 230708,
+   "reset": 3
+  }
+ ],
+ "g034": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 207875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 233708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 233084,
+   "reset": 3
+  }
+ ],
+ "g035": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2542,
+   "native_ns": 228042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 225458,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 317875,
+   "reset": 3
+  }
+ ],
+ "g036": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2166,
+   "native_ns": 184083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2792,
+   "native_ns": 196959,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 209334,
+   "reset": 3
+  }
+ ],
+ "g037": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4333,
+   "native_ns": 220667,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3083,
+   "native_ns": 209833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3083,
+   "native_ns": 201750,
+   "reset": 3
+  }
+ ],
+ "g038": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2291,
+   "native_ns": 197750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 264833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 211084,
+   "reset": 3
+  }
+ ],
+ "g039": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 254750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 219375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 213042,
+   "reset": 3
+  }
+ ],
+ "g040": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 264208,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 233083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2625,
+   "native_ns": 205667,
+   "reset": 3
+  }
+ ],
+ "g041": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 231042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 174625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 181750,
+   "reset": 3
+  }
+ ],
+ "g042": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 202167,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 220958,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 180375,
+   "reset": 3
+  }
+ ],
+ "g043": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 248333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 200500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 229083,
+   "reset": 3
+  }
+ ],
+ "g044": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 283625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1791,
+   "native_ns": 211291,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 231125,
+   "reset": 3
+  }
+ ],
+ "g045": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 235583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 213667,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 250208,
+   "reset": 3
+  }
+ ],
+ "g046": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 233375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 198333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 250958,
+   "reset": 3
+  }
+ ],
+ "g047": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 251708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 222209,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 287125,
+   "reset": 3
+  }
+ ],
+ "g048": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 259375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1416,
+   "native_ns": 188792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1334,
+   "native_ns": 275208,
+   "reset": 3
+  }
+ ],
+ "g049": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 398541,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3583,
+   "native_ns": 236542,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2667,
+   "native_ns": 347375,
+   "reset": 3
+  }
+ ],
+ "g050": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 312333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 209709,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 310584,
+   "reset": 3
+  }
+ ],
+ "g051": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 279583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 213750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 389083,
+   "reset": 3
+  }
+ ],
+ "g052": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 258250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 297791,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1291,
+   "native_ns": 348209,
+   "reset": 3
+  }
+ ],
+ "g053": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 6250,
+   "native_ns": 374958,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1291,
+   "native_ns": 226709,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 728000,
+   "reset": 3
+  }
+ ],
+ "g054": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4667,
+   "native_ns": 253292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 224750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 656334,
+   "reset": 3
+  }
+ ],
+ "g055": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 22084,
+   "native_ns": 546625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 266083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 311208,
+   "reset": 3
+  }
+ ],
+ "g056": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 10000,
+   "native_ns": 252708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 298958,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1916,
+   "native_ns": 313125,
+   "reset": 3
+  }
+ ],
+ "g057": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 7042,
+   "native_ns": 256500,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 1571750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 297917,
+   "reset": 3
+  }
+ ],
+ "g058": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4000,
+   "native_ns": 286875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 817416,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1791,
+   "native_ns": 323209,
+   "reset": 3
+  }
+ ],
+ "g059": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2958,
+   "native_ns": 358750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2834,
+   "native_ns": 769250,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2959,
+   "native_ns": 502125,
+   "reset": 3
+  }
+ ],
+ "g060": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3667,
+   "native_ns": 257833,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2334,
+   "native_ns": 660625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 233500,
+   "reset": 3
+  }
+ ],
+ "g061": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3375,
+   "native_ns": 260542,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 839084,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 297959,
+   "reset": 3
+  }
+ ],
+ "g062": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2667,
+   "native_ns": 242083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 1355458,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 293542,
+   "reset": 3
+  }
+ ],
+ "g063": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2583,
+   "native_ns": 316042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 7321333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 301875,
+   "reset": 3
+  }
+ ],
+ "g064": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 347583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 1069250,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 304958,
+   "reset": 3
+  }
+ ],
+ "g065": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2459,
+   "native_ns": 259709,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 3933166,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 570375,
+   "reset": 3
+  }
+ ],
+ "g066": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2459,
+   "native_ns": 333708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 483584,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2917,
+   "native_ns": 265292,
+   "reset": 3
+  }
+ ],
+ "g067": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3000,
+   "native_ns": 279083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 626125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 254541,
+   "reset": 3
+  }
+ ],
+ "g068": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 288875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 366459,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1291,
+   "native_ns": 373416,
+   "reset": 3
+  }
+ ],
+ "g069": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4542,
+   "native_ns": 356709,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 575875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2667,
+   "native_ns": 885541,
+   "reset": 3
+  }
+ ],
+ "g070": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 274750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3334,
+   "native_ns": 405208,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3583,
+   "native_ns": 676625,
+   "reset": 3
+  }
+ ],
+ "g071": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 248792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 412333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 1269500,
+   "reset": 3
+  }
+ ],
+ "g072": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1791,
+   "native_ns": 268708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 505959,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 555458,
+   "reset": 3
+  }
+ ],
+ "g073": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2291,
+   "native_ns": 285041,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 316792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 720792,
+   "reset": 3
+  }
+ ],
+ "g074": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 233791,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 302417,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 420792,
+   "reset": 3
+  }
+ ],
+ "g075": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 272042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 359292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 579750,
+   "reset": 3
+  }
+ ],
+ "g076": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3750,
+   "native_ns": 255666,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2334,
+   "native_ns": 281625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 305333,
+   "reset": 3
+  }
+ ],
+ "g077": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 312750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 316041,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 7750,
+   "native_ns": 589208,
+   "reset": 3
+  }
+ ],
+ "g078": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 290333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 30834,
+   "native_ns": 450792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3125,
+   "native_ns": 323000,
+   "reset": 3
+  }
+ ],
+ "g079": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 306166,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 40541,
+   "native_ns": 370541,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4875,
+   "native_ns": 325792,
+   "reset": 3
+  }
+ ],
+ "g080": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 265459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4042,
+   "native_ns": 267042,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4667,
+   "native_ns": 310541,
+   "reset": 3
+  }
+ ],
+ "g081": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 268625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3083,
+   "native_ns": 302834,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 5542,
+   "native_ns": 339250,
+   "reset": 3
+  }
+ ],
+ "g082": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 243375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 261333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2625,
+   "native_ns": 326541,
+   "reset": 3
+  }
+ ],
+ "g083": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 6417,
+   "native_ns": 307167,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 250750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2916,
+   "native_ns": 271208,
+   "reset": 3
+  }
+ ],
+ "g084": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3292,
+   "native_ns": 308000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 290083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 297875,
+   "reset": 3
+  }
+ ],
+ "g085": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3625,
+   "native_ns": 304625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 346375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 300917,
+   "reset": 3
+  }
+ ],
+ "g086": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3542,
+   "native_ns": 273541,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 276083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 272500,
+   "reset": 3
+  }
+ ],
+ "g087": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3750,
+   "native_ns": 232916,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 278708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 271166,
+   "reset": 3
+  }
+ ],
+ "g088": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3209,
+   "native_ns": 240666,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 225667,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 203584,
+   "reset": 3
+  }
+ ],
+ "g089": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3584,
+   "native_ns": 207833,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2166,
+   "native_ns": 218709,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 230625,
+   "reset": 3
+  }
+ ],
+ "g090": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 5250,
+   "native_ns": 202084,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3333,
+   "native_ns": 229125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3041,
+   "native_ns": 247958,
+   "reset": 3
+  }
+ ],
+ "g091": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3875,
+   "native_ns": 259875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 232875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2958,
+   "native_ns": 228583,
+   "reset": 3
+  }
+ ],
+ "g092": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 229375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 224709,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2541,
+   "native_ns": 216166,
+   "reset": 3
+  }
+ ],
+ "g093": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 243709,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3791,
+   "native_ns": 352666,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 210125,
+   "reset": 3
+  }
+ ],
+ "g094": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3041,
+   "native_ns": 201708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 271583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 224250,
+   "reset": 3
+  }
+ ],
+ "g095": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 311459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 245500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 249084,
+   "reset": 3
+  }
+ ],
+ "g096": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3042,
+   "native_ns": 239292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 247375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 227375,
+   "reset": 3
+  }
+ ],
+ "g097": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 272875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 248625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 223500,
+   "reset": 3
+  }
+ ],
+ "g098": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3208,
+   "native_ns": 231083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 290209,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 229292,
+   "reset": 3
+  }
+ ],
+ "g099": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1416,
+   "native_ns": 221167,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 234291,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1709,
+   "native_ns": 225875,
+   "reset": 3
+  }
+ ],
+ "g100": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 488167,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2459,
+   "native_ns": 305000,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 286875,
+   "reset": 3
+  }
+ ],
+ "g101": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 244541,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 215583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1459,
+   "native_ns": 215166,
+   "reset": 3
+  }
+ ],
+ "g102": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3125,
+   "native_ns": 239541,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 286417,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2750,
+   "native_ns": 291125,
+   "reset": 3
+  }
+ ],
+ "g103": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 214459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 239375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 331167,
+   "reset": 3
+  }
+ ],
+ "g104": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 209500,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 206459,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1334,
+   "native_ns": 311000,
+   "reset": 3
+  }
+ ],
+ "g105": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 200458,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 246333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1208,
+   "native_ns": 300750,
+   "reset": 3
+  }
+ ],
+ "g106": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1334,
+   "native_ns": 273291,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1292,
+   "native_ns": 317166,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1584,
+   "native_ns": 303375,
+   "reset": 3
+  }
+ ],
+ "g107": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1416,
+   "native_ns": 261792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 309667,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 380166,
+   "reset": 3
+  }
+ ],
+ "g108": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 223208,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 283292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 460500,
+   "reset": 3
+  }
+ ],
+ "g109": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 248917,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 250875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 323791,
+   "reset": 3
+  }
+ ],
+ "g110": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 229333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 664709,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 343208,
+   "reset": 3
+  }
+ ],
+ "g111": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 294791,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 260500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2166,
+   "native_ns": 455083,
+   "reset": 3
+  }
+ ],
+ "g112": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1416,
+   "native_ns": 266125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 280875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 521125,
+   "reset": 3
+  }
+ ],
+ "g113": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 313583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 281000,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 349708,
+   "reset": 3
+  }
+ ],
+ "g114": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 345000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 310042,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 309167,
+   "reset": 3
+  }
+ ],
+ "g115": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 304292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 348375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 306041,
+   "reset": 3
+  }
+ ],
+ "g116": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 479167,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 415084,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 294166,
+   "reset": 3
+  }
+ ],
+ "g117": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 268917,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 239167,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 289084,
+   "reset": 3
+  }
+ ],
+ "g118": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 263500,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 321500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 308750,
+   "reset": 3
+  }
+ ],
+ "g119": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 260041,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 258375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 379167,
+   "reset": 3
+  }
+ ],
+ "g120": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 275459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 299000,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 316333,
+   "reset": 3
+  }
+ ],
+ "g121": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 305250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1292,
+   "native_ns": 304042,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 325333,
+   "reset": 3
+  }
+ ],
+ "g122": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 735208,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 274792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 268917,
+   "reset": 3
+  }
+ ],
+ "g123": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 942083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 287292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 268000,
+   "reset": 3
+  }
+ ],
+ "g124": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2541,
+   "native_ns": 728500,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 384750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 311500,
+   "reset": 3
+  }
+ ],
+ "g125": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 1048750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 282375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1584,
+   "native_ns": 432541,
+   "reset": 3
+  }
+ ],
+ "g126": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 771042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 274542,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 378750,
+   "reset": 3
+  }
+ ],
+ "g127": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2209,
+   "native_ns": 646541,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 294041,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 284500,
+   "reset": 3
+  }
+ ],
+ "g128": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 647916,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 251958,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 422209,
+   "reset": 3
+  }
+ ],
+ "g129": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2792,
+   "native_ns": 279792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 447083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 257417,
+   "reset": 3
+  }
+ ],
+ "g130": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 358750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 281500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 354416,
+   "reset": 3
+  }
+ ],
+ "g131": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 296792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 270875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 329709,
+   "reset": 3
+  }
+ ],
+ "g132": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 349208,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 294416,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 329458,
+   "reset": 3
+  }
+ ],
+ "g133": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1709,
+   "native_ns": 326083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 491291,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 403792,
+   "reset": 3
+  }
+ ],
+ "g134": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2542,
+   "native_ns": 338834,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 265375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 382250,
+   "reset": 3
+  }
+ ],
+ "g135": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2791,
+   "native_ns": 342125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3000,
+   "native_ns": 262500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3167,
+   "native_ns": 348542,
+   "reset": 3
+  }
+ ],
+ "g136": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 290625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2833,
+   "native_ns": 252209,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 242625,
+   "reset": 3
+  }
+ ],
+ "g137": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1916,
+   "native_ns": 596958,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 944292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2542,
+   "native_ns": 221291,
+   "reset": 3
+  }
+ ],
+ "g138": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 376458,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 970375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 285500,
+   "reset": 3
+  }
+ ],
+ "g139": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 307042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 1074291,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 219417,
+   "reset": 3
+  }
+ ],
+ "g140": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 347584,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 1620625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 201625,
+   "reset": 3
+  }
+ ],
+ "g141": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 307250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 21289292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 426709,
+   "reset": 3
+  }
+ ],
+ "g142": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2750,
+   "native_ns": 222208,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 1091209,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 231959,
+   "reset": 3
+  }
+ ],
+ "g143": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 217500,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3000,
+   "native_ns": 1367042,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3292,
+   "native_ns": 206542,
+   "reset": 3
+  }
+ ],
+ "g144": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 237083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 871458,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 209959,
+   "reset": 3
+  }
+ ],
+ "g145": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 191500,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 452125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2750,
+   "native_ns": 216250,
+   "reset": 3
+  }
+ ],
+ "g146": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 515917,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 430292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 198292,
+   "reset": 3
+  }
+ ],
+ "g147": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1834,
+   "native_ns": 212500,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 324834,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2708,
+   "native_ns": 220958,
+   "reset": 3
+  }
+ ],
+ "g148": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 286959,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 376042,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1709,
+   "native_ns": 281250,
+   "reset": 3
+  }
+ ],
+ "g149": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 265583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 803625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 236291,
+   "reset": 3
+  }
+ ],
+ "g150": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2584,
+   "native_ns": 290541,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 301708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 272959,
+   "reset": 3
+  }
+ ],
+ "g151": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3875,
+   "native_ns": 278334,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 341625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4291,
+   "native_ns": 300333,
+   "reset": 3
+  }
+ ],
+ "g152": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 258667,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 280125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 278666,
+   "reset": 3
+  }
+ ],
+ "g153": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 289334,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2541,
+   "native_ns": 311375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 327708,
+   "reset": 3
+  }
+ ],
+ "g154": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 284875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 365959,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2583,
+   "native_ns": 275584,
+   "reset": 3
+  }
+ ],
+ "g155": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3375,
+   "native_ns": 285292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 852208,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 315834,
+   "reset": 3
+  }
+ ],
+ "g156": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 7959,
+   "native_ns": 378291,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 266375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 282084,
+   "reset": 3
+  }
+ ],
+ "g157": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 5667,
+   "native_ns": 282584,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 364959,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 335208,
+   "reset": 3
+  }
+ ],
+ "g158": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 5417,
+   "native_ns": 281750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 361334,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 321083,
+   "reset": 3
+  }
+ ],
+ "g159": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 12375,
+   "native_ns": 474459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 300917,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1584,
+   "native_ns": 373375,
+   "reset": 3
+  }
+ ],
+ "g160": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 101292,
+   "native_ns": 1183459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 257584,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 297875,
+   "reset": 3
+  }
+ ],
+ "g161": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3333,
+   "native_ns": 424167,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 321125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 404083,
+   "reset": 3
+  }
+ ],
+ "g162": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2750,
+   "native_ns": 310000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 394375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 366291,
+   "reset": 3
+  }
+ ],
+ "g163": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 294084,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 289000,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 352375,
+   "reset": 3
+  }
+ ],
+ "g164": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 385416,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 317834,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 310208,
+   "reset": 3
+  }
+ ],
+ "g165": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 245209,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 546208,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 293292,
+   "reset": 3
+  }
+ ],
+ "g166": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 294667,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2709,
+   "native_ns": 505750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1834,
+   "native_ns": 334042,
+   "reset": 3
+  }
+ ],
+ "g167": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1834,
+   "native_ns": 284334,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 385083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 339333,
+   "reset": 3
+  }
+ ],
+ "g168": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 278708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 518792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 305916,
+   "reset": 3
+  }
+ ],
+ "g169": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 220125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 323917,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 218625,
+   "reset": 3
+  }
+ ],
+ "g170": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 217125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 395250,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 242334,
+   "reset": 3
+  }
+ ],
+ "g171": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 240334,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1209,
+   "native_ns": 333500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 228958,
+   "reset": 3
+  }
+ ],
+ "g172": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 211167,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 349791,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1416,
+   "native_ns": 239125,
+   "reset": 3
+  }
+ ],
+ "g173": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 269542,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 593125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 233667,
+   "reset": 3
+  }
+ ],
+ "g174": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 228292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 374166,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1292,
+   "native_ns": 262250,
+   "reset": 3
+  }
+ ],
+ "g175": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 241750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 357625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 481708,
+   "reset": 3
+  }
+ ],
+ "g176": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 338584,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1916,
+   "native_ns": 439167,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 383292,
+   "reset": 3
+  }
+ ],
+ "g177": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3292,
+   "native_ns": 508542,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 637750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 467917,
+   "reset": 3
+  }
+ ],
+ "g178": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2583,
+   "native_ns": 260166,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 411708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 374959,
+   "reset": 3
+  }
+ ],
+ "g179": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3709,
+   "native_ns": 281542,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 321791,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 263375,
+   "reset": 3
+  }
+ ],
+ "g180": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 313958,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2709,
+   "native_ns": 399500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 394041,
+   "reset": 3
+  }
+ ],
+ "g181": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3541,
+   "native_ns": 315000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 434625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 319625,
+   "reset": 3
+  }
+ ],
+ "g182": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3375,
+   "native_ns": 276292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2291,
+   "native_ns": 337375,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 312209,
+   "reset": 3
+  }
+ ],
+ "g183": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3334,
+   "native_ns": 278333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 1271084,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 258458,
+   "reset": 3
+  }
+ ],
+ "g184": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 241750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 339584,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 348083,
+   "reset": 3
+  }
+ ],
+ "g185": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 322459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 376125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 326166,
+   "reset": 3
+  }
+ ],
+ "g186": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 293750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1709,
+   "native_ns": 447583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 264167,
+   "reset": 3
+  }
+ ],
+ "g187": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2791,
+   "native_ns": 533000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2833,
+   "native_ns": 407125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 431166,
+   "reset": 3
+  }
+ ],
+ "g188": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2583,
+   "native_ns": 350125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 328916,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 288458,
+   "reset": 3
+  }
+ ],
+ "g189": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2792,
+   "native_ns": 292417,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 242666,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 312042,
+   "reset": 3
+  }
+ ],
+ "g190": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 350458,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 403459,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1916,
+   "native_ns": 323834,
+   "reset": 3
+  }
+ ],
+ "g191": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 258292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 311500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2209,
+   "native_ns": 295250,
+   "reset": 3
+  }
+ ],
+ "g192": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2291,
+   "native_ns": 291625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 261666,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 328292,
+   "reset": 3
+  }
+ ],
+ "g193": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 250125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 279792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 278833,
+   "reset": 3
+  }
+ ],
+ "g194": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 286333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 328167,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 297625,
+   "reset": 3
+  }
+ ],
+ "g195": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 198459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 225750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3417,
+   "native_ns": 240834,
+   "reset": 3
+  }
+ ],
+ "g196": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 229750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 9625,
+   "native_ns": 238416,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3458,
+   "native_ns": 227958,
+   "reset": 3
+  }
+ ],
+ "g197": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 242417,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 8584,
+   "native_ns": 237917,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 210417,
+   "reset": 3
+  }
+ ],
+ "g198": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 290000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 38667,
+   "native_ns": 234500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 195875,
+   "reset": 3
+  }
+ ],
+ "g199": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 229959,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3583,
+   "native_ns": 585833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2209,
+   "native_ns": 315833,
+   "reset": 3
+  }
+ ],
+ "g200": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 232042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2583,
+   "native_ns": 258333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 358375,
+   "reset": 3
+  }
+ ],
+ "g201": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 370125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 251458,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 256458,
+   "reset": 3
+  }
+ ],
+ "g202": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1916,
+   "native_ns": 312625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1709,
+   "native_ns": 263458,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 287708,
+   "reset": 3
+  }
+ ],
+ "g203": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 339667,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 224958,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3084,
+   "native_ns": 339667,
+   "reset": 3
+  }
+ ],
+ "g204": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 346375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2583,
+   "native_ns": 228458,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 288417,
+   "reset": 3
+  }
+ ],
+ "g205": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 283959,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 274333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3291,
+   "native_ns": 316167,
+   "reset": 3
+  }
+ ],
+ "g206": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 319750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2583,
+   "native_ns": 446833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 7667,
+   "native_ns": 299958,
+   "reset": 3
+  }
+ ],
+ "g207": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 321375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 234042,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 296209,
+   "reset": 3
+  }
+ ],
+ "g208": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2334,
+   "native_ns": 280792,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 261583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2625,
+   "native_ns": 406792,
+   "reset": 3
+  }
+ ],
+ "g209": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 346750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 233291,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2291,
+   "native_ns": 291916,
+   "reset": 3
+  }
+ ],
+ "g210": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 311000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 259208,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 383000,
+   "reset": 3
+  }
+ ],
+ "g211": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 289125,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 693625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1584,
+   "native_ns": 317334,
+   "reset": 3
+  }
+ ],
+ "g212": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 290000,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1458,
+   "native_ns": 1586250,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 320875,
+   "reset": 3
+  }
+ ],
+ "g213": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 308291,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 770417,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 295166,
+   "reset": 3
+  }
+ ],
+ "g214": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 450333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 1227792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1709,
+   "native_ns": 276042,
+   "reset": 3
+  }
+ ],
+ "g215": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 368416,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 1307875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 361041,
+   "reset": 3
+  }
+ ],
+ "g216": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 291834,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2834,
+   "native_ns": 1310833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2166,
+   "native_ns": 372667,
+   "reset": 3
+  }
+ ],
+ "g217": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 414417,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2584,
+   "native_ns": 442708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 287750,
+   "reset": 3
+  }
+ ],
+ "g218": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1375,
+   "native_ns": 412916,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 882541,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 307416,
+   "reset": 3
+  }
+ ],
+ "g219": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 292334,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 541917,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 381875,
+   "reset": 3
+  }
+ ],
+ "g220": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 315875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 386292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 290000,
+   "reset": 3
+  }
+ ],
+ "g221": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 295292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 536542,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1416,
+   "native_ns": 264125,
+   "reset": 3
+  }
+ ],
+ "g222": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 285208,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 383750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 353708,
+   "reset": 3
+  }
+ ],
+ "g223": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 287292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 427875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 310791,
+   "reset": 3
+  }
+ ],
+ "g224": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 396042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 384625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 428459,
+   "reset": 3
+  }
+ ],
+ "g225": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 331875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 391791,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1666,
+   "native_ns": 410625,
+   "reset": 3
+  }
+ ],
+ "g226": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 433708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1583,
+   "native_ns": 384792,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1541,
+   "native_ns": 370625,
+   "reset": 3
+  }
+ ],
+ "g227": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 267375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1292,
+   "native_ns": 438041,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 313000,
+   "reset": 3
+  }
+ ],
+ "g228": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 266459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 438625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1917,
+   "native_ns": 284583,
+   "reset": 3
+  }
+ ],
+ "g229": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 359417,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 348833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 493125,
+   "reset": 3
+  }
+ ],
+ "g230": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2166,
+   "native_ns": 841292,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 330708,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 351875,
+   "reset": 3
+  }
+ ],
+ "g231": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 805459,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 548709,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 363208,
+   "reset": 3
+  }
+ ],
+ "g232": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 1076416,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 459542,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2625,
+   "native_ns": 463542,
+   "reset": 3
+  }
+ ],
+ "g233": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 438709,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 456625,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 300916,
+   "reset": 3
+  }
+ ],
+ "g234": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 407042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 346709,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 340459,
+   "reset": 3
+  }
+ ],
+ "g235": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 361458,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 338791,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2625,
+   "native_ns": 422834,
+   "reset": 3
+  }
+ ],
+ "g236": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 353791,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 483583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 287541,
+   "reset": 3
+  }
+ ],
+ "g237": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 388250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1500,
+   "native_ns": 529500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 318000,
+   "reset": 3
+  }
+ ],
+ "g238": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 353667,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 404083,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 318958,
+   "reset": 3
+  }
+ ],
+ "g239": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1792,
+   "native_ns": 551584,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 631417,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1875,
+   "native_ns": 287916,
+   "reset": 3
+  }
+ ],
+ "g240": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 300625,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2834,
+   "native_ns": 338833,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 252709,
+   "reset": 3
+  }
+ ],
+ "g241": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2125,
+   "native_ns": 295250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 418541,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 453334,
+   "reset": 3
+  }
+ ],
+ "g242": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 372209,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 268166,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 355167,
+   "reset": 3
+  }
+ ],
+ "g243": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1833,
+   "native_ns": 328042,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1958,
+   "native_ns": 219750,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 323959,
+   "reset": 3
+  }
+ ],
+ "g244": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 345416,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2084,
+   "native_ns": 223916,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 316333,
+   "reset": 3
+  }
+ ],
+ "g245": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 351584,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2209,
+   "native_ns": 305208,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2458,
+   "native_ns": 298625,
+   "reset": 3
+  }
+ ],
+ "g246": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2417,
+   "native_ns": 279542,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 255667,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 332833,
+   "reset": 3
+  }
+ ],
+ "g247": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2041,
+   "native_ns": 303833,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1916,
+   "native_ns": 219584,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 272084,
+   "reset": 3
+  }
+ ],
+ "g248": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2166,
+   "native_ns": 240583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 449584,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2250,
+   "native_ns": 738125,
+   "reset": 3
+  }
+ ],
+ "g249": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3000,
+   "native_ns": 250708,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3083,
+   "native_ns": 310209,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3167,
+   "native_ns": 557458,
+   "reset": 3
+  }
+ ],
+ "g250": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 481375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2500,
+   "native_ns": 290209,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 263583,
+   "reset": 3
+  }
+ ],
+ "g251": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2375,
+   "native_ns": 277791,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 12458,
+   "native_ns": 300875,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 229417,
+   "reset": 3
+  }
+ ],
+ "g252": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2083,
+   "native_ns": 231333,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2459,
+   "native_ns": 264500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 295834,
+   "reset": 3
+  }
+ ],
+ "g253": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2167,
+   "native_ns": 237958,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 281917,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 298834,
+   "reset": 3
+  }
+ ],
+ "g254": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2542,
+   "native_ns": 231583,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 447333,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 310459,
+   "reset": 3
+  }
+ ],
+ "g255": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2333,
+   "native_ns": 251458,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2166,
+   "native_ns": 394167,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1667,
+   "native_ns": 458167,
+   "reset": 3
+  }
+ ],
+ "g256": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2292,
+   "native_ns": 238875,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 391084,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 418833,
+   "reset": 3
+  }
+ ],
+ "g257": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 3250,
+   "native_ns": 250084,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2875,
+   "native_ns": 491959,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2416,
+   "native_ns": 415709,
+   "reset": 3
+  }
+ ],
+ "g258": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 234083,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 337125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1417,
+   "native_ns": 280458,
+   "reset": 3
+  }
+ ],
+ "g259": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2833,
+   "native_ns": 274750,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2000,
+   "native_ns": 451292,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2042,
+   "native_ns": 388000,
+   "reset": 3
+  }
+ ],
+ "g260": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1959,
+   "native_ns": 293958,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 370125,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1333,
+   "native_ns": 300417,
+   "reset": 3
+  }
+ ],
+ "g261": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 75958,
+   "native_ns": 280084,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 229500,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2208,
+   "native_ns": 442542,
+   "reset": 3
+  }
+ ],
+ "g262": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 4708,
+   "native_ns": 304958,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1625,
+   "native_ns": 426041,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1708,
+   "native_ns": 392417,
+   "reset": 3
+  }
+ ],
+ "g263": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 2958,
+   "native_ns": 271250,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1584,
+   "native_ns": 237542,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 473375,
+   "reset": 3
+  }
+ ],
+ "g264": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 5458,
+   "native_ns": 357375,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1250,
+   "native_ns": 295583,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1750,
+   "native_ns": 321666,
+   "reset": 3
+  }
+ ],
+ "g265": [
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 14250,
+   "native_ns": 418958,
+   "reset": 1
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1208,
+   "native_ns": 247167,
+   "reset": 2
+  },
+  {
+   "agree": true,
+   "contract": {
+    "cr": true,
+    "go": true,
+    "native": true
+   },
+   "go_ns": 1542,
+   "native_ns": 396125,
+   "reset": 3
+  }
+ ]
+}

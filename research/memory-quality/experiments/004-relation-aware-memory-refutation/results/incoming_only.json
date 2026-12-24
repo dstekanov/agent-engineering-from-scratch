@@ -1,0 +1,20 @@
+{
+ "caused_by": {
+  "RETIRE": 10
+ },
+ "contradicts": {
+  "RETIRE": 20
+ },
+ "correlates_with": {
+  "RETIRE": 55
+ },
+ "explains": {
+  "RETIRE": 5
+ },
+ "precedes": {
+  "RETIRE": 5
+ },
+ "triggers": {
+  "RETIRE": 5
+ }
+}
