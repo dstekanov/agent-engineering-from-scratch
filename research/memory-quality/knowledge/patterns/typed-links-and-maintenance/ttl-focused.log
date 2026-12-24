@@ -1,0 +1,6 @@
+=== RUN   TestOSS028DefaultExpiry
+    oss028_test.go:11: hypothesis 1 day(s)
+    oss028_test.go:11: unknown 7 day(s)
+--- PASS: TestOSS028DefaultExpiry (0.00s)
+PASS
+ok  	github.com/triageagent-dev/x-ray/v2/internal/xray	0.103s

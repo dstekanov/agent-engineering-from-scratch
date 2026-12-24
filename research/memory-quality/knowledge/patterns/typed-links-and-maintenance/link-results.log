@@ -1,0 +1,38 @@
+=== RUN   TestRelationCascadeProbe
+    oss018_test.go:34: relation=none other=active cascaded=[] log=active
+    oss018_test.go:34: relation=evidence other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=triggers other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=caused_by other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=correlates_with other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=precedes other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=explains other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=contradicts other=stale cascaded=[other] log=active
+--- PASS: TestRelationCascadeProbe (0.00s)
+=== RUN   TestStore_RefuteCascadesOneHopToDerivedCitations
+--- PASS: TestStore_RefuteCascadesOneHopToDerivedCitations (0.00s)
+=== RUN   TestRelationCascadeProbe
+    oss018_test.go:34: relation=none other=active cascaded=[] log=active
+    oss018_test.go:34: relation=evidence other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=triggers other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=caused_by other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=correlates_with other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=precedes other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=explains other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=contradicts other=stale cascaded=[other] log=active
+--- PASS: TestRelationCascadeProbe (0.00s)
+=== RUN   TestStore_RefuteCascadesOneHopToDerivedCitations
+--- PASS: TestStore_RefuteCascadesOneHopToDerivedCitations (0.00s)
+=== RUN   TestRelationCascadeProbe
+    oss018_test.go:34: relation=none other=active cascaded=[] log=active
+    oss018_test.go:34: relation=evidence other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=triggers other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=caused_by other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=correlates_with other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=precedes other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=explains other=stale cascaded=[other] log=active
+    oss018_test.go:34: relation=contradicts other=stale cascaded=[other] log=active
+--- PASS: TestRelationCascadeProbe (0.01s)
+=== RUN   TestStore_RefuteCascadesOneHopToDerivedCitations
+--- PASS: TestStore_RefuteCascadesOneHopToDerivedCitations (0.00s)
+PASS
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore	0.074s
