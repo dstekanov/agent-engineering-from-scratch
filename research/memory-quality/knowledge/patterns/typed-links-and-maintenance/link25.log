@@ -1,0 +1,26 @@
+=== RUN   TestLinkBoundaryProbe
+    link25_test.go:21: write 1 edges=1 forward=1 reverse=0
+    link25_test.go:21: write 2 edges=1 forward=1 reverse=0
+    link25_test.go:27: refute pattern: cascaded=[obs42]
+    link25_test.go:38: target=absent weight=0.5 retired=false accepted=true
+    link25_test.go:38: target=rule88 weight=1.2 retired=false accepted=true
+    link25_test.go:38: target=rule88 weight=0.8 retired=true accepted=true
+--- PASS: TestLinkBoundaryProbe (0.00s)
+=== RUN   TestLinkBoundaryProbe
+    link25_test.go:21: write 1 edges=1 forward=1 reverse=0
+    link25_test.go:21: write 2 edges=1 forward=1 reverse=0
+    link25_test.go:27: refute pattern: cascaded=[obs42]
+    link25_test.go:38: target=absent weight=0.5 retired=false accepted=true
+    link25_test.go:38: target=rule88 weight=1.2 retired=false accepted=true
+    link25_test.go:38: target=rule88 weight=0.8 retired=true accepted=true
+--- PASS: TestLinkBoundaryProbe (0.00s)
+=== RUN   TestLinkBoundaryProbe
+    link25_test.go:21: write 1 edges=1 forward=1 reverse=0
+    link25_test.go:21: write 2 edges=1 forward=1 reverse=0
+    link25_test.go:27: refute pattern: cascaded=[obs42]
+    link25_test.go:38: target=absent weight=0.5 retired=false accepted=true
+    link25_test.go:38: target=rule88 weight=1.2 retired=false accepted=true
+    link25_test.go:38: target=rule88 weight=0.8 retired=true accepted=true
+--- PASS: TestLinkBoundaryProbe (0.00s)
+PASS
+ok  	github.com/triageagent-dev/x-ray/v2/pkg/memstore	0.006s
