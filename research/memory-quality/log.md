@@ -49,3 +49,5 @@
 - **2026-12-24 UTC** — [Clean public checkout](sessions/2026-12-24.md) at 3c0f054. All 50 manifest checks passed. Independent reader matched receipt. Regenerating fixtures and metrics left the checkout clean. No independent human adjudication or separate lab replication.
 
 - **2026-12-25** — OSS-018 / OSS-025 [fork review](knowledge/patterns/typed-links-and-maintenance/fork-review.md). Go probe repeated three times. Prioritize explicit typed linking, defer refutation preview. No model inference or upstream submission. [OSS-028 PR #207](https://github.com/triageagent-dev/x-ray/pull/207) merged.
+
+- **2026-12-25** — OSS-018 [X-Ray issue #208](https://github.com/triageagent-dev/x-ray/issues/208) opened for design feedback on Native MCP link authoring and refutation semantics. No implementation submitted. Effect on repeated conclusions is unmeasured.
