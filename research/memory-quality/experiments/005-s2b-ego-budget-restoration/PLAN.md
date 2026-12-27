@@ -1,0 +1,7 @@
+# 005-S2b · Same-day restoration control
+
+Separate follow-up to [005-S2](../005-ego-online-evaluation/SUPPLEMENT.md), registered after its outcome. Does loss of one booked call require a replacement row, or does restarting lose spend even for independent rows?
+
+Use stock [EGO v0.11.0](https://github.com/triageagent-dev/ego/commit/fdbc73d32bfe246192941e6fba7fc374e4cdd0d1) and the [005 environment](../005-ego-online-evaluation/environment.json), E fixture, local provider and profile. In two isolated archives score a single turn, then a two-turn session. In growth append E's second turn to its original session. In split use a distinct session and new trace identities for the two-turn sample. Keep the first sampled input distinct from the split sample to avoid sampling deduplication. Compare two passes and three actual dispatches per archive, no replay or label. Restart twice on the same UTC day with no more ingestion. Repeat each arm three times. Freeze the driver and inputs by hash. Independently verify spend, zero reservations, dispatch count, surviving rows and run history.
+
+Predict 3 → 2 → 2 only for growth, 3 → 3 → 3 for split. A difference requires intact history, identical day and no added dispatches. A lost row, skipped sample or new request is inconclusive. Preserve failed attempts. No claims about actual billing, exhaustion, crashes, midnight, retries, multiple senders or token spend. Consider a separate regression test only if the controlled difference repeats. No production implementation.

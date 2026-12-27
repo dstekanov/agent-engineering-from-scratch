@@ -1,0 +1,26 @@
+# 006 · Golden case provenance
+
+Registered 2026-12-27 UTC after [005-S1](../005-ego-online-evaluation/SUPPLEMENT.md) and read-only source review. Can two versions doing the same work receive a regression verdict solely because a reference inherited scores from different evidence? When does a stored case describe the current conversation, the judged one, or neither completely? Decide whether clarification or a focused regression test merits consideration. Preserve historical scoring and the sampling policy.
+
+## Predictions and counterexamples
+
+|ID|Prediction|What would count against it|
+|---|---|---|
+|H1|Late denial and complete denial converge to the same conversation and v2 decision bytes. Only late adoption shows a regression against recorded scores. v3 repeating v2 is stable.|If actual final evidence, judge or replay inputs differ, the causal comparison is inconclusive. An identical verdict with a valid control rejects the prediction.|
+|H2|Agreement, explicit correction and manual adoption differ in truth coverage. A corrected truth can change reference eligibility while the first comparison still uses recorded scores.|Check actual baseline mean, reference membership, labelled metric and stored values. Test disagreement without a replacement and withdrawal of the last truth.|
+|H3|A case made before an equal-count update survives re-addition. A scored growth below 20 rebuilds and drops old truth, while a full 20-turn case can remain on the older window.|Compare case IDs, timestamps, ordered conversation, scores and truth before and after. Match growth against a first promotion at 21.|
+|H4|Selected input changes can be invisible to score equality. Excluded turns, unrelated telemetry, pending turns and incomplete inputs qualify this claim.|Match actual ordered questions and bytes, per-metric coverage and current export. A changed span alone is insufficient.|
+|H5|Fitting and redaction can collapse opposite evidence into equal request bytes. Oversize context or a sender-declared cut can leave a metric missing.|Compare raw outcome, retained case, exact requests, scored keys and skips, with complete controls.|
+|H6|Identical visible claims and traces can map to different independently stipulated postconditions. Neither replay nor a good case alone identifies success.|Use two hidden outcomes and one unknown with the same input. No attribution of an unknown to success or failure.|
+|H7|Replay can compare a shorter common prefix with a longer recorded selection. Evidence alignment must be checked before attributing a delta.|Compare actual item numbers, selected history and run coverage. A refusal or an explicit exclusion of that pair refutes the prediction.|
+
+## Frozen design
+
+One scenario is an isolated archive and server. The [fixture generator](scripts/fixtures006.py) produces versioned schedules and separate [labels](fixtures/oracle.json). Labels describe the terminal state of the targeted fictional write independently of scores. They never enter the server, driver or judge. This blinds the scoring path only. The author knows the fixture design. A recorded tool observation can arrive after the claim. It does not prove what the model knew.
+
+- 01–08 compare late denial, complete denial, late acceptance, ignored telemetry, three identical missing outcomes and complete acceptance. 09–13 vary promotion timing and labels on the same denial. 14 grows a corrected one-turn case.
+- 15–19 cover inside/outside a two-turn suffix, pending and incomplete turns including a wholly cut single turn. 20–24 compare long results, redacted fictional identifiers and an oversized context document. 25–26 test the 20-turn boundary. 27 tests pre-score refusal. 28–29 add a successful read-back after a denial versus all evidence at once. 30 replays just the first of two turns.
+- Repeat each three times and once from a fresh clone and rebuild. Use the actual v2 replay path for final cases. Repeat v2 as v3 for 01, 02 and 11. Snapshot the case, retrieval views, live rows, decision bodies, run details and comparison after each relevant step. Keep failed attempts. Absence of a case is an observation. Never synthesize a missing score.
+- Use the [profile](fixtures/profile.json), one local endpoint, fixed supplied outcomes and stock EGO. Measure exact requests per arm, covered turns per question, truth origin and membership, reference eligibility, and verdicts over shared case/metric pairs. Compare live to v2 and v2 to v3 separately. No paid models. No statistical extrapolation from repetitions. A failed measurement, timeout, mixed inputs or inconsistent repetitions blocks that claim until explained. Require an independently recomputed receipt, stable matched controls and prior-work check for a positive contribution recommendation.
+
+Research baseline fb59f7e. EGO [v0.11.0](https://github.com/triageagent-dev/ego/commit/fdbc73d32bfe246192941e6fba7fc374e4cdd0d1), macOS 26.7.3 arm64, Go 1.27.5, Python 3.12.4, SQLite reader 3.45.3. [005 environment](../005-ego-online-evaluation/environment.json) matches the dependency and executable hashes. Freeze the driver, profile, oracle and OTLP before measurement. Compare existing stock tests separately. Exclude production inference, real memory, tenant claims, anchor schedules and live corrections. No upstream changes.
