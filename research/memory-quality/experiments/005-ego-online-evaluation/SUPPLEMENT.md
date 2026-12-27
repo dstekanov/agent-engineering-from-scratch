@@ -1,0 +1,8 @@
+# 005 · supplementary probes
+
+Registered after examining the first A, B, D–H observations and source, before supplementary execution. Keep these exploratory tests separate from A–H. The first B online row stayed at 0.9. A matched fresh evaluation returned 0.1. [Case construction](https://github.com/triageagent-dev/ego/blob/fdbc73d32bfe246192941e6fba7fc374e4cdd0d1/internal/api/golden.go#L97-L155) and [restart restoration](https://github.com/triageagent-dev/ego/blob/fdbc73d32bfe246192941e6fba7fc374e4cdd0d1/internal/api/online.go#L158-L181) motivate two follow-ups.
+
+- **005-S1**. Use B live and B fresh in separate archives. After final completion, manually promote each via the local golden API. Compare the stored case conversation, scores and truth. Expect the same later conversation with different inherited scores. Replay that later input in a new version and session carrying the returned case ID. Expect a separate run with grounded score 0.1. Also compare text and tools deterministically via interactive evaluation by session ID. Equal text and calls should match even when the earlier live judge lacked the result. This is synthetic reference construction, no human endorsement.
+- **005-S2**. Repeat E. Restart the same binary on its isolated archive in the same UTC day. Compare the 3 observed requests with spent before and after. Test the prediction that the replacement row restores 2. Require intact run results, no new provider calls, identical day. Report separately from any budget policy proposal.
+
+Three independent processes per schedule plus clean repeat. Same tests, limits and failure rules as [005](PLAN.md). Use the frozen generator for a replay of B under a new namespace with a runtime case ID, save exact body and hash. No upstream change.

@@ -55,3 +55,5 @@
 - **2026-12-27 UTC** — [OSS-018C](knowledge/patterns/typed-links-and-maintenance/oss-018c-design-review.md) retrospective. Offline verification matched 795 primary pairs and 415 scored claims. Ignoring correlation alone would spare 55 supported claims, with no unsupported controls in the affected subset. Preserve the 004 NO-GO on default changes. Separate Native authoring remains conditional on [#208 alignment](https://github.com/triageagent-dev/x-ray/issues/208#issuecomment-8075001322) and owner authorization. [Session](sessions/2026-12-27.md). No runtime experiment, model calls, implementation or upstream writes.
 
 - **2026-12-27 UTC** — [005 preregistration](experiments/005-ego-online-evaluation/PLAN.md). Matched online EGO telemetry tests A–H, competing provenance hypothesis, clean upstream v0.11.0. No outcomes yet.
+
+- **2026-12-27 UTC** — [005](experiments/005-ego-online-evaluation/PLAN.md) frozen at e904c1a and 6d545a7. Stock tests passed. First B retained 0.9 with one extra already_seen while matched complete input scored 0.1 on the stub. Register [supplementary golden and restart probes](experiments/005-ego-online-evaluation/SUPPLEMENT.md) separately.
