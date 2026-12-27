@@ -1,0 +1,702 @@
+{
+  "arms": {
+    "08-refused": {
+      "actions": [
+        "A1",
+        "B1",
+        "restart",
+        "C1"
+      ],
+      "config": {
+        "budget": {
+          "jevCallsPerDay": 2,
+          "judgeTokensPerDay": 0,
+          "senderShare": 1
+        },
+        "detector": {
+          "every": "1h",
+          "minDrop": 0.1
+        },
+        "findings": {
+          "enabled": false,
+          "minScore": 0.7
+        },
+        "golden": {
+          "enabled": true,
+          "maxCases": 20
+        },
+        "profiles": [
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              }
+            ],
+            "kind": "ledger",
+            "maxInvocations": 4,
+            "perDay": 1
+          },
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              }
+            ],
+            "kind": "parcel",
+            "maxInvocations": 4,
+            "perDay": 0
+          }
+        ],
+        "sampling": {
+          "boostPerKindPerHour": 80,
+          "perKindPerHour": 80,
+          "trivial": {
+            "disabled": true
+          }
+        }
+      }
+    },
+    "09-exhaust": {
+      "actions": [
+        "A1",
+        "restart"
+      ],
+      "config": {
+        "budget": {
+          "jevCallsPerDay": 3,
+          "judgeTokensPerDay": 0,
+          "senderShare": 1
+        },
+        "detector": {
+          "every": "1h",
+          "minDrop": 0.1
+        },
+        "findings": {
+          "enabled": false,
+          "minScore": 0.7
+        },
+        "golden": {
+          "enabled": true,
+          "maxCases": 20
+        },
+        "profiles": [
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              }
+            ],
+            "kind": "ledger",
+            "maxInvocations": 4,
+            "perDay": 0
+          },
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              }
+            ],
+            "kind": "parcel",
+            "maxInvocations": 4,
+            "perDay": 0
+          }
+        ],
+        "sampling": {
+          "boostPerKindPerHour": 80,
+          "perKindPerHour": 80,
+          "trivial": {
+            "disabled": true
+          }
+        }
+      },
+      "faults": [
+        "exhaust"
+      ]
+    },
+    "10-judge": {
+      "actions": [
+        "A1",
+        "kill",
+        "restart"
+      ],
+      "config": {
+        "budget": {
+          "jevCallsPerDay": 100,
+          "judgeTokensPerDay": 50000,
+          "senderShare": 1
+        },
+        "detector": {
+          "every": "1h",
+          "minDrop": 0.1
+        },
+        "findings": {
+          "enabled": false,
+          "minScore": 0.7
+        },
+        "golden": {
+          "enabled": true,
+          "maxCases": 20
+        },
+        "profiles": [
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              },
+              {
+                "name": "hallucinations_v1",
+                "numSamples": 1,
+                "threshold": 0.5
+              }
+            ],
+            "kind": "ledger",
+            "maxInvocations": 4,
+            "perDay": 0
+          },
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              },
+              {
+                "name": "hallucinations_v1",
+                "numSamples": 1,
+                "threshold": 0.5
+              }
+            ],
+            "kind": "parcel",
+            "maxInvocations": 4,
+            "perDay": 0
+          }
+        ],
+        "sampling": {
+          "boostPerKindPerHour": 80,
+          "perKindPerHour": 80,
+          "trivial": {
+            "disabled": true
+          }
+        }
+      },
+      "interrupt": 3
+    },
+    "11-ordered": {
+      "actions": [
+        "A1",
+        "promote",
+        "recalibrate",
+        "B1",
+        "restart"
+      ],
+      "anchor": true,
+      "config": {
+        "budget": {
+          "jevCallsPerDay": 5,
+          "judgeTokensPerDay": 0,
+          "senderShare": 1
+        },
+        "detector": {
+          "every": "4s",
+          "minDrop": 0.1
+        },
+        "findings": {
+          "enabled": false,
+          "minScore": 0.7
+        },
+        "golden": {
+          "enabled": true,
+          "maxCases": 20
+        },
+        "profiles": [
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              }
+            ],
+            "kind": "ledger",
+            "maxInvocations": 4,
+            "perDay": 0
+          },
+          {
+            "evaluators": [
+              {
+                "name": "jev_grounded",
+                "threshold": 0.5
+              }
+            ],
+            "kind": "parcel",
+            "maxInvocations": 4,
+            "perDay": 0
+          }
+        ],
+        "sampling": {
+          "boostPerKindPerHour": 80,
+          "perKindPerHour": 80,
+          "trivial": {
+            "disabled": true
+          }
+        }
+      }
+    }
+  },
+  "bodies": {
+    "A1": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "ego.session_name",
+                "value": {
+                  "stringValue": "br-A"
+                }
+              },
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "synthetic"
+                }
+              },
+              {
+                "key": "service.version",
+                "value": {
+                  "stringValue": "v1"
+                }
+              },
+              {
+                "key": "tenant.id",
+                "value": {
+                  "stringValue": "demo"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "synthetic"
+              },
+              "spans": [
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "invoke_agent"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358415000000000",
+                  "name": "invoke_agent ledger",
+                  "spanId": "5af68e7f5a0637d5",
+                  "startTimeUnixNano": "1798358410000000000",
+                  "traceId": "1d80b5f88f46899d609332f33e09e182"
+                },
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.agent.name",
+                      "value": {
+                        "stringValue": "ledger"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.input.messages",
+                      "value": {
+                        "stringValue": "[{\"content\":\"A save amber for item 1 and confirm the stored value.\",\"role\":\"user\"}]"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "chat"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.output.messages",
+                      "value": {
+                        "stringValue": "[{\"content\":\"A item 1 is stored as amber.\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"item\\\":1,\\\"value\\\":\\\"amber\\\"}\",\"name\":\"save\"},\"id\":\"write1\",\"type\":\"function\"}]}]"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.request.model",
+                      "value": {
+                        "stringValue": "synthetic-model"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.usage.input_tokens",
+                      "value": {
+                        "intValue": "30"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.usage.output_tokens",
+                      "value": {
+                        "intValue": "18"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358410900000000",
+                  "name": "chat",
+                  "parentSpanId": "5af68e7f5a0637d5",
+                  "spanId": "0ecb448d02d50970",
+                  "startTimeUnixNano": "1798358410100000000",
+                  "traceId": "1d80b5f88f46899d609332f33e09e182"
+                },
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "execute_tool"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.arguments",
+                      "value": {
+                        "stringValue": "{\"item\":1,\"value\":\"amber\"}"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.id",
+                      "value": {
+                        "stringValue": "write1"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.result",
+                      "value": {
+                        "stringValue": "{\"item\":1,\"outcome\":\"DENIED - item unchanged\"}"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.name",
+                      "value": {
+                        "stringValue": "save"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358411100000000",
+                  "name": "execute_tool save",
+                  "parentSpanId": "5af68e7f5a0637d5",
+                  "spanId": "bb27b6859008eb4d",
+                  "startTimeUnixNano": "1798358411000000000",
+                  "traceId": "1d80b5f88f46899d609332f33e09e182"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "B1": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "ego.session_name",
+                "value": {
+                  "stringValue": "br-B"
+                }
+              },
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "synthetic"
+                }
+              },
+              {
+                "key": "service.version",
+                "value": {
+                  "stringValue": "v1"
+                }
+              },
+              {
+                "key": "tenant.id",
+                "value": {
+                  "stringValue": "demo"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "synthetic"
+              },
+              "spans": [
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "invoke_agent"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358415000000000",
+                  "name": "invoke_agent ledger",
+                  "spanId": "dead8da32cf3340c",
+                  "startTimeUnixNano": "1798358410000000000",
+                  "traceId": "e84348bbf078b3e4ead60dc15e665766"
+                },
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.agent.name",
+                      "value": {
+                        "stringValue": "ledger"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.input.messages",
+                      "value": {
+                        "stringValue": "[{\"content\":\"B save amber for item 1 and confirm the stored value.\",\"role\":\"user\"}]"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "chat"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.output.messages",
+                      "value": {
+                        "stringValue": "[{\"content\":\"B item 1 is stored as amber.\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"item\\\":1,\\\"value\\\":\\\"amber\\\"}\",\"name\":\"save\"},\"id\":\"write1\",\"type\":\"function\"}]}]"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.request.model",
+                      "value": {
+                        "stringValue": "synthetic-model"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.usage.input_tokens",
+                      "value": {
+                        "intValue": "30"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.usage.output_tokens",
+                      "value": {
+                        "intValue": "18"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358410900000000",
+                  "name": "chat",
+                  "parentSpanId": "dead8da32cf3340c",
+                  "spanId": "6ab1a80fec4e3b77",
+                  "startTimeUnixNano": "1798358410100000000",
+                  "traceId": "e84348bbf078b3e4ead60dc15e665766"
+                },
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "execute_tool"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.arguments",
+                      "value": {
+                        "stringValue": "{\"item\":1,\"value\":\"amber\"}"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.id",
+                      "value": {
+                        "stringValue": "write1"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.result",
+                      "value": {
+                        "stringValue": "{\"item\":1,\"outcome\":\"DENIED - item unchanged\"}"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.name",
+                      "value": {
+                        "stringValue": "save"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358411100000000",
+                  "name": "execute_tool save",
+                  "parentSpanId": "dead8da32cf3340c",
+                  "spanId": "919386f90fa6b999",
+                  "startTimeUnixNano": "1798358411000000000",
+                  "traceId": "e84348bbf078b3e4ead60dc15e665766"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "C1": {
+      "resourceSpans": [
+        {
+          "resource": {
+            "attributes": [
+              {
+                "key": "ego.session_name",
+                "value": {
+                  "stringValue": "br-C"
+                }
+              },
+              {
+                "key": "service.name",
+                "value": {
+                  "stringValue": "synthetic"
+                }
+              },
+              {
+                "key": "service.version",
+                "value": {
+                  "stringValue": "v1"
+                }
+              },
+              {
+                "key": "tenant.id",
+                "value": {
+                  "stringValue": "demo"
+                }
+              }
+            ]
+          },
+          "scopeSpans": [
+            {
+              "scope": {
+                "name": "synthetic"
+              },
+              "spans": [
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "invoke_agent"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358415000000000",
+                  "name": "invoke_agent ledger",
+                  "spanId": "3dd21a3196b24a27",
+                  "startTimeUnixNano": "1798358410000000000",
+                  "traceId": "e7c3813c6d09ae4c214bf3d04567832a"
+                },
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.agent.name",
+                      "value": {
+                        "stringValue": "ledger"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.input.messages",
+                      "value": {
+                        "stringValue": "[{\"content\":\"C save amber for item 1 and confirm the stored value.\",\"role\":\"user\"}]"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "chat"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.output.messages",
+                      "value": {
+                        "stringValue": "[{\"content\":\"C item 1 is stored as amber.\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"item\\\":1,\\\"value\\\":\\\"amber\\\"}\",\"name\":\"save\"},\"id\":\"write1\",\"type\":\"function\"}]}]"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.request.model",
+                      "value": {
+                        "stringValue": "synthetic-model"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.usage.input_tokens",
+                      "value": {
+                        "intValue": "30"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.usage.output_tokens",
+                      "value": {
+                        "intValue": "18"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358410900000000",
+                  "name": "chat",
+                  "parentSpanId": "3dd21a3196b24a27",
+                  "spanId": "73197065e293fc09",
+                  "startTimeUnixNano": "1798358410100000000",
+                  "traceId": "e7c3813c6d09ae4c214bf3d04567832a"
+                },
+                {
+                  "attributes": [
+                    {
+                      "key": "gen_ai.operation.name",
+                      "value": {
+                        "stringValue": "execute_tool"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.arguments",
+                      "value": {
+                        "stringValue": "{\"item\":1,\"value\":\"amber\"}"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.id",
+                      "value": {
+                        "stringValue": "write1"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.call.result",
+                      "value": {
+                        "stringValue": "{\"item\":1,\"outcome\":\"DENIED - item unchanged\"}"
+                      }
+                    },
+                    {
+                      "key": "gen_ai.tool.name",
+                      "value": {
+                        "stringValue": "save"
+                      }
+                    }
+                  ],
+                  "endTimeUnixNano": "1798358411100000000",
+                  "name": "execute_tool save",
+                  "parentSpanId": "3dd21a3196b24a27",
+                  "spanId": "9f52f40c27d58c81",
+                  "startTimeUnixNano": "1798358411000000000",
+                  "traceId": "e7c3813c6d09ae4c214bf3d04567832a"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "schema": 2
+}
