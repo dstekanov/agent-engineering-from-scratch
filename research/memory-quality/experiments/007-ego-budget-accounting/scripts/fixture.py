@@ -25,13 +25,13 @@ def batch(code):
                 a["value"]["stringValue"] = t.replace(
                     "Save amber", label + " save amber"
                 ).replace("Item ", label + " item ")
-    if label == "G" or code == "H2":
+    if label in "GIJK" or code == "H2":
         spans[0]["attributes"] += otlp.attrs({"ego.golden_case": "@CASE@"})
     attrs = {
         "ego.session_name": "br-" + label,
         "tenant.id": "demo",
         "service.name": "synthetic",
-        "service.version": "v2" if label == "G" else "v1",
+        "service.version": "v2" if label in "GIJK" else "v1",
     }
     return {
         "resourceSpans": [
@@ -71,6 +71,10 @@ def arm(name, actions, calls=100, tokens=0, window=4, daily=0, share=1, **option
             "senderShare": share,
         },
     }
+    if options.get("sweep"):
+        cfg["findings"].update(enabled=True, minScore=0.95, minSessions=1)
+    if options.get("rate"):
+        cfg["sampling"]["perKindPerHour"] = 1
     actions = actions.split()
     for op in actions:
         if op[0].isupper():
@@ -105,12 +109,24 @@ arm("12", "A1 restart east west utc")
 arm("12-boundary", "A1 B1 rollover restart C1 restart west utc", midnight=True)
 arm("13", "A1 A2 restart restart B1 restart restart")
 for side, r in [("a", ""), ("b", "restart")]:
+    arm("14-cold-" + side, f"A1 A2 A3 {r} P1", calls=6)
+    arm(
+        "08-tokens-" + side,
+        f"B1 A1 A2 {r} D1",
+        tokens=24000,
+        usage=2000,
+        share=0,
+        senders=True,
+    )
+    arm("08-rate-" + side, f"A1 {r} D1", rate=True)
     arm("14-" + side, f"A1 A2 A3 {r} D1", calls=6)
     arm("14-small-" + side, f"A1 A2 {r} D1", calls=3)
     arm("14-split-" + side, f"A1 B12 C123 {r} D1", calls=6)
     arm("14-token-" + side, f"A1 A2 {r} D1", tokens=12000, usage=2000)
     arm("08-share-" + side, f"B1 A1 A2 A3 {r} D1", calls=12, share=0, senders=True)
     arm("08-day-" + side, f"A1 A2 {r} D1", daily=2)
+arm("15-sweep", "A1 sweep restart", tokens=50000, sweep=True)
+arm("15-quota", "A1 promote G1 I1 J1 restart K1", cases=1)
 arm("15", "A12 promote G1 G2 restart")
 arm("15-add", "A12 promote H1 H2 restart")
 arm("15-gate", "A12 promote G1 restart", daily=1, calls=3)
@@ -119,7 +135,7 @@ arm("15-upload", "A1 upload upload restart upload", tokens=50000)
 bodies["U1"] = batch("U1")
 arm("16", "A1 B1 preview purge restart", tokens=50000)
 arm("16-inflight", "A1 restart", tokens=50000, erase=True)
-arm("16-retain", "A1 expire restart restart", retention=True)
+arm("16-retain", "A1 expire restart X1 pruned restart", retention=True)
 print(
     json.dumps({"schema": 1, "arms": arms, "bodies": bodies}, indent=2, sort_keys=True)
 )

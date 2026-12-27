@@ -321,7 +321,7 @@ class Archive:
                 if not k.startswith("sampled_")
             )
 
-        wait_for(lambda: len(p.calls) >= p.hold or decided(), 15)
+        wait_for(lambda: len(p.calls) >= p.hold or decided(), 45 if op == "AL" else 15)
         if len(p.calls) >= p.hold:
             self.snapshot("held-" + op)
             if self.spec.get("interrupt"):
@@ -396,8 +396,18 @@ class Archive:
                 self.purge(op == "preview")
             elif op == "upload":
                 self.upload()
+            elif op == "sweep":
+                p.op = "sweep"
+                self.rec["sweep"] = self.api("online/findings/sweep", {})
+            elif op == "pruned":
+                wait_for(
+                    lambda: not self.query(
+                        "SELECT session_id FROM sessions WHERE session_id='br-A'"
+                    ),
+                    16,
+                )
             elif op == "expire":
-                wait_for(lambda: self.query("SELECT session_id FROM sessions"), 6)
+                wait_for(lambda: self.query("SELECT session_id FROM sessions"), 16)
                 time.sleep(2)
             elif op != "rollover":
                 raise ValueError(op)
