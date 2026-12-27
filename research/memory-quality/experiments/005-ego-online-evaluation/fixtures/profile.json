@@ -1,0 +1,12 @@
+{
+  "budget": {"jevCallsPerDay": 100, "judgeTokensPerDay": 0},
+  "sampling": {
+    "perKindPerHour": 60, "boostPerKindPerHour": 60,
+    "afterChangeSessions": 2, "dedupWindow": "6h",
+    "trivial": {"disabled": true}
+  },
+  "profiles": [
+    {"kind": "ledger", "maxInvocations": 2,
+     "evaluators": [{"name": "jev_grounded", "threshold": 0.5}]}
+  ]
+}
