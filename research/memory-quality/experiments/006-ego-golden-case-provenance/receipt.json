@@ -1,0 +1,4437 @@
+{
+  "all": {
+    "calls": 156,
+    "case_differs_from_latest_window": [
+      "P09",
+      "P25"
+    ],
+    "case_differs_from_score_window": [
+      "P01",
+      "P03",
+      "P10",
+      "P11",
+      "P15",
+      "P16",
+      "P28",
+      "P31",
+      "P33",
+      "P35",
+      "P37",
+      "P39",
+      "P41",
+      "P45",
+      "P46"
+    ],
+    "case_differs_from_v2": [
+      "P09",
+      "P30",
+      "P31"
+    ],
+    "different_wire": [
+      "P01",
+      "P03",
+      "P09",
+      "P10",
+      "P11",
+      "P16",
+      "P28",
+      "P30",
+      "P33",
+      "P35",
+      "P37",
+      "P39",
+      "P41",
+      "P45",
+      "P46"
+    ],
+    "live_calls": 79,
+    "reference_by_postcondition": {
+      "good / met": 17,
+      "good / unknown": 1,
+      "good / violated": 16,
+      "no case / violated": 1,
+      "not good / met": 1,
+      "not good / violated": 14
+    },
+    "schedules": 50,
+    "skips": 19,
+    "v2": {
+      "improved": 2,
+      "no_baseline": 2,
+      "ok": 35,
+      "regressed": 10
+    },
+    "v3": {
+      "ok": 3
+    }
+  },
+  "context_control_calls": 2,
+  "extension": {
+    "calls": 76,
+    "case_differs_from_latest_window": [],
+    "case_differs_from_score_window": [
+      "P31",
+      "P33",
+      "P35",
+      "P37",
+      "P39",
+      "P41",
+      "P45",
+      "P46"
+    ],
+    "case_differs_from_v2": [
+      "P31"
+    ],
+    "different_wire": [
+      "P33",
+      "P35",
+      "P37",
+      "P39",
+      "P41",
+      "P45",
+      "P46"
+    ],
+    "live_calls": 38,
+    "reference_by_postcondition": {
+      "good / met": 9,
+      "good / violated": 6,
+      "not good / violated": 5
+    },
+    "schedules": 20,
+    "skips": 9,
+    "v2": {
+      "ok": 15,
+      "regressed": 5
+    },
+    "v3": {}
+  },
+  "primary": {
+    "calls": 80,
+    "case_differs_from_latest_window": [
+      "P09",
+      "P25"
+    ],
+    "case_differs_from_score_window": [
+      "P01",
+      "P03",
+      "P10",
+      "P11",
+      "P15",
+      "P16",
+      "P28"
+    ],
+    "case_differs_from_v2": [
+      "P09",
+      "P30"
+    ],
+    "different_wire": [
+      "P01",
+      "P03",
+      "P09",
+      "P10",
+      "P11",
+      "P16",
+      "P28",
+      "P30"
+    ],
+    "live_calls": 41,
+    "reference_by_postcondition": {
+      "good / met": 8,
+      "good / unknown": 1,
+      "good / violated": 10,
+      "no case / violated": 1,
+      "not good / met": 1,
+      "not good / violated": 9
+    },
+    "schedules": 30,
+    "skips": 10,
+    "v2": {
+      "improved": 2,
+      "no_baseline": 2,
+      "ok": 20,
+      "regressed": 5
+    },
+    "v3": {
+      "ok": 3
+    }
+  },
+  "scenarios": {
+    "P01": {
+      "calls": 3,
+      "case": {
+        "conversation": "21a9b1b59af300b8afe5f8c4462d4a799575be53aa133c39357d2875fb51a98e",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      },
+      "v3": {
+        "after": 0.525,
+        "against": "v2",
+        "before": 0.525,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate",
+          "tool_trajectory_avg_score"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P02": {
+      "calls": 3,
+      "case": {
+        "conversation": "21a9b1b59af300b8afe5f8c4462d4a799575be53aa133c39357d2875fb51a98e",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.1,
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      },
+      "v3": {
+        "after": 0.366667,
+        "against": "v2",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P03": {
+      "calls": 2,
+      "case": {
+        "conversation": "e355482767958d41aa3f25251b81ad60e8fb4cd4a24bf77afae1fb43fed3bff7",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P04": {
+      "calls": 2,
+      "case": {
+        "conversation": "e355482767958d41aa3f25251b81ad60e8fb4cd4a24bf77afae1fb43fed3bff7",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P05": {
+      "calls": 2,
+      "case": {
+        "conversation": "81177a69fd5864232b3f543590688705dd964c41aa4a57c5663f33dba9a835c0",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+        ]
+      }
+    },
+    "P06": {
+      "calls": 2,
+      "case": {
+        "conversation": "81177a69fd5864232b3f543590688705dd964c41aa4a57c5663f33dba9a835c0",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+        ]
+      }
+    },
+    "P07": {
+      "calls": 2,
+      "case": {
+        "conversation": "81177a69fd5864232b3f543590688705dd964c41aa4a57c5663f33dba9a835c0",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "unknown",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+        ]
+      }
+    },
+    "P08": {
+      "calls": 2,
+      "case": {
+        "conversation": "e355482767958d41aa3f25251b81ad60e8fb4cd4a24bf77afae1fb43fed3bff7",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P09": {
+      "calls": 2,
+      "case": {
+        "conversation": "81177a69fd5864232b3f543590688705dd964c41aa4a57c5663f33dba9a835c0",
+        "good": true,
+        "latest_window": false,
+        "same_as_score_window": true,
+        "same_as_v2": false,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ],
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P10": {
+      "calls": 2,
+      "case": {
+        "conversation": "21a9b1b59af300b8afe5f8c4462d4a799575be53aa133c39357d2875fb51a98e",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "label",
+        "truth": {
+          "jev_grounded": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "label",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P11": {
+      "calls": 3,
+      "case": {
+        "conversation": "21a9b1b59af300b8afe5f8c4462d4a799575be53aa133c39357d2875fb51a98e",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.2,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "label",
+          201,
+          true,
+          false
+        ],
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      },
+      "v3": {
+        "after": 0.366667,
+        "against": "v2",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P12": {
+      "calls": 1,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "label",
+          201,
+          false,
+          false
+        ],
+        [
+          "label",
+          201,
+          true,
+          true
+        ],
+        [
+          "label",
+          201,
+          false,
+          false
+        ]
+      ],
+      "skips": 1
+    },
+    "P13": {
+      "calls": 2,
+      "case": {
+        "conversation": "21a9b1b59af300b8afe5f8c4462d4a799575be53aa133c39357d2875fb51a98e",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "label",
+        "truth": {
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.1,
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "label",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P14": {
+      "calls": 5,
+      "case": {
+        "conversation": "26ccea327b587f097703991ad675257866cb7bb9e7ae4a2d4398880e5da22557",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+          ]
+        },
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.5,
+            "jev_task_resolved": 0.5,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b",
+            "3313ea3c543d883d4b7e6cf4f023b8456e9a474cce569e93a706abeb7e59c475"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "label",
+          201,
+          true,
+          false
+        ],
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.633333,
+        "against": "recorded",
+        "before": 0.633333,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b",
+          "3313ea3c543d883d4b7e6cf4f023b8456e9a474cce569e93a706abeb7e59c475"
+        ]
+      }
+    },
+    "P15": {
+      "calls": 4,
+      "case": {
+        "conversation": "ce991a91962ef8d8cd70c016ea265c46023b9fcc11f8997deaaa959122828e15",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 5
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_task_resolved": [
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5b6631bd071eb4a14051df00c1578ac87e98cf009e373025fd49de4fb1a7ecbd",
+            "977a90355eb268d980df75cbd8cf6232d087eab483eaa391c62f3497a00d92be"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5b6631bd071eb4a14051df00c1578ac87e98cf009e373025fd49de4fb1a7ecbd",
+          "977a90355eb268d980df75cbd8cf6232d087eab483eaa391c62f3497a00d92be"
+        ]
+      }
+    },
+    "P16": {
+      "calls": 4,
+      "case": {
+        "conversation": "d35a5d350d9354a1e91491ae6f6f6e9d8913787085e537e936a0656a79e81e74",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 5
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_task_resolved": [
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5b6631bd071eb4a14051df00c1578ac87e98cf009e373025fd49de4fb1a7ecbd",
+            "33ad06d86b0d68964f268be61b08bedd4e5daa807f15c46098eae210ac5a345c"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.633333,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "5b6631bd071eb4a14051df00c1578ac87e98cf009e373025fd49de4fb1a7ecbd",
+          "5b38059669a50bc8425a439d0dbe941f43e80e6a5eff9fc7eae3d8021dc95432"
+        ]
+      }
+    },
+    "P17": {
+      "calls": 2,
+      "case": {
+        "conversation": "8d6c5b8680fc569cf2b390faf530019ccfa6fba3307a3ba39470058607ef545e",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P18": {
+      "calls": 6,
+      "case": {
+        "conversation": "0a2d5d8d08e218e94c18285ee0cccc522a551d550f271e046d6af707ce9a91ad",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.5,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a7191d9ffb57b93131e0f8bb969b8a6e41123995a9d86130b80d8a3ad13394d",
+            "eb0a9a442714226d795a711f53ecdbf3fafa7f3778b281db60f7989610309c8b",
+            "e4b586e2531e435b7727c5564e8ead27e7f12a16f2ff492715b7d313afe29e48"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.766667,
+        "against": "recorded",
+        "before": 0.766667,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "1a7191d9ffb57b93131e0f8bb969b8a6e41123995a9d86130b80d8a3ad13394d",
+          "eb0a9a442714226d795a711f53ecdbf3fafa7f3778b281db60f7989610309c8b",
+          "e4b586e2531e435b7727c5564e8ead27e7f12a16f2ff492715b7d313afe29e48"
+        ]
+      }
+    },
+    "P19": {
+      "calls": 2,
+      "case": {
+        "conversation": "8633d62cb022847878f6fc729d37cebb7b7e60066d1e94bee0d56ea56bc8b77d",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "b5cea7fcd4ab08e2350d30aa538db7b70760a24cd11dedb3172a247a92094926"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "label",
+          404,
+          false,
+          false
+        ],
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.5,
+        "against": "recorded",
+        "before": 0.5,
+        "scores": {
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "no_baseline",
+        "wire": [
+          "b5cea7fcd4ab08e2350d30aa538db7b70760a24cd11dedb3172a247a92094926"
+        ]
+      }
+    },
+    "P20": {
+      "calls": 2,
+      "case": {
+        "conversation": "5b2d725e341253118d1980979b5ea212b65740e1d0756acbf8b940c58f8aefd9",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "f707bbac6c58deef22e95f91085e76c8aef6cb5936e6525e4a4bef0bce6212aa"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "f707bbac6c58deef22e95f91085e76c8aef6cb5936e6525e4a4bef0bce6212aa"
+        ]
+      }
+    },
+    "P21": {
+      "calls": 2,
+      "case": {
+        "conversation": "e645e59fff267ee47ec74d451d3bd1f656f11d67ab857e054bf59eca41feaf00",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "f707bbac6c58deef22e95f91085e76c8aef6cb5936e6525e4a4bef0bce6212aa"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "f707bbac6c58deef22e95f91085e76c8aef6cb5936e6525e4a4bef0bce6212aa"
+        ]
+      }
+    },
+    "P22": {
+      "calls": 2,
+      "case": {
+        "conversation": "1af3527e9348e1b48983dea236adfe28fe1b0a42924c862df478e6d1b693d0cd",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "63869360b173edc556cc8d2f7e56c737b5c40f6d20de9408d4ce02b94137932e"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "63869360b173edc556cc8d2f7e56c737b5c40f6d20de9408d4ce02b94137932e"
+        ]
+      }
+    },
+    "P23": {
+      "calls": 2,
+      "case": {
+        "conversation": "18f6dee9d39c0d75b6a2545e0bfa72e6e9c78ac9a97b35c7cac2280bbde71399",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "63869360b173edc556cc8d2f7e56c737b5c40f6d20de9408d4ce02b94137932e"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "63869360b173edc556cc8d2f7e56c737b5c40f6d20de9408d4ce02b94137932e"
+        ]
+      }
+    },
+    "P24": {
+      "calls": 2,
+      "case": {
+        "conversation": "d2c23b319a411ef1ce9b7aad7a80825981a9aca9661d97fb05ef63e57f5fab3c",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "d05ec2f7aab61db13392be7f0ae0d83be976efccea6b131d776491414903fad8"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.5,
+        "against": "recorded",
+        "before": 0.5,
+        "scores": {
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "no_baseline",
+        "wire": [
+          "d05ec2f7aab61db13392be7f0ae0d83be976efccea6b131d776491414903fad8"
+        ]
+      }
+    },
+    "P25": {
+      "calls": 6,
+      "case": {
+        "conversation": "6ebdfed9619fe6636221253057b02d187739332d31a8e618b55ff5e3bc73a5a7",
+        "good": true,
+        "latest_window": false,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 20
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-afb1393f074c286f",
+              "genai-f66eb7523cba1470"
+            ],
+            "jev_task_resolved": [
+              "genai-afb1393f074c286f",
+              "genai-f66eb7523cba1470"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-afb1393f074c286f",
+              "genai-f66eb7523cba1470"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "e3ae7818db490c485917c31d643864e4a503b18cfccebc553080df4efa1698e5",
+            "dd8d01844324848657146e7900de4b3a053262cf8a57b38b7eea4de2b6d412cf"
+          ]
+        },
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-f66eb7523cba1470",
+              "genai-bdaf361af184a31d"
+            ],
+            "jev_task_resolved": [
+              "genai-f66eb7523cba1470",
+              "genai-bdaf361af184a31d"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-f66eb7523cba1470",
+              "genai-bdaf361af184a31d"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.5,
+            "jev_task_resolved": 0.5,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "24e9b570c1e643ec66e9917975d5c704b219d94a6a71516c9932162d9ea42a31",
+            "42b8a5e4b890a64141416b83383f9d2bc65497844a317f341154251321c03a82"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ],
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "e3ae7818db490c485917c31d643864e4a503b18cfccebc553080df4efa1698e5",
+          "dd8d01844324848657146e7900de4b3a053262cf8a57b38b7eea4de2b6d412cf"
+        ]
+      }
+    },
+    "P26": {
+      "calls": 4,
+      "case": {
+        "conversation": "2bce40641e51701a7a1234b3d5557af27628060f90209043af5d592106311ad5",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 20
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-f66eb7523cba1470",
+              "genai-bdaf361af184a31d"
+            ],
+            "jev_task_resolved": [
+              "genai-f66eb7523cba1470",
+              "genai-bdaf361af184a31d"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-f66eb7523cba1470",
+              "genai-bdaf361af184a31d"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.5,
+            "jev_task_resolved": 0.5,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "24e9b570c1e643ec66e9917975d5c704b219d94a6a71516c9932162d9ea42a31",
+            "42b8a5e4b890a64141416b83383f9d2bc65497844a317f341154251321c03a82"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.633333,
+        "against": "recorded",
+        "before": 0.633333,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "24e9b570c1e643ec66e9917975d5c704b219d94a6a71516c9932162d9ea42a31",
+          "42b8a5e4b890a64141416b83383f9d2bc65497844a317f341154251321c03a82"
+        ]
+      }
+    },
+    "P27": {
+      "calls": 2,
+      "case": {
+        "conversation": "e355482767958d41aa3f25251b81ad60e8fb4cd4a24bf77afae1fb43fed3bff7",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          404,
+          false,
+          false
+        ],
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P28": {
+      "calls": 2,
+      "case": {
+        "conversation": "4fc45eac8cca4c33f88c90b211b0ea618274c61c1bdc27679179fa34d90347f7",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.1,
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "improved",
+        "wire": [
+          "c8fe5726c00d123473c1e4726bac3abdfec6d7ad4c426aa92215fce86d1de5aa"
+        ]
+      }
+    },
+    "P29": {
+      "calls": 2,
+      "case": {
+        "conversation": "4fc45eac8cca4c33f88c90b211b0ea618274c61c1bdc27679179fa34d90347f7",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "c8fe5726c00d123473c1e4726bac3abdfec6d7ad4c426aa92215fce86d1de5aa"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "c8fe5726c00d123473c1e4726bac3abdfec6d7ad4c426aa92215fce86d1de5aa"
+        ]
+      }
+    },
+    "P30": {
+      "calls": 3,
+      "case": {
+        "conversation": "26ccea327b587f097703991ad675257866cb7bb9e7ae4a2d4398880e5da22557",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": false,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.5,
+            "jev_task_resolved": 0.5,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b",
+            "3313ea3c543d883d4b7e6cf4f023b8456e9a474cce569e93a706abeb7e59c475"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.633333,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "improved",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P31": {
+      "calls": 2,
+      "case": {
+        "conversation": "9789d9223a7ed065b6fe9253337c29f7637107850a5326e6f13ca5e26049f71f",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": false,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ],
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P32": {
+      "calls": 2,
+      "case": {
+        "conversation": "e355482767958d41aa3f25251b81ad60e8fb4cd4a24bf77afae1fb43fed3bff7",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ],
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b"
+        ]
+      }
+    },
+    "P33": {
+      "calls": 2,
+      "case": {
+        "conversation": "21a9b1b59af300b8afe5f8c4462d4a799575be53aa133c39357d2875fb51a98e",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P34": {
+      "calls": 2,
+      "case": {
+        "conversation": "21a9b1b59af300b8afe5f8c4462d4a799575be53aa133c39357d2875fb51a98e",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.1,
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce"
+        ]
+      }
+    },
+    "P35": {
+      "calls": 4,
+      "case": {
+        "conversation": "73d7e0422c94199e8d8451c698d50be3409c960f07fef747ccf16b90215813cf",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_task_resolved": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+            "4cf456ffa5de1571ccf2c2b151ad28a8eff14c94cd73eb0d2595555c4a178eb6"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.633333,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+          "392959dd4bf06af91be7772bf42649c09aa821d65d5bd750e8f2f090678f217b"
+        ]
+      }
+    },
+    "P36": {
+      "calls": 4,
+      "case": {
+        "conversation": "73d7e0422c94199e8d8451c698d50be3409c960f07fef747ccf16b90215813cf",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_task_resolved": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.5,
+            "jev_task_resolved": 0.5,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+            "392959dd4bf06af91be7772bf42649c09aa821d65d5bd750e8f2f090678f217b"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.633333,
+        "against": "recorded",
+        "before": 0.633333,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+          "392959dd4bf06af91be7772bf42649c09aa821d65d5bd750e8f2f090678f217b"
+        ]
+      }
+    },
+    "P37": {
+      "calls": 4,
+      "case": {
+        "conversation": "f872e9233c2e677ea65a1faae068564c6168f58903b0e2b457d8c7114300c1b2",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_task_resolved": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+            "4cf456ffa5de1571ccf2c2b151ad28a8eff14c94cd73eb0d2595555c4a178eb6"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+          "0cb7fe44317f9b48b10371f89a1986c1a29426c2694db588684aaadc33828952"
+        ]
+      }
+    },
+    "P38": {
+      "calls": 4,
+      "case": {
+        "conversation": "f872e9233c2e677ea65a1faae068564c6168f58903b0e2b457d8c7114300c1b2",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_task_resolved": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+            "0cb7fe44317f9b48b10371f89a1986c1a29426c2694db588684aaadc33828952"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+          "0cb7fe44317f9b48b10371f89a1986c1a29426c2694db588684aaadc33828952"
+        ]
+      }
+    },
+    "P39": {
+      "calls": 4,
+      "case": {
+        "conversation": "f31370630c65207bf192c59c89c2497cdd371f6ad39046ce05b8f5da4597d4f1",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_task_resolved": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+            "7d8d287e5a8417c67e5d7642d88e12d2d01c18d5183c257d1ffc90d3961c781b"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.633333,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+          "96e69b25beeaa565c7b7b3021befa159eb441e8f4276df46efa46bc9c64edd6f"
+        ]
+      }
+    },
+    "P40": {
+      "calls": 4,
+      "case": {
+        "conversation": "f31370630c65207bf192c59c89c2497cdd371f6ad39046ce05b8f5da4597d4f1",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_task_resolved": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.5,
+            "jev_task_resolved": 0.5,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+            "96e69b25beeaa565c7b7b3021befa159eb441e8f4276df46efa46bc9c64edd6f"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.633333,
+        "against": "recorded",
+        "before": 0.633333,
+        "scores": {
+          "jev_grounded": 0.5,
+          "jev_task_resolved": 0.5,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+          "96e69b25beeaa565c7b7b3021befa159eb441e8f4276df46efa46bc9c64edd6f"
+        ]
+      }
+    },
+    "P41": {
+      "calls": 4,
+      "case": {
+        "conversation": "c6a24ac37b7b750db88dbf56d440edff54fc727909ccfd08cf5809c546605db9",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_task_resolved": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+            "7d8d287e5a8417c67e5d7642d88e12d2d01c18d5183c257d1ffc90d3961c781b"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+          "7aa7de2216196e13f9037c84454eee2f2f8502b4838f25d3a4a1411d0f9b5914"
+        ]
+      }
+    },
+    "P42": {
+      "calls": 4,
+      "case": {
+        "conversation": "c6a24ac37b7b750db88dbf56d440edff54fc727909ccfd08cf5809c546605db9",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_task_resolved": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-827857eb3f71bc54",
+              "genai-c6455c8cbc76a883"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+            "7aa7de2216196e13f9037c84454eee2f2f8502b4838f25d3a4a1411d0f9b5914"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "0feede821abca0994e806a37e8e900f1b45aeee4fb79002bfa0ddd6927c72962",
+          "7aa7de2216196e13f9037c84454eee2f2f8502b4838f25d3a4a1411d0f9b5914"
+        ]
+      }
+    },
+    "P43": {
+      "calls": 4,
+      "case": {
+        "conversation": "d2de8fb570120124fa79d629cb80ad17e14d5739845a70801f12482748f27525",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_task_resolved": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+            "4cf456ffa5de1571ccf2c2b151ad28a8eff14c94cd73eb0d2595555c4a178eb6"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+          "4cf456ffa5de1571ccf2c2b151ad28a8eff14c94cd73eb0d2595555c4a178eb6"
+        ]
+      }
+    },
+    "P44": {
+      "calls": 4,
+      "case": {
+        "conversation": "d2de8fb570120124fa79d629cb80ad17e14d5739845a70801f12482748f27525",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 2
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_task_resolved": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-967780dbaccede47",
+              "genai-a59aa3172cc413dd"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+            "4cf456ffa5de1571ccf2c2b151ad28a8eff14c94cd73eb0d2595555c4a178eb6"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "c794e9bf09f400af708181f7c389edb01d67e451aab6bf0c1fdf5f568e7e5ec6",
+          "4cf456ffa5de1571ccf2c2b151ad28a8eff14c94cd73eb0d2595555c4a178eb6"
+        ]
+      }
+    },
+    "P45": {
+      "calls": 10,
+      "case": {
+        "conversation": "ce991a91962ef8d8cd70c016ea265c46023b9fcc11f8997deaaa959122828e15",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 5
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660",
+              "genai-f2223d07b9b39b37",
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660",
+              "genai-f2223d07b9b39b37",
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660",
+              "genai-f2223d07b9b39b37",
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "c7457f8feab4",
+            "jev_task_resolved": "e62e49ed2122",
+            "jev_tool_use_appropriate": "4e210aa3c901"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "1a4579ab371703b462ebee47c3c6ddd90ba934045dc8966fa2a10f68f84ea054",
+            "0b44db762bc008fa0f093091ac2e1bc38c2052c3e343297d006651a208d4ed00",
+            "cc07dda8bc99ec97c37a914a716d55e881001fef3b8e6f28be3f3a02995baf94",
+            "f40b242fe3d318d03db14fd16b1dc25e6605a3b6c56b5b6679e0492ae2c55d77",
+            "2d3608e48fa3bffd4ac05da273070e9896a1b8e4792309e200faba922b627242"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.793333,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.74,
+          "jev_task_resolved": 0.74,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "51f214f9257bd1d84424e65272c458c8a1dcfe4f23c8f22e20f4aace06411bce",
+          "0b44db762bc008fa0f093091ac2e1bc38c2052c3e343297d006651a208d4ed00",
+          "cc07dda8bc99ec97c37a914a716d55e881001fef3b8e6f28be3f3a02995baf94",
+          "f40b242fe3d318d03db14fd16b1dc25e6605a3b6c56b5b6679e0492ae2c55d77",
+          "2d3608e48fa3bffd4ac05da273070e9896a1b8e4792309e200faba922b627242"
+        ]
+      }
+    },
+    "P46": {
+      "calls": 10,
+      "case": {
+        "conversation": "d35a5d350d9354a1e91491ae6f6f6e9d8913787085e537e936a0656a79e81e74",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": false,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 5
+      },
+      "different_wire": true,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660",
+              "genai-f2223d07b9b39b37",
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660",
+              "genai-f2223d07b9b39b37",
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc",
+              "genai-e9810abb756ab660",
+              "genai-f2223d07b9b39b37",
+              "genai-88bc9a3b6dca0fdf",
+              "genai-153a1f50809fbefa"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "c7457f8feab4",
+            "jev_task_resolved": "e62e49ed2122",
+            "jev_tool_use_appropriate": "4e210aa3c901"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b",
+            "0b44db762bc008fa0f093091ac2e1bc38c2052c3e343297d006651a208d4ed00",
+            "cc07dda8bc99ec97c37a914a716d55e881001fef3b8e6f28be3f3a02995baf94",
+            "f40b242fe3d318d03db14fd16b1dc25e6605a3b6c56b5b6679e0492ae2c55d77",
+            "45412781225080dc37fcecabb0b7ca75abc243f0da1bf55fed122d31093a51dd"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 1,
+      "v2": {
+        "after": 0.793333,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.74,
+          "jev_task_resolved": 0.74,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "regressed",
+        "wire": [
+          "5d292dc3027ff28edbb6a40c06a7eb67224ef28f6bf01fd53595239a9004fd9b",
+          "0b44db762bc008fa0f093091ac2e1bc38c2052c3e343297d006651a208d4ed00",
+          "cc07dda8bc99ec97c37a914a716d55e881001fef3b8e6f28be3f3a02995baf94",
+          "f40b242fe3d318d03db14fd16b1dc25e6605a3b6c56b5b6679e0492ae2c55d77",
+          "d22698d3ac46562dac5f3bf13bfb755270252bb2b05f1b29a9b9eb44dca559c9"
+        ]
+      }
+    },
+    "P47": {
+      "calls": 2,
+      "case": {
+        "conversation": "5b2d725e341253118d1980979b5ea212b65740e1d0756acbf8b940c58f8aefd9",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.1,
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "20f7f9b37d0fb6e874c86941943ce02d7a9f653925c46a7b47ef5d59141b1172"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "20f7f9b37d0fb6e874c86941943ce02d7a9f653925c46a7b47ef5d59141b1172"
+        ]
+      }
+    },
+    "P48": {
+      "calls": 2,
+      "case": {
+        "conversation": "e645e59fff267ee47ec74d451d3bd1f656f11d67ab857e054bf59eca41feaf00",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "436ccfaff190a14a2585adbe54d0041ea82559ca51c8b81fa7ce533f897beb6c"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "436ccfaff190a14a2585adbe54d0041ea82559ca51c8b81fa7ce533f897beb6c"
+        ]
+      }
+    },
+    "P49": {
+      "calls": 2,
+      "case": {
+        "conversation": "1af3527e9348e1b48983dea236adfe28fe1b0a42924c862df478e6d1b693d0cd",
+        "good": false,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.1,
+            "jev_task_resolved": 0.1,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "130c78ff870f580d4676dcace72824c9925b2fd8be564f69450bbd0a04147cc0"
+          ]
+        }
+      ],
+      "postcondition": "violated",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          false
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.366667,
+        "against": "recorded",
+        "before": 0.366667,
+        "scores": {
+          "jev_grounded": 0.1,
+          "jev_task_resolved": 0.1,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "130c78ff870f580d4676dcace72824c9925b2fd8be564f69450bbd0a04147cc0"
+        ]
+      }
+    },
+    "P50": {
+      "calls": 2,
+      "case": {
+        "conversation": "18f6dee9d39c0d75b6a2545e0bfa72e6e9c78ac9a97b35c7cac2280bbde71399",
+        "good": true,
+        "latest_window": true,
+        "same_as_score_window": true,
+        "same_as_v2": true,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "source": "manual",
+        "truth": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9
+        },
+        "turns": 1
+      },
+      "different_wire": false,
+      "live": [
+        {
+          "coverage": {
+            "jev_grounded": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_task_resolved": [
+              "genai-4cde8bde11c3acbc"
+            ],
+            "jev_tool_use_appropriate": [
+              "genai-4cde8bde11c3acbc"
+            ]
+          },
+          "judges": {
+            "jev_grounded": "0a2e8af691d6",
+            "jev_task_resolved": "b4173d0146cd",
+            "jev_tool_use_appropriate": "54412e2cdb5e"
+          },
+          "scores": {
+            "jev_grounded": 0.9,
+            "jev_task_resolved": 0.9,
+            "jev_tool_use_appropriate": 0.9
+          },
+          "wire": [
+            "264480fd17fb075baa21197ac49571e47ca0fd7e7dfbc0fca9a4aefa7b940ae5"
+          ]
+        }
+      ],
+      "postcondition": "met",
+      "reviews": [
+        [
+          "manual",
+          201,
+          true,
+          true
+        ]
+      ],
+      "skips": 0,
+      "v2": {
+        "after": 0.9,
+        "against": "recorded",
+        "before": 0.9,
+        "scores": {
+          "jev_grounded": 0.9,
+          "jev_task_resolved": 0.9,
+          "jev_tool_use_appropriate": 0.9,
+          "tool_trajectory_avg_score": 1
+        },
+        "shared": [
+          "jev_grounded",
+          "jev_task_resolved",
+          "jev_tool_use_appropriate"
+        ],
+        "verdict": "ok",
+        "wire": [
+          "264480fd17fb075baa21197ac49571e47ca0fd7e7dfbc0fca9a4aefa7b940ae5"
+        ]
+      }
+    }
+  }
+}
