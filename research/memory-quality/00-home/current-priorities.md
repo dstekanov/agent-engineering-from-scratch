@@ -4,6 +4,10 @@ As of 2026-12-27 UTC.
 
 **OSS-018C** · Owner review of the [five alignment questions](../knowledge/patterns/typed-links-and-maintenance/oss-018c-design-review.md#questions-to-resolve-before-any-prototype) is next. [#208](https://github.com/triageagent-dev/x-ray/issues/208#issuecomment-8075001322) already covers this scope. Keep the current cascade. A separate create-only Native writer is conditional on agreement and owner authorization. Defer impact preview. OSS-025 cognitive benefits remain unmeasured.
 
+## EGO evaluation roadmap
+
+[Experiment 005](../experiments/005-ego-online-evaluation/README.md) is complete on EGO v0.11.0. [Conditional opportunity](../experiments/005-ego-online-evaluation/DECISION.md) for clarification of historical scores and golden promotion. Keep the existing session growth policy. Next research step is an independently labelled promotion study covering mixed metrics, missing evidence and clipped inputs. Review [restart accounting](../experiments/005-ego-online-evaluation/RESULTS.md#exploratory-results) separately. Maintain deterministic checks for autonomous writes. The existing OSS-018C decision and paused work remain unchanged. No upstream work authorized.
+
 ## December 25 checkpoint
 
 [Experiment 004](../experiments/004-relation-aware-memory-refutation/RESULTS.md) completes the OSS-018 and OSS-025 refutation study on the frozen suite. OSS-018 / OSS-025 [fork review](../knowledge/patterns/typed-links-and-maintenance/fork-review.md). Go probe repeated three times. Prioritize explicit typed linking, defer refutation preview. No model inference or upstream submission. [OSS-028 PR #207](https://github.com/triageagent-dev/x-ray/pull/207) merged.

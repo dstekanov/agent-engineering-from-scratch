@@ -57,3 +57,5 @@
 - **2026-12-27 UTC** — [005 preregistration](experiments/005-ego-online-evaluation/PLAN.md). Matched online EGO telemetry tests A–H, competing provenance hypothesis, clean upstream v0.11.0. No outcomes yet.
 
 - **2026-12-27 UTC** — [005](experiments/005-ego-online-evaluation/PLAN.md) frozen at e904c1a and 6d545a7. Stock tests passed. First B retained 0.9 with one extra already_seen while matched complete input scored 0.1 on the stub. Register [supplementary golden and restart probes](experiments/005-ego-online-evaluation/SUPPLEMENT.md) separately.
+
+- **2026-12-27 UTC** — [005 results](experiments/005-ego-online-evaluation/RESULTS.md). Three primary repetitions and clean replay agree. Of 14 updates per matrix, ten changed requests and nine changed requests kept the prior score. Jev run details exposed selection. [Supplementary observations](experiments/005-ego-online-evaluation/RESULTS.md#exploratory-results) pair the same golden conversation with different inherited scores and show two of three Jev calls restored on restart. [CONDITIONAL GO](experiments/005-ego-online-evaluation/DECISION.md) for clarification. No upstream action.

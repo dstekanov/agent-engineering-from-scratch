@@ -7,3 +7,5 @@ The reviewed Experiment 001 originals live beside the [frozen dataset](../experi
 - [Experiment 002-B](../experiments/002b-guarded-evidence-enrichment/ARTIFACTS.md) includes matched A/B traces, guarded and mixed-writer schedules, reporting-service replication and preserved incomplete batches.
 
 - [Experiment 004](../experiments/004-relation-aware-memory-refutation/ARTIFACTS.md) preserves three Go and three Native passes, including raw SDK transport bodies, persisted lifecycle snapshots, simulated decisions and a separate [verification receipt](../experiments/004-relation-aware-memory-refutation/verification/receipt.json).
+
+- [Experiment 005](../experiments/005-ego-online-evaluation/ARTIFACTS.md) preserves synthetic OTLP batches, exact local Jev request bodies, decoded API observations and selected online rows for three matrices and one clean replay. Credentials and databases were excluded at collection.

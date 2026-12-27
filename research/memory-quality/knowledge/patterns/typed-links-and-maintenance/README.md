@@ -2,6 +2,10 @@
 
 **[OSS-018C design review](oss-018c-design-review.md) · 2026-12-27.** Keep the one-hop default. A separate create-only Native writer requires alignment on lifecycle effects, scope, host-edge safety and persistence before any prototype. [Internal questions](oss-018c-design-review.md#internal-alignment-brief) · [Issue #208](https://github.com/triageagent-dev/x-ray/issues/208) · [Experiment 004](../../../experiments/004-relation-aware-memory-refutation/README.md) · [December 25 fork review](fork-review.md). OSS-025 remains unmeasured.
 
+## Evaluation follow-up
+
+[Experiment 005](../../../experiments/005-ego-online-evaluation/README.md) checks the evidence available to EGO when judging a maintenance operation. Late tool results can change evaluator input while an older score remains visible. [Autonomous evaluation boundaries](../../../experiments/005-ego-online-evaluation/DECISION.md#independent-evaluation-of-autonomous-memory-maintenance) preserve independent read-back and distinguish execution evidence from model claims. OSS-025 learning effects remain open.
+
 ## Original discovery
 
 2026-12-23. Initial discovery for OSS-018 and OSS-025. This is an exploratory source review and a Go store probe. No model or live MCP experiment ran. The probe followed source inspection. Its expectations were not independently preregistered.

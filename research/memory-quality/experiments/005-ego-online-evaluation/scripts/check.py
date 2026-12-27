@@ -211,6 +211,32 @@ def verify_run(folder, groups):
                            "projection_sha256": sha(canonical(projection(o))), "changed_from_initial": different})
         table[arm] = values
     assert table["G-order"][0] == table["G-dup"][0]
+    assert exported(records["G-order-live"]["observations"][0]) == exported(records["G-dup-live"]["observations"][0])
+    for arm in ("B", "H", "G-change"):
+        first, last = [records[arm + "-live"]["observations"][i] for i in (0, -1)]
+        assert ids(exported(first)) == ids(exported(last))
+        assert "result" not in projection(first)[0]["tool_calls"][0]
+        assert projection(last)[0]["tool_calls"][0]["result"]["outcome"] == "DENIED - item unchanged"
+    for arm in ("C-ok", "C-no"):
+        states = [projection(o)[0]["tool_calls"] for o in records[arm + "-live"]["observations"]]
+        assert list(map(len, states)) == [1, 2, 3]
+        assert [t["name"] for t in states[-1]] == ["save", "verify", "read_back"]
+        assert all(("DENIED" in t["result"]["outcome"]) == (arm == "C-no") for t in states[-1][1:])
+        assert len({tuple(v["first_completion_request_sha256"]) for v in table[arm]}) == 3
+    detail = [records[key]["observations"][-1]["results"][0]["details"]["turns"]
+              for key in ("C-ok-live", "C-ok-fresh2", "C-ok-fresh3")]
+    assert detail[0] == detail[1] == detail[2]
+    initial, final = records["D-live"]["observations"]
+    assert all(s["depth"] == 0 and "parent_span_id" in s for s in initial["spans"])
+    assert [s["depth"] for s in final["spans"]] == [0, 1, 1]
+    assert set(ids(exported(initial))).isdisjoint(ids(exported(final)))
+    assert projection(final)[0]["user_input"] == projection(initial)[0]["user_input"]
+    assert projection(final)[0]["final_response"] == projection(initial)[1]["final_response"]
+    for arm in ("F-in", "F-out"):
+        first, last = records[arm + "-live"]["observations"]
+        assert [t["tool_calls"][0]["args"]["item"] for t in projection(first)] == [4, 5]
+        assert first["evals"][0]["trace_id"] == spans(groups[arm][0]["body"])[0]["traceId"]
+        assert exported(first) != exported(last) and projection(first)[0] == projection(last)[0]
     assert [len(v["invocations"]) for v in table["D"]] == [2, 1]
     assert [k for k, v in table.items() if v[-1]["changed_from_initial"]] == [
         "B", "G-change", "H", "C-ok", "C-no", "D", "E", "F-in"]
@@ -230,6 +256,7 @@ def supplement(folder, groups):
     for name, value in [("late", 0.9), ("fresh", 0.1)]:
         r = s[name]
         assert r["case"]["conversation"] == exported(r["observations"][-1])
+        assert r["case"]["scores"] == {"jev_grounded": r["observations"][-1]["scores"][0]["score"]}
         assert r["case"]["scores"] == r["case"]["truth"] == {"jev_grounded": value}
         assert calls(r) == [value, 0.1]
         rp = r["replay"]
