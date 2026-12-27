@@ -1,0 +1,48 @@
+{
+  "budget": {
+    "jevCallsPerDay": 100,
+    "judgeTokensPerDay": 0
+  },
+  "sampling": {
+    "perKindPerHour": 60,
+    "boostPerKindPerHour": 60,
+    "trivial": {
+      "disabled": true
+    }
+  },
+  "detector": {
+    "minDrop": 0.1
+  },
+  "findings": {
+    "enabled": false,
+    "minScore": 0.7
+  },
+  "golden": {
+    "enabled": true,
+    "maxCases": 200
+  },
+  "profiles": [
+    {
+      "kind": "ledger",
+      "maxInvocations": 2,
+      "evaluators": [
+        {
+          "name": "jev_grounded",
+          "threshold": 0.5
+        },
+        {
+          "name": "jev_task_resolved",
+          "threshold": 0.5
+        },
+        {
+          "name": "jev_tool_use_appropriate",
+          "threshold": 0.5
+        }
+      ]
+    }
+  ],
+  "redact": {
+    "enabled": true,
+    "emails": false
+  }
+}

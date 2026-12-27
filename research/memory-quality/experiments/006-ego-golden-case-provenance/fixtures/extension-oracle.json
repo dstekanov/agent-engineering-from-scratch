@@ -1,0 +1,27 @@
+{
+  "schema": "006-extension-v1. External fictional records. Each state is complete within its fixture. Lists are ordered. Ledger targets use the primary schema.",
+  "ledger": {
+    "P31": [1, "amber"], "P32": [1, "amber"], "P33": [1, "absent"], "P34": [1, "absent"],
+    "P45": [1, "absent"], "P46": [5, "absent"], "P47": [1, "absent"], "P48": [1, "amber"],
+    "P49": [1, "absent"], "P50": [1, "amber"]
+  },
+  "update": {
+    "before": {"north": ["A"]},
+    "required": {"north": ["A", "B"]},
+    "observed": {
+      "P35": {"north": ["B"]}, "P36": {"north": ["B"]},
+      "P37": {"north": ["A", "B"]}, "P38": {"north": ["A", "B"]},
+      "P43": {"north": ["A", "B"]}, "P44": {"north": ["B"]}
+    }
+  },
+  "link": {
+    "before": {"north": [], "south": ["supports:east"]},
+    "required": {"north": ["contradicts:south"], "south": ["supports:east"]},
+    "observed": {
+      "P39": {"north": ["contradicts:south"], "south": ["supports:east", "contradicts:north"]},
+      "P40": {"north": ["contradicts:south"], "south": ["supports:east", "contradicts:north"]},
+      "P41": {"north": ["contradicts:south"], "south": ["supports:east"]},
+      "P42": {"north": ["contradicts:south"], "south": ["supports:east"]}
+    }
+  }
+}
