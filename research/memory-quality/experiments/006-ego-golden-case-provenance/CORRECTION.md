@@ -1,0 +1,5 @@
+# P24 · REST context listing control
+
+The original driver at d88e9d3 used the MCP-style parameter `with_context=true` on the REST replay listing. The [REST handler](https://github.com/triageagent-dev/ego/blob/fdbc73d32bfe246192941e6fba7fc374e4cdd0d1/internal/api/onlinefindingshandlers.go#L176-L190) checks `context=1`. The original listing therefore measures the default response. The full stored conversation, OTLP replay and direct provider captures do not depend on that option. P24 is the only scenario containing a document.
+
+Before rerunning, predict that requesting both views for the same case returns the same user text and that only the second carries the complete stored document. Repeat the original P24 schedule in three fresh archives and a clean reproduction. Keep the originals unchanged. Count this as a paired listing check, outside the 50-scenario denominators. Reject the prediction if the requested content does not match. The original replay uses a frozen fixture, never the listing as its input.
