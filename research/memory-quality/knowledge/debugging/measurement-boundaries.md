@@ -8,3 +8,7 @@ Source: [Experiment 001](../../experiments/001-native-memory-quality/RESULTS.md)
 - Current-cell evidence ref replacement is not proof of deletion of the original evidence source. Examine readback, supersession lineage and reachability separately.
 
 These are research constraints, not verified bugs.
+
+## Reusing a recorded score
+
+[006](../../experiments/006-ego-golden-case-provenance/RESULTS.md) separates the score-time conversion, effective input per metric, stored reference and replay. A late tool result can change the comparison without changing the final behavior. An excluded or duplicate result can change an export without changing the judge request. Compare actual selected inputs under the same rendering policy when available. Mark historical applicability unknown when the evidence is unavailable. Keep independently checked postconditions separate from both the recorded score and a reviewer's endorsement.

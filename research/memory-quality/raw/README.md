@@ -9,3 +9,6 @@ The reviewed Experiment 001 originals live beside the [frozen dataset](../experi
 - [Experiment 004](../experiments/004-relation-aware-memory-refutation/ARTIFACTS.md) preserves three Go and three Native passes, including raw SDK transport bodies, persisted lifecycle snapshots, simulated decisions and a separate [verification receipt](../experiments/004-relation-aware-memory-refutation/verification/receipt.json).
 
 - [Experiment 005](../experiments/005-ego-online-evaluation/ARTIFACTS.md) preserves synthetic OTLP batches, exact local Jev request bodies, decoded API observations and selected online rows for three matrices and one clean replay. Credentials and databases were excluded at collection.
+
+- [005-S2b](../experiments/005-s2b-ego-budget-restoration/ARTIFACTS.md) preserves three matched restart pairs for the separate [005-S2 candidate](../experiments/005-s2b-ego-budget-restoration/README.md). No runtime archives are committed.
+- [006](../experiments/006-ego-golden-case-provenance/ARTIFACTS.md) preserves 200 schedule records, four additional REST context checks and filtered stock test outcomes. Exact decision bytes, review responses, read-only case observations and independent fixture labels are retained separately.

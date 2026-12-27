@@ -6,6 +6,8 @@
 
 [Experiment 005](../../../experiments/005-ego-online-evaluation/README.md) checks the evidence available to EGO when judging a maintenance operation. Late tool results can change evaluator input while an older score remains visible. [Autonomous evaluation boundaries](../../../experiments/005-ego-online-evaluation/DECISION.md#independent-evaluation-of-autonomous-memory-maintenance) preserve independent read-back and distinguish execution evidence from model claims. OSS-025 learning effects remain open.
 
+[Experiment 006](../../../experiments/006-ego-golden-case-provenance/RESULTS.md#h6-and-s3--reference-truth-and-memory-maintenance) tests synthetic evidence preservation and directed linking. A lost source or unwanted reverse edge could enter a good case when read-back arrived late. Check the required postcondition independently before treating a trace as a reference. No memory service was exercised.
+
 ## Original discovery
 
 2026-12-23. Initial discovery for OSS-018 and OSS-025. This is an exploratory source review and a Go store probe. No model or live MCP experiment ran. The probe followed source inspection. Its expectations were not independently preregistered.

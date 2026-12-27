@@ -6,7 +6,12 @@ As of 2026-12-27 UTC.
 
 ## EGO evaluation roadmap
 
-[Experiment 005](../experiments/005-ego-online-evaluation/README.md) is complete on EGO v0.11.0. [Conditional opportunity](../experiments/005-ego-online-evaluation/DECISION.md) for clarification of historical scores and golden promotion. Keep the existing session growth policy. Next research step is an independently labelled promotion study covering mixed metrics, missing evidence and clipped inputs. Review [restart accounting](../experiments/005-ego-online-evaluation/RESULTS.md#exploratory-results) separately. Maintain deterministic checks for autonomous writes. The existing OSS-018C decision and paused work remain unchanged. No upstream work authorized.
+[Experiment 005](../experiments/005-ego-online-evaluation/README.md) is [published](https://github.com/dstekanov/agent-engineering-from-scratch/commit/fb59f7e27d8345830cdd98f540f86f6ff539d647). [006](../experiments/006-ego-golden-case-provenance/RESULTS.md) completed the promotion study on the same EGO v0.11.0 pin. Keep the session growth policy and deterministic verification of writes. Two independent candidates await owner review.
+
+1. [Golden case provenance](../experiments/006-ego-golden-case-provenance/DECISION.md) — CONDITIONAL GO for a narrow documentation and test discussion on P01/P02. Clarify saturated cases and partial replay separately. No automatic rejudging.
+2. [Budget restoration](../experiments/005-s2b-ego-budget-restoration/README.md) — CONDITIONAL GO for a separate same-day regression test and accounting contract review. No expanded investigation planned.
+
+Only 005 was authorized for remote publication. Keep the follow-up local. OSS-018C and paused work remain unchanged. No upstream action authorized.
 
 ## December 25 checkpoint
 
