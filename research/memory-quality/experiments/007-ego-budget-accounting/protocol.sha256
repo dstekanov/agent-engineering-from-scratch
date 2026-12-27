@@ -1,0 +1,5 @@
+cb5e2e85b353e607f2fe15af3fd8b4d92c828d2bd32fb95957b3a65111fe421f  fixtures.json
+00c92bf88d1d7f6f01c640bced60d8dc1aa22a5d2d99ed493d267769300963ec  scripts/fixture.py
+485f04d9f7bad4b5e893a4b29e99d23c2585fe318c049a68db39084f96133186  scripts/record.py
+0d7e5646b371d60b6b97d54205e6c8750edffaff00034bab3efce379e56edace  ../005-ego-online-evaluation/scripts/run.py
+892d37f424a582350dd8df139d3dd799cd6d09e9421aac3a755854d56f6c6e39  ../005-ego-online-evaluation/scripts/fixtures.py
