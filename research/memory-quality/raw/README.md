@@ -12,3 +12,4 @@ The reviewed Experiment 001 originals live beside the [frozen dataset](../experi
 
 - [005-S2b](../experiments/005-s2b-ego-budget-restoration/ARTIFACTS.md) preserves three matched restart pairs for the separate [005-S2 candidate](../experiments/005-s2b-ego-budget-restoration/README.md). No runtime archives are committed.
 - [006](../experiments/006-ego-golden-case-provenance/ARTIFACTS.md) preserves 200 schedule records, four additional REST context checks and filtered stock test outcomes. Exact decision bytes, review responses, read-only case observations and independent fixture labels are retained separately.
+- [007](../experiments/007-ego-budget-accounting/ARTIFACTS.md) preserves external evaluator observations, held reservations, read-only cost rows, historical result identities, skip reasons, three initial timeouts, a joined ledger and independent checks. Only synthetic archives were used. No databases or credentials retained.

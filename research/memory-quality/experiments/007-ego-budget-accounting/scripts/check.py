@@ -174,11 +174,27 @@ def read(path, fx, fixture_sha, driver, ledger):
     labels, traces = inputs(r, spec, fx)
     calls = wire(r)
     steps = r["states"]
+    if "error" not in r:
+        ops = [
+            x["op"]
+            for x in steps
+            if not x["op"].startswith("held-")
+            and x["op"] not in ("cold", "queued", "two-inflight")
+        ]
+        planned = [
+            op
+            for op in spec["actions"]
+            if op != "kill"
+            and not (spec.get("overlap") and op in ("B1", "C1", "D1"))
+            and not (spec.get("interrupt") and op[0].isupper())
+        ]
+        assert ops == planned
     assert steps[0]["op"] == "cold" and steps[-1]["n"] == len(calls)
     assert len(r["exits"]) == 1 + sum(s["op"] in RESTART for s in steps)
     previous = steps[0]
     start = 0
     checkpoints = []
+    settled = []
     history = []
     for ix, s in enumerate(steps):
         op = s["op"]
@@ -308,7 +324,15 @@ def read(path, fx, fixture_sha, driver, ledger):
             )
         ]
         headroom = subtract(subtract(caps, spent), reserved)
+        if op not in RESTART:
+            settled.extend(c for c in group if c["path"] != "interactive")
+        eligible = [c for c in settled if c["received"][:10] == meter["day"]]
+        # Dispatch-day reference. Policy exceptions are explained in the report.
+        wire_day = totals(eligible)
         point = dict(
+            day_dispatch_cost=wire_day,
+            versus_dispatch=subtract(spent, wire_day),
+            reservations=[units(steps[i]["budget"]["reserved"]) for i in history],
             op=op,
             wire=s["n"],
             spent=spent,
@@ -319,7 +343,14 @@ def read(path, fx, fixture_sha, driver, ledger):
             skips=sorted(skips),
         )
         if op in RESTART:
+            # Calls made by an anchor are intentionally transient, even when settled.
+            transient = sum(
+                c["path"] == "anchor" and c["family"] == "jev" for c in eligible
+            )
+            expected = [wire_day[0] - transient, wire_day[1]]
             point.update(
+                after_anchor_exception=expected,
+                versus_adjusted=subtract(spent, expected),
                 change=subtract(spent, units(previous["budget"]["spent"])),
                 utc_rows_plus_extra=utc_basis,
                 delta_utc=subtract(spent, utc_basis),
@@ -327,6 +358,8 @@ def read(path, fx, fixture_sha, driver, ledger):
         checkpoints.append(point)
         previous, start, history = s, s["n"], []
     assert start == len(calls)
+    if name not in ("12", "12-boundary"):
+        assert len({s["budget"]["day"] for s in steps}) == 1
     ledger.append(
         dict(
             collection=r["run"],
@@ -428,9 +461,15 @@ def controls(records):
     for a in sorted(x for x in records if x.endswith("-a")):
         key = a[:-2]
         left, right = records[a], records[key + "-b"]
+        assert [x["sender"] for x in left["ingest"]] == [
+            x["sender"] for x in right["ingest"]
+        ]
         assert [x["sha256"] for x in left["ingest"]] == [
             x["sha256"] for x in right["ingest"]
         ]
+        assert (
+            left["states"][0]["budget"]["caps"] == right["states"][0]["budget"]["caps"]
+        )
         pre = left["states"][-2]
         index = next(i for i, s in enumerate(right["states"]) if s["op"] == "restart")
         restored = right["states"][index]
@@ -541,6 +580,7 @@ def main():
         if "partial" not in value:
             assert value == runs[0]["arms"][name], name
     counts = Counter()
+    by_family = Counter(c["family"] for rec in ledger for c in rec["dispatches"])
     for record in ledger:
         counts[record["collection"]] += len(record["dispatches"])
     print(
@@ -552,6 +592,7 @@ def main():
                 collections=RUNS,
                 archives=len(ledger),
                 total_http=sum(counts.values()),
+                by_family=dict(by_family),
                 http_by_collection=dict(counts),
                 first_partial={
                     k: v for k, v in first["arms"].items() if "partial" in v

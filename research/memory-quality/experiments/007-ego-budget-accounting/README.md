@@ -1,5 +1,20 @@
 # 007 · EGO evaluation budget accounting
 
-[Preregistered plan](PLAN.md) · [Prior control](../005-s2b-ego-budget-restoration/README.md)
+**GO for a narrow live accounting regression.** A six-call Jev budget admitted a seventh synthetic request after restart. The matched uninterrupted server refused it. Three revised repetitions and a fresh build agreed. No paid inference or financial loss measured.
 
-Which settled costs survive replacement and restart? Can restarting change which work gets admitted? How do sender, sampling, period and retention rules affect the answer?
+|Same prior history|Before stop|After restart|Next eligible workload|
+|---|---:|---:|---|
+|One growing session, cap six|6 calls|3 calls|Admitted only after restart|
+|Three independent sessions, cap six|6 calls|6 calls|Both refused|
+|One growing session, cap three|3 calls|2 calls|Both refused|
+|Mixed profile, 12,000-token limit|12,000 tokens|8,000 tokens|4,000 more synthetic tokens after restart|
+
+The scheduler books every pass. Startup sums the latest row for each session. Both earlier and later score results can still exist. A separate local-calendar date filter also changes restoration for a single pass. These findings concern the evaluation service's budget, independent of agent telemetry usage, score freshness and golden-case provenance.
+
+- [Research questions and preregistration](PLAN.md) · [Initial timeouts](CORRECTION.md) · [Supplement](SUPPLEMENT.md)
+- [Results, paired evidence and hypothesis verdicts](RESULTS.md) · [Pinned lifecycle](ARCHITECTURE.md) · [Decision, alternatives and prior work](DECISION.md)
+- [Reproduction and inventory](ARTIFACTS.md) · [Environment](environment.json) · [Inputs](fixtures.json) · [Harness](scripts/record.py) · [Verifier](scripts/check.py)
+- [Raw observations](raw/) · [Joined research ledger](ledger.jsonl.gz) · [Receipt](receipt.json) · [Hashes](files.sha256)
+- [005-S2 and split controls](../005-s2b-ego-budget-restoration/README.md) · [006](../006-ego-golden-case-provenance/README.md) · [Research index](../../00-home/index.md) · [Start journal](../../sessions/2026-12-27.md)
+
+The repository owner authorized publication of the ten earlier commits only. This study is local. No EGO edit, issue, PR or outreach.
