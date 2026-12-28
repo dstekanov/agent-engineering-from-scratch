@@ -6,13 +6,13 @@ As of 2026-12-28 UTC.
 
 ## EGO evaluation roadmap
 
-The [ten follow-up commits through c271748](https://github.com/dstekanov/agent-engineering-from-scratch/commit/c27174810a2a2061be254ddc639ef7c92246ee38) published 006 and the [005-S2b control](../experiments/005-s2b-ego-budget-restoration/README.md) after [005](../experiments/005-ego-online-evaluation/README.md). [007 was published](https://github.com/dstekanov/agent-engineering-from-scratch/commit/b0032457346c51485359303a204c378372d1a364). Its original local-status notes describe the earlier checkpoint. No upstream implementation or outreach authorized.
+The [ten follow-up commits through c271748](https://github.com/dstekanov/agent-engineering-from-scratch/commit/c27174810a2a2061be254ddc639ef7c92246ee38) published 006 and the [005-S2b control](../experiments/005-s2b-ego-budget-restoration/README.md) after [005](../experiments/005-ego-online-evaluation/README.md). [007 was published](https://github.com/dstekanov/agent-engineering-from-scratch/commit/b0032457346c51485359303a204c378372d1a364). [Three follow-ups through bfbd747](https://github.com/dstekanov/agent-engineering-from-scratch/commit/bfbd747a4b2ecd5a4387753eb144361e5f75df47) published the standalone evidence and original candidate 008. Local-status notes in those records describe earlier checkpoints. No upstream implementation or outreach authorized.
 
 ### EGO contribution register
 
 |Independent candidate|Decision and next step|
 |---|---|
-|[008 · UTC midnight restoration](../knowledge/decisions/008-ego-utc-midnight.md)|GO for an independent cutoff regression using 007 BR-12. Both offset directions measured. Owner review pending.|
+|[008 · UTC midnight restoration](../knowledge/decisions/008-ego-utc-midnight.md)|[GO for a focused startup regression](../knowledge/decisions/008-utc-review.md). All nine offset mismatches verified. [Validation strategy](../knowledge/decisions/008-validation.md) awaits authorization.|
 |[007 · Same-day budget restoration](../experiments/007-ego-budget-accounting/DECISION.md)|GO for owner review of [same-day regression criteria](../experiments/007-ego-budget-accounting/mre/ACCOUNTING.md). [Offline verification](../experiments/007-ego-budget-accounting/mre/RESULTS.md) confirmed 3/3 enforcement differences and 3/3 split controls. Review cost-column compatibility and original sender attribution before implementation. Keep 008 separate.|
 |[006 · Golden case provenance](../experiments/006-ego-golden-case-provenance/DECISION.md)|CONDITIONAL GO for a documentation and test discussion on P01/P02. Clarify saturation and partial replay separately.|
 |[005 · Score freshness](../experiments/005-ego-online-evaluation/DECISION.md)|CONDITIONAL GO for clarification. Keep the growth policy, deterministic verification of writes and independent evidence checks.|
