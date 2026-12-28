@@ -1,17 +1,20 @@
 # Current priorities
 
-As of 2026-12-27 UTC.
+As of 2026-12-28 UTC.
 
 **OSS-018C** · Owner review of the [five alignment questions](../knowledge/patterns/typed-links-and-maintenance/oss-018c-design-review.md#questions-to-resolve-before-any-prototype) is next. [#208](https://github.com/triageagent-dev/x-ray/issues/208#issuecomment-8075001322) already covers this scope. Keep the current cascade. A separate create-only Native writer is conditional on agreement and owner authorization. Defer impact preview. OSS-025 cognitive benefits remain unmeasured.
 
 ## EGO evaluation roadmap
 
-[Experiment 005](../experiments/005-ego-online-evaluation/README.md) is [published](https://github.com/dstekanov/agent-engineering-from-scratch/commit/fb59f7e27d8345830cdd98f540f86f6ff539d647). [006](../experiments/006-ego-golden-case-provenance/RESULTS.md) completed the promotion study on the same EGO v0.11.0 pin. Keep the session growth policy and deterministic verification of writes. Two independent candidates await owner review.
+The [ten follow-up commits through c271748](https://github.com/dstekanov/agent-engineering-from-scratch/commit/c27174810a2a2061be254ddc639ef7c92246ee38) published 006 and the [005-S2b control](../experiments/005-s2b-ego-budget-restoration/README.md) after [005](../experiments/005-ego-online-evaluation/README.md). 007 stays local. No upstream implementation or outreach authorized.
 
-1. [Golden case provenance](../experiments/006-ego-golden-case-provenance/DECISION.md) — CONDITIONAL GO for a narrow documentation and test discussion on P01/P02. Clarify saturated cases and partial replay separately. No automatic rejudging.
-2. [Budget restoration](../experiments/005-s2b-ego-budget-restoration/README.md) — CONDITIONAL GO for a separate same-day regression test and accounting contract review. No expanded investigation planned.
+### EGO contribution register
 
-Only 005 was authorized for remote publication. Keep the follow-up local. OSS-018C and paused work remain unchanged. No upstream action authorized.
+|Independent candidate|Decision and next step|
+|---|---|
+|[007 · Same-day budget restoration](../experiments/007-ego-budget-accounting/DECISION.md)|GO for a narrow regression covering replaced costs, both dimensions and sender shares. Owner review first. Keep the UTC cutoff defect and policy questions separate.|
+|[006 · Golden case provenance](../experiments/006-ego-golden-case-provenance/DECISION.md)|CONDITIONAL GO for a documentation and test discussion on P01/P02. Clarify saturation and partial replay separately.|
+|[005 · Score freshness](../experiments/005-ego-online-evaluation/DECISION.md)|CONDITIONAL GO for clarification. Keep the growth policy, deterministic verification of writes and independent evidence checks.|
 
 ## December 25 checkpoint
 

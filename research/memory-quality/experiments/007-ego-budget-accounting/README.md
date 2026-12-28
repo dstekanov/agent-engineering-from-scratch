@@ -15,6 +15,6 @@ The scheduler books every pass. Startup sums the latest row for each session. Bo
 - [Results, paired evidence and hypothesis verdicts](RESULTS.md) · [Pinned lifecycle](ARCHITECTURE.md) · [Decision, alternatives and prior work](DECISION.md)
 - [Reproduction and inventory](ARTIFACTS.md) · [Environment](environment.json) · [Inputs](fixtures.json) · [Harness](scripts/record.py) · [Verifier](scripts/check.py)
 - [Raw observations](raw/) · [Joined research ledger](ledger.jsonl.gz) · [Receipt](receipt.json) · [Hashes](files.sha256)
-- [005-S2 and split controls](../005-s2b-ego-budget-restoration/README.md) · [006](../006-ego-golden-case-provenance/README.md) · [Research index](../../00-home/index.md) · [Start journal](../../sessions/2026-12-27.md)
+- [005-S2 and split controls](../005-s2b-ego-budget-restoration/README.md) · [006](../006-ego-golden-case-provenance/README.md) · [Research index](../../00-home/index.md) · [Start journal](../../sessions/2026-12-27.md) · [Rollover and completion](../../sessions/2026-12-28.md)
 
 The repository owner authorized publication of the ten earlier commits only. This study is local. No EGO edit, issue, PR or outreach.

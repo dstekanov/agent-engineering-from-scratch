@@ -2,10 +2,10 @@
 
 Research question: How can an agent retrieve complete, condition-sensitive evidence and evolve native memory without discarding useful provenance or merging distinct knowledge?
 
-- [Current priorities](current-priorities.md)
+- [Current priorities](current-priorities.md) · [EGO contribution register](current-priorities.md#ego-evaluation-roadmap)
 - [OSS-018C · ThoughtLink semantics and Native authoring](../knowledge/patterns/typed-links-and-maintenance/oss-018c-design-review.md) — retrospective design review. Preserve refutation, defer a writer pending alignment. [December 25](../sessions/2026-12-25.md) · [December 27](../sessions/2026-12-27.md).
 - [Typed links and maintenance](../knowledge/patterns/typed-links-and-maintenance/README.md) · OSS-018 and OSS-025 discovery
-- [Experiment 007 — EGO evaluation budget accounting](../experiments/007-ego-budget-accounting/README.md) — registered.
+- [Experiment 007 — EGO evaluation budget accounting](../experiments/007-ego-budget-accounting/README.md) — verified. A six-call budget admitted a seventh request after restart. [BR-01–16](../experiments/007-ego-budget-accounting/RESULTS.md) · [Decision](../experiments/007-ego-budget-accounting/DECISION.md) · [Evidence](../experiments/007-ego-budget-accounting/ARTIFACTS.md) · [Journal](../sessions/2026-12-28.md).
 - [Experiment 006 — Golden case provenance](../experiments/006-ego-golden-case-provenance/README.md) — COMPLETE. Identical replay requests produced different verdicts after late versus timely denial. [50 schedules](../experiments/006-ego-golden-case-provenance/RESULTS.md) · [Decision](../experiments/006-ego-golden-case-provenance/DECISION.md) · [Evidence](../experiments/006-ego-golden-case-provenance/ARTIFACTS.md).
 - [Budget restoration after restart](../experiments/005-s2b-ego-budget-restoration/README.md) — 005-S2 and completed [005-S2b control](../experiments/005-s2b-ego-budget-restoration/ARTIFACTS.md). Three calls restored as two after same-session growth. Independent contribution candidate.
 - [Experiment 005 — EGO online evaluation](../experiments/005-ego-online-evaluation/README.md) — COMPLETE. [A–H](../experiments/005-ego-online-evaluation/RESULTS.md) passed on v0.11.0. Jev turn IDs expose selection, while late tool outcomes can change the input under an existing score. [Decision and roadmap](../experiments/005-ego-online-evaluation/DECISION.md) · [Evidence](../experiments/005-ego-online-evaluation/ARTIFACTS.md).

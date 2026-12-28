@@ -112,3 +112,7 @@ done
 ```
 
 For the original partial collection use a detached research checkout of 4f7d17ce3e5ce929a0ce9eba12a14bfe7a6332f0, verify that tree's protocol.sha256 and run its scripts/record.py with a fresh output named first. The timeout observations are historical. There is no requirement to reproduce a driver failure on all machines. The reviewed captures contain no runtime database. Do not import a new recording without confidentiality review.
+
+## Collection totals
+
+Each complete matrix has 53 daytime arms, four supplementary arms and one boundary arm. Each contributed 211 Jev and 67 judge HTTP requests. The earlier 45 archives contributed 165 and 44 respectively. Across all 277 archives there were 1,321 requests, including 14 responses deliberately withheld, 25 HTTP 503 responses and five HTTP 400 responses. Success at HTTP level does not establish a usable score. The first 42 complete comparisons also matched their revised counterparts. No independent host or human replication. Wall, user and system times are per invocation. Timings overlap and should not be summed as elapsed study duration.

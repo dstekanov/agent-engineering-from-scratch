@@ -84,11 +84,26 @@ In [08-refused](raw/extra/run01/08-refused.json.gz) the first cold estimate did 
 
 - [09-refuse](raw/run01/09-refuse.json.gz) dispatched nothing at cap two. [09-exhaust](raw/extra/run01/09-exhaust.json.gz) reserved three at cap three, received five HTTP 503 responses, recorded one errored result and restored all five calls. The final headroom of −2 arose before restart. This is an estimate overrun with faithful restoration.
 - At the BR-10 provider barrier, one attempt was observable and three calls reserved. Killing the child withheld the answer. [Second dispatch](raw/run01/10-partial.json.gz) interrupted a pass after one response. [Mixed pass](raw/extra/run01/10-judge.json.gz) interrupted the validator after a Jev reply and a judge reply reporting 100 tokens. None had a completed record or restored spend. A received response is insufficient to prove that EGO settled the pass. No inference about chargeability. Separate interrupts strictly before dispatch, after final return but before settlement, or during commit were **BLOCKED** without reliable public synchronization points.
-- BR-11 used three simultaneous additional submissions. One worker serialized live scoring. The order of the three queued sessions can change. The verifier requires three different admitted identities and one refusal. [Concurrent calibration](raw/run01/11-anchor.json.gz) overlapped two actual HTTP requests against one meter, with two units reserved while one was spent. [Ordered control](raw/extra/run01/11-ordered.json.gz) used the same provider bodies. Both settled three and restored two. The missing call belongs to the documented anchor exception. No additional loss attributable to overlap was seen. There is no evidence for two parallel ordinary live workers or multiple replicas.
+- BR-11 used three simultaneous additional submissions. One worker serialized live scoring. A, B and C ran in run01 and run02. A, B and D ran in run03 and replay. The queued winner can change. The verifier requires three different admitted identities and one refusal. [Concurrent calibration](raw/run01/11-anchor.json.gz) overlapped two actual HTTP requests against one meter, with two units reserved while one was spent. [Ordered control](raw/extra/run01/11-ordered.json.gz) used the same provider bodies. Both settled three and restored two. The missing call belongs to the documented anchor exception. No additional loss attributable to overlap was seen. There is no evidence for two parallel ordinary live workers or multiple replicas.
 
 ## Period test
 
 BR-12 used one archive with a fixed old event time and the process time zones UTC, Pacific/Kiritimati, Etc/GMT+12, then UTC. No clock or database edits. Changing only the reading process recovered the omitted cost. This is independent of growth. The UTC meter label stayed the same. The verified local-date query and historical event timestamps are [explained here](ARCHITECTURE.md#3-startup-and-date-selection).
+
+### Real UTC rollover
+
+[Run 1](raw/midnight/run01/12-boundary.json.gz), [run 2](raw/midnight/run02/12-boundary.json.gz), [run 3](raw/midnight/run03/12-boundary.json.gz) and [clean replay](raw/midnight/replay/12-boundary.json.gz) crossed the same natural midnight from December 27 to 28. All four isolated archives agreed. This is one calendar event.
+
+|Observation|Jev spent|Reserved|Stored evaluation costs across all days|
+|---|---:|---:|---:|
+|A completed, B held before 00:00 UTC|1|1|1|
+|B still held after 00:00 UTC|0|1|1|
+|B released, then UTC restart|0|0|2|
+|New-day C completed, then UTC restart|1|0|3|
+|Restart with Etc/GMT+12, local date still December 27|3|0|3|
+|Restart again in UTC|1|0|3|
+
+In run 1, B arrived at 23:59:36.419621 UTC and the provider sent its reply at 00:00:00.026250 UTC. B persisted with the previous day's timestamp. UTC restoration excluded both old rows consistently with the scheduler's start-time attribution. The guide does not settle dispatch-day versus completion-day ownership for a crossing pass. By contrast, the offset restart included two prior-day units while reporting the new UTC day. No history changed and no restart caused dispatch. Together with the earlier one-to-zero eastward result, local-date filtering can err in **both** directions.
 
 ## Replay, interactive evaluations and deletion
 

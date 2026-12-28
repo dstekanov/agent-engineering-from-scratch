@@ -444,6 +444,16 @@ def controls(records):
         before = state("12-boundary", "held-B1")
         after = state("12-boundary", "held-after-midnight")
         assert before["budget"]["day"] < after["budget"]["day"]
+        crossing = records["12-boundary"]["calls"][1]
+        assert crossing["received"] < before["at"] < after["at"] < crossing["sending"]
+        completed = state("12-boundary", "B1")
+        assert completed["budget"]["day"] == after["budget"]["day"]
+        assert all(
+            datetime.fromtimestamp(x["at_ms"] / 1000, timezone.utc).date().isoformat()
+            == before["budget"]["day"]
+            for x in completed["rows"]
+        )
+        assert units(completed["budget"]["spent"]) == [0, 0]
         assert reserve("12-boundary", "held-B1") == reserve(
             "12-boundary", "held-after-midnight"
         )
