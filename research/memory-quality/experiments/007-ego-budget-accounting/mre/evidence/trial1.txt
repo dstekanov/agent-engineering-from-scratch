@@ -1,0 +1,6 @@
+Preserve settled spend and refuse both probes at the allowance.
+A before {'judgeTokens': 0, 'jevCalls': 3} after {'judgeTokens': 0, 'jevCalls': 2} probe - total HTTP 3
+C before {'judgeTokens': 0, 'jevCalls': 3} after {'judgeTokens': 0, 'jevCalls': 3} probe - total HTTP 3
+control before {'judgeTokens': 0, 'jevCalls': 6} after {'judgeTokens': 0, 'jevCalls': 6} probe budget total HTTP 6
+restart before {'judgeTokens': 0, 'jevCalls': 6} after {'judgeTokens': 0, 'jevCalls': 3} probe admitted total HTTP 7
+COMPLETE DEFECT_REPRODUCED  39.166 s

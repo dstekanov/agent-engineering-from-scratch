@@ -17,4 +17,6 @@ The scheduler books every pass. Startup sums the latest row for each session. Bo
 - [Raw observations](raw/) · [Joined research ledger](ledger.jsonl.gz) · [Receipt](receipt.json) · [Hashes](files.sha256)
 - [005-S2 and split controls](../005-s2b-ego-budget-restoration/README.md) · [006](../006-ego-golden-case-provenance/README.md) · [Research index](../../00-home/index.md) · [Start journal](../../sessions/2026-12-27.md) · [Rollover and completion](../../sessions/2026-12-28.md)
 
-The repository owner authorized publication of the ten earlier commits only. This study is local. No EGO edit, issue, PR or outreach.
+## Follow-up · December 28
+
+The [original study](https://github.com/dstekanov/agent-engineering-from-scratch/commit/b0032457346c51485359303a204c378372d1a364) was published in ten commits. The [standalone reproduction](mre/README.md) has a separate [verification receipt](mre/receipt.json) and [inventory](mre/ARTIFACTS.md). In [three primary trials](mre/RESULTS.md) the uninterrupted server refused the probe and the restarted server admitted it. The [accounting regression proposal](mre/ACCOUNTING.md) concerns settled same-day usage only. [Candidate 008](../../knowledge/decisions/008-ego-utc-midnight.md) independently covers BR-12. Follow-up work awaits owner review. No upstream changes or outreach.

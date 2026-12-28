@@ -1,5 +1,9 @@
 # Does a restart give EGO another Jev allowance?
 
+**Verified on v0.11.0.** Three primary trials each restored two of three calls after growth. At cap six only the restarted system sent a seventh request. All three split controls preserved spend. Median elapsed time was 39.084 seconds.
+
+[Execution summary](RESULTS.md) · [Accounting and regression criteria](ACCOUNTING.md) · [Evidence inventory](ARTIFACTS.md) · [Independent receipt](receipt.json) · [Environment](environment.json)
+
 Run one command with a stock EGO executable. Only [reproduce.py](reproduce.py) and [turns.json](turns.json) are needed. No API key, model service, Python packages, existing server or research history required.
 
 ## Run from this directory

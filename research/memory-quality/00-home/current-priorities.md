@@ -13,7 +13,7 @@ The [ten follow-up commits through c271748](https://github.com/dstekanov/agent-e
 |Independent candidate|Decision and next step|
 |---|---|
 |[008 · UTC midnight restoration](../knowledge/decisions/008-ego-utc-midnight.md)|GO for an independent cutoff regression using 007 BR-12. Both offset directions measured. Owner review pending.|
-|[007 · Same-day budget restoration](../experiments/007-ego-budget-accounting/DECISION.md)|GO for a narrow regression covering replaced costs, both dimensions and sender shares. Owner review first. Keep the UTC cutoff defect and policy questions separate.|
+|[007 · Same-day budget restoration](../experiments/007-ego-budget-accounting/DECISION.md)|GO for owner review of [same-day regression criteria](../experiments/007-ego-budget-accounting/mre/ACCOUNTING.md). [Offline verification](../experiments/007-ego-budget-accounting/mre/RESULTS.md) confirmed 3/3 enforcement differences and 3/3 split controls. Review cost-column compatibility and original sender attribution before implementation. Keep 008 separate.|
 |[006 · Golden case provenance](../experiments/006-ego-golden-case-provenance/DECISION.md)|CONDITIONAL GO for a documentation and test discussion on P01/P02. Clarify saturation and partial replay separately.|
 |[005 · Score freshness](../experiments/005-ego-online-evaluation/DECISION.md)|CONDITIONAL GO for clarification. Keep the growth policy, deterministic verification of writes and independent evidence checks.|
 

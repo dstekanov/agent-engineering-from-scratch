@@ -1,0 +1,48 @@
+{
+  "experiment": "007 MRE",
+  "date_utc": "2026-12-28",
+  "research_freeze": "70f898bf8eff1f8ad89251e76af8bb4d554d444b",
+  "published_research": "b0032457346c51485359303a204c378372d1a364",
+  "inspected_binary": {
+    "sha256": "7ade4afe750586d1d39cf9195a88d5236bc20ea35f5f7019b44c77ad8f681381",
+    "module": "github.com/triageagent-dev/ego/cmd/ego",
+    "revision": "fdbc73d32bfe246192941e6fba7fc374e4cdd0d1",
+    "release": "v0.11.0",
+    "vcs_modified": false,
+    "trimpath": true,
+    "toolchain": "go1.27.5",
+    "os": "darwin",
+    "arch": "arm64"
+  },
+  "inspected_checkout": {
+    "go_mod_sha256": "ed5fd4cf8506b5032c78964c18f4b14e94ec39830644b3b9fe920c447448d8f5",
+    "go_sum_sha256": "60bb78eb314783c54b9f94f402d42fd127b7fa41baf6a728580fd00d3a2e9364"
+  },
+  "prior_session_observations": {
+    "host": "macOS 26.7.3 (25G342) arm64",
+    "python": "3.12.4",
+    "sqlite_reader": "3.45.3",
+    "build": "go build -mod=readonly -trimpath -o OUTPUT ./cmd/ego",
+    "go_modules_verified": true,
+    "main_matched_pin": true
+  },
+  "driver_and_launcher": {
+    "sha256": "59f5f16510d132f137c5b7e4a43034e5a3e6af11160b4efe03a24d78cc734688",
+    "fixture_sha256": "0bb33c4b6e484fc335ba3300644ca89fa246ef12d2b6df90f64f5d9340a8266f",
+    "python_isolated": true,
+    "standard_library_only": true,
+    "process_timezone": "UTC",
+    "providers": [
+      "loopback Jev fixture-v1",
+      "optional loopback Gemini-format stub"
+    ],
+    "paid_model_calls": 0,
+    "checkout": "Sparse detached checkout with only MRE files present",
+    "schedule": "Five concurrent driver processes, sequential arms within each",
+    "regression_mode": [
+      "trial3"
+    ],
+    "configuration_source": "Each report stores arms.<name>.config"
+  },
+  "provenance": "Binary build metadata and file hashes inspected offline. Host versions and build flags come from the earlier session. Launcher and frozen driver establish settings omitted from reports. No network or process audit log was retained."
+}
