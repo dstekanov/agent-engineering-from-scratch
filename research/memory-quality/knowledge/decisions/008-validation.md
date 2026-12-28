@@ -2,6 +2,8 @@
 
 **Proposed only.** No patch, binary build or test run was performed for this review. The [independent evidence](008-utc-review.md) covers unrestricted Jev spend. The matrix below is prospective.
 
+[Execution follow-up](../../experiments/008-ego-utc-midnight/RESULTS.md) records the actual native macOS comparison, static Linux cross-builds and limits. The original plan follows.
+
 ## Freeze the comparison
 
 After owner and maintainer alignment, use one upstream base, initially [v0.11.0](https://github.com/triageagent-dev/ego/commit/fdbc73d32bfe246192941e6fba7fc374e4cdd0d1). Refresh the pin and duplicate check before work. A is pristine upstream. B differs only by the approved startup correction. Apply the same proposed regression tests to disposable test copies of both. Preserve separate build and test diffs. No installed service or live archive participates.

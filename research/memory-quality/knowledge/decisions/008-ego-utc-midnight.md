@@ -2,6 +2,10 @@
 
 **GO for an independent UTC boundary regression.** This is the next [EGO contribution entry](../../00-home/current-priorities.md#ego-contribution-register), based on [007 BR-12](../../experiments/007-ego-budget-accounting/RESULTS.md#period-test). No additional experiment. Even one never-replaced evaluation can disappear until the next restart. In the other direction an operator can see yesterday's usage charged against today's allowance.
 
+## Subsequent validation
+
+[2026-12-28 fork experiment](../../experiments/008-ego-utc-midnight/RESULTS.md) confirmed both directions for Jev and judge tokens. Engine probes established sender and sample effects. The analysis below records the earlier evidence. See the [new inventory](../../experiments/008-ego-utc-midnight/ARTIFACTS.md) for the exact scope and remaining CI checks.
+
 ## Rechecked observations
 
 The [online guide](https://github.com/triageagent-dev/ego/blob/fdbc73d32bfe246192941e6fba7fc374e4cdd0d1/docs/online-evaluation.md#L51-L65) describes actual request and token accounting, a 00:00 UTC reset and restoration of today's sender spend. With the same stored records and instant, the process zone should have no bearing on this UTC interval.

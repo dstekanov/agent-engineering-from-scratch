@@ -1,0 +1,10 @@
+=== RUN   TestOnlineEngine_RestoresUTCDay
+=== RUN   TestOnlineEngine_RestoresUTCDay/UTC
+=== RUN   TestOnlineEngine_RestoresUTCDay/west
+=== RUN   TestOnlineEngine_RestoresUTCDay/east
+--- PASS: TestOnlineEngine_RestoresUTCDay (0.05s)
+    --- PASS: TestOnlineEngine_RestoresUTCDay/UTC (0.00s)
+    --- PASS: TestOnlineEngine_RestoresUTCDay/west (0.00s)
+    --- PASS: TestOnlineEngine_RestoresUTCDay/east (0.00s)
+PASS
+ok  	github.com/triageagent-dev/ego/internal/api	0.915s

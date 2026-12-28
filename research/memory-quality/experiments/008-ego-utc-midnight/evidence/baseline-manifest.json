@@ -1,0 +1,42 @@
+{
+  "commit": "fdbc73d32bfe246192941e6fba7fc374e4cdd0d1",
+  "tree": "81538c78d24b8f81101c0fc14a73d059cfd49c77",
+  "tools": [
+    "go version go1.27.5 darwin/arm64",
+    "v22.24.0",
+    "10.9.9",
+    "git version 2.54.0 (Apple Git-157)",
+    "26.7.3",
+    "arm64"
+  ],
+  "ui": {
+    "command": "cd ui && npm ci && npm run build",
+    "start": "2026-12-28T21:50:52.164028+00:00",
+    "seconds": 19.574,
+    "exit": 0
+  },
+  "files": {
+    "go.mod": "ed5fd4cf8506b5032c78964c18f4b14e94ec39830644b3b9fe920c447448d8f5",
+    "go.sum": "60bb78eb314783c54b9f94f402d42fd127b7fa41baf6a728580fd00d3a2e9364",
+    "ui/package-lock.json": "21641f25dafe65f134f3b2a064668471bd0bd5ad3e92997f68984f69206898d7"
+  },
+  "dist": "f1163f0b7fcf5eab8ee74cbceb4f320f88bc5908b08338d214403ea736c122ad",
+  "builds": {
+    "ego": {
+      "command": "CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags \"-s -w -X github.com/triageagent-dev/ego/internal/api.Version=dev\" -o ../builds/baseline/ego ./cmd/ego",
+      "start": "2026-12-28T21:51:23.109452+00:00",
+      "seconds": 3.251,
+      "exit": 0,
+      "sha256": "41a09b83468c353db8560962367a48ffac2531bc3abf2bb0c77d211265e0ea69",
+      "bytes": 37716002
+    },
+    "ego-linux": {
+      "command": "CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags \"-s -w -X github.com/triageagent-dev/ego/internal/api.Version=dev\" -o ../builds/baseline/ego-linux ./cmd/ego",
+      "start": "2026-12-28T21:51:26.460004+00:00",
+      "seconds": 22.097,
+      "exit": 0,
+      "sha256": "a9494783ca614a98063c15920a74536319ef3202a964c7b97b314f65a569a809",
+      "bytes": 36896928
+    }
+  }
+}

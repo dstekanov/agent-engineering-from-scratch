@@ -1,0 +1,17 @@
+=== RUN   TestOnlineEngine_RestoresUTCDay
+=== RUN   TestOnlineEngine_RestoresUTCDay/UTC
+=== RUN   TestOnlineEngine_RestoresUTCDay/west
+    online_test.go:219: restored {JudgeTokens:100000 JevCalls:3 day:}, want 1 Jev call and 50000 judge tokens
+    online_test.go:230: sender a: reserved = false, want true
+    online_test.go:234: sender a: decision = {Sample:false Lane: Reasons:[] Skip:daily_cap}, want sample = true
+=== RUN   TestOnlineEngine_RestoresUTCDay/east
+    online_test.go:219: restored {JudgeTokens:0 JevCalls:0 day:}, want 1 Jev call and 50000 judge tokens
+    online_test.go:230: sender b: reserved = true, want false
+    online_test.go:234: sender b: decision = {Sample:true Lane:base Reasons:[base] Skip:}, want sample = false
+--- FAIL: TestOnlineEngine_RestoresUTCDay (0.02s)
+    --- PASS: TestOnlineEngine_RestoresUTCDay/UTC (0.00s)
+    --- FAIL: TestOnlineEngine_RestoresUTCDay/west (0.00s)
+    --- FAIL: TestOnlineEngine_RestoresUTCDay/east (0.00s)
+FAIL
+FAIL	github.com/triageagent-dev/ego/internal/api	0.738s
+FAIL

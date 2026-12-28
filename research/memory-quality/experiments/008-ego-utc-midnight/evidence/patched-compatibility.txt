@@ -1,0 +1,75 @@
+=== RUN   TestCompatibility008/UTC
+=== RUN   TestCompatibility008/UTC/base
+    matrix008_test.go:107: spend 7 9031
+    matrix008_test.go:118: jev_response_kind a false
+    matrix008_test.go:118: jev_response_kind b true
+    matrix008_test.go:118: hallucinations_v1 a false
+    matrix008_test.go:118: hallucinations_v1 b true
+    matrix008_test.go:135: a/x rca {false  [] daily_cap}
+    matrix008_test.go:135: a/y rca {false  [] daily_cap}
+    matrix008_test.go:135: b/z rca {false  [] daily_cap}
+    matrix008_test.go:135: b/old rca {true base [base] }
+    matrix008_test.go:135: b/gold rca {true base [base] }
+    matrix008_test.go:135: a/x other {true base [base] }
+=== RUN   TestCompatibility008/UTC/boost
+    matrix008_test.go:107: spend 7 9031
+    matrix008_test.go:118: jev_response_kind a false
+    matrix008_test.go:118: jev_response_kind b true
+    matrix008_test.go:118: hallucinations_v1 a false
+    matrix008_test.go:118: hallucinations_v1 b true
+    matrix008_test.go:135: a/x rca {false  [] daily_cap}
+    matrix008_test.go:135: a/y rca {false  [] daily_cap}
+    matrix008_test.go:135: b/z rca {false  [] daily_cap}
+    matrix008_test.go:135: b/old rca {true boost [error] }
+    matrix008_test.go:135: b/gold rca {true boost [error] }
+    matrix008_test.go:135: a/x other {true boost [error] }
+=== RUN   TestCompatibility008/west
+=== RUN   TestCompatibility008/west/base
+    matrix008_test.go:107: spend 7 9031
+    matrix008_test.go:118: jev_response_kind a false
+    matrix008_test.go:118: jev_response_kind b true
+    matrix008_test.go:118: hallucinations_v1 a false
+    matrix008_test.go:118: hallucinations_v1 b true
+    matrix008_test.go:135: a/x rca {false  [] daily_cap}
+    matrix008_test.go:135: a/y rca {false  [] daily_cap}
+    matrix008_test.go:135: b/z rca {false  [] daily_cap}
+    matrix008_test.go:135: b/old rca {true base [base] }
+    matrix008_test.go:135: b/gold rca {true base [base] }
+    matrix008_test.go:135: a/x other {true base [base] }
+=== RUN   TestCompatibility008/west/boost
+    matrix008_test.go:107: spend 7 9031
+    matrix008_test.go:118: jev_response_kind a false
+    matrix008_test.go:118: jev_response_kind b true
+    matrix008_test.go:118: hallucinations_v1 a false
+    matrix008_test.go:118: hallucinations_v1 b true
+    matrix008_test.go:135: a/x rca {false  [] daily_cap}
+    matrix008_test.go:135: a/y rca {false  [] daily_cap}
+    matrix008_test.go:135: b/z rca {false  [] daily_cap}
+    matrix008_test.go:135: b/old rca {true boost [error] }
+    matrix008_test.go:135: b/gold rca {true boost [error] }
+    matrix008_test.go:135: a/x other {true boost [error] }
+=== RUN   TestCompatibility008/east
+=== RUN   TestCompatibility008/east/base
+    matrix008_test.go:107: spend 7 9031
+    matrix008_test.go:118: jev_response_kind a false
+    matrix008_test.go:118: jev_response_kind b true
+    matrix008_test.go:118: hallucinations_v1 a false
+    matrix008_test.go:118: hallucinations_v1 b true
+    matrix008_test.go:135: a/x rca {false  [] daily_cap}
+    matrix008_test.go:135: a/y rca {false  [] daily_cap}
+    matrix008_test.go:135: b/z rca {false  [] daily_cap}
+    matrix008_test.go:135: b/old rca {true base [base] }
+    matrix008_test.go:135: b/gold rca {true base [base] }
+    matrix008_test.go:135: a/x other {true base [base] }
+=== RUN   TestCompatibility008/east/boost
+    matrix008_test.go:107: spend 7 9031
+    matrix008_test.go:118: jev_response_kind a false
+    matrix008_test.go:118: jev_response_kind b true
+    matrix008_test.go:118: hallucinations_v1 a false
+    matrix008_test.go:118: hallucinations_v1 b true
+    matrix008_test.go:135: a/x rca {false  [] daily_cap}
+    matrix008_test.go:135: a/y rca {false  [] daily_cap}
+    matrix008_test.go:135: b/z rca {false  [] daily_cap}
+    matrix008_test.go:135: b/old rca {true boost [error] }
+    matrix008_test.go:135: b/gold rca {true boost [error] }
+    matrix008_test.go:135: a/x other {true boost [error] }

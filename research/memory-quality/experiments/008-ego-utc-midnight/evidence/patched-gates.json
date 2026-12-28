@@ -1,0 +1,200 @@
+{
+  "compile": {
+    "command": "go build ./...",
+    "start": "2026-12-28T21:52:30.617560+00:00",
+    "seconds": 2.202,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 591200256
+  },
+  "diff": {
+    "command": "git diff --check upstream/main HEAD",
+    "start": "2026-12-28T21:53:40.740822+00:00",
+    "seconds": 0.056,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 6717440
+  },
+  "docker": {
+    "command": "docker buildx build --output=type=cacheonly .",
+    "start": "2026-12-28T21:53:40.797068+00:00",
+    "seconds": 0.037,
+    "exit": 125,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 27082752
+  },
+  "ego-info": {
+    "command": "file ../builds/patched/ego; go version -m ../builds/patched/ego; otool -L ../builds/patched/ego",
+    "start": "2026-12-28T21:52:26.216226+00:00",
+    "seconds": 0.055,
+    "exit": 0,
+    "stdout_sha256": "2aba979f5c9d0ddba2354d2a6d779f0a5d20a83e1bd0374d95d325e106152f6b",
+    "max_rss_bytes": 15073280
+  },
+  "ego-linux-info": {
+    "command": "file ../builds/patched/ego-linux; go version -m ../builds/patched/ego-linux",
+    "start": "2026-12-28T21:52:29.109178+00:00",
+    "seconds": 0.029,
+    "exit": 0,
+    "stdout_sha256": "e7b400331a30edc00e145320d80908bf675d8d5af83bb3f1015aaf734c843c73",
+    "max_rss_bytes": 15089664
+  },
+  "ego-linux": {
+    "command": "CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -ldflags \"-s -w -X github.com/triageagent-dev/ego/internal/api.Version=dev\" -o ../builds/patched/ego-linux ./cmd/ego",
+    "start": "2026-12-28T21:52:26.290352+00:00",
+    "seconds": 2.818,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 434028544
+  },
+  "ego": {
+    "command": "CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags \"-s -w -X github.com/triageagent-dev/ego/internal/api.Version=dev\" -o ../builds/patched/ego ./cmd/ego",
+    "start": "2026-12-28T21:52:22.640600+00:00",
+    "seconds": 3.575,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 476348416
+  },
+  "existing": {
+    "command": "go test -json -count=1 -skip \"^TestOnlineEngine_RestoresUTCDay$\" ./internal/online ./internal/api",
+    "start": "2026-12-28T21:51:50.517380+00:00",
+    "seconds": 9.551,
+    "exit": 0,
+    "stdout_sha256": "77453529ed38834cc01a22936622a5af962477fac9492a07bba8bc08b4592a71",
+    "max_rss_bytes": 488210432,
+    "counts": {
+      "test_pass": 564,
+      "package_pass": 2,
+      "subtest_pass": 40
+    }
+  },
+  "fmt": {
+    "command": "gofmt -l .",
+    "start": "2026-12-28T21:52:33.865489+00:00",
+    "seconds": 0.147,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 41369600
+  },
+  "green": {
+    "command": "go test -v -count=1 -run \"^TestOnlineEngine_RestoresUTCDay$\" ./internal/api",
+    "start": "2026-12-28T21:52:09.282517+00:00",
+    "seconds": 5.835,
+    "exit": 0,
+    "stdout_sha256": "45a1736e53327a6213094f1b5f61b6bab971767c6160e0a1664b038f4ed4f989",
+    "max_rss_bytes": 693174272
+  },
+  "lint": {
+    "command": "cd ui && npm run lint",
+    "start": "2026-12-28T21:51:16.503930+00:00",
+    "seconds": 6.088,
+    "exit": 1,
+    "stdout_sha256": "c9d460c829a94bbc55dfc27915b9c52ee7b71f2dacf57d00b0c11b95bd6b4348",
+    "max_rss_bytes": 720994304
+  },
+  "matrix": {
+    "command": "go test -count=1 -v -overlay ../results/patched/matrix-overlay.json -run '^Test(Calendar|Compatibility)008$' ./internal/api",
+    "start": "2026-12-28T21:55:12.900079+00:00",
+    "seconds": 3.942,
+    "exit": 0,
+    "stdout_sha256": "200ab42727681ec80859b7f893d1d197766f69c0f55b09c78a2b794fb8e0e096",
+    "max_rss_bytes": 644792320
+  },
+  "nocgo": {
+    "command": "CGO_ENABLED=0 go test -count=1 ./...",
+    "start": "2026-12-28T21:57:16.373315+00:00",
+    "seconds": 9.515,
+    "exit": 0,
+    "stdout_sha256": "b2a04669d16d51c7cd450398afbc7cd0f35f55a29e20eeb2b16f5fddac370fec",
+    "max_rss_bytes": 489848832
+  },
+  "race": {
+    "command": "go test -race -json -count=1 ./internal/api ./internal/online",
+    "start": "2026-12-28T21:52:44.003086+00:00",
+    "seconds": 56.737,
+    "exit": 0,
+    "stdout_sha256": "64fe061defc88a7721f0dfde012c3f55d349257f01b5d937510fe8ae49f4b25f",
+    "max_rss_bytes": 1375453184,
+    "counts": {
+      "test_pass": 565,
+      "package_pass": 2,
+      "subtest_pass": 43
+    }
+  },
+  "red": {
+    "command": "go test -v -count=1 -run \"^TestOnlineEngine_RestoresUTCDay$\" ./internal/api",
+    "start": "2026-12-28T21:51:34.384079+00:00",
+    "seconds": 15.696,
+    "exit": 1,
+    "stdout_sha256": "c11d10490b5c4b12d0407c8cf96d66290898b923e947ba3aa92173f17801a487",
+    "max_rss_bytes": 738852864
+  },
+  "repeat": {
+    "command": "TZ=Etc/GMT+12 go test -race -count=3 -v -overlay ../results/patched/matrix-overlay.json -run '^Test(OnlineEngine_RestoresUTCDay|Calendar008|Compatibility008)$' ./internal/api",
+    "start": "2026-12-28T21:55:37.911459+00:00",
+    "seconds": 23.394,
+    "exit": 0,
+    "stdout_sha256": "751ae09c68a6ea1525e57c06b4ef4f9771600dc62c4a4f51a0009ce291345d9c",
+    "max_rss_bytes": 567377920
+  },
+  "restore": {
+    "command": "git restore -- ui/dist/.gitkeep",
+    "start": "2026-12-28T21:51:11.636007+00:00",
+    "seconds": 0.355,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 5996544
+  },
+  "reverse": {
+    "command": "TZ=Pacific/Kiritimati go test -overlay ../results/patched/reverse-overlay.json -count=1 -v -run '^TestOnlineEngine_RestoresUTCDay$' ./internal/api",
+    "start": "2026-12-28T21:55:36.104631+00:00",
+    "seconds": 1.481,
+    "exit": 1,
+    "stdout_sha256": "ac919f49f85c684cacca93a6bda0b76d1aa8fd01ee5b31b3e89f3a103050f86e",
+    "max_rss_bytes": 483917824
+  },
+  "suite": {
+    "command": "go test -json -count=1 ./...",
+    "start": "2026-12-28T21:52:34.012737+00:00",
+    "seconds": 9.99,
+    "exit": 0,
+    "stdout_sha256": "b93f4d5ae3aa97d838d9d1dd6ce2d3402563a436a3aa72e701184490cabbd632",
+    "max_rss_bytes": 487538688,
+    "counts": {
+      "test_pass": 770,
+      "package_pass": 15,
+      "subtest_pass": 131,
+      "package_skip": 3
+    }
+  },
+  "type": {
+    "command": "cd ui && npx tsc -b",
+    "start": "2026-12-28T21:51:11.990865+00:00",
+    "seconds": 4.513,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 534331392
+  },
+  "ui": {
+    "command": "cd ui && npm ci && npm run build",
+    "start": "2026-12-28T21:50:52.163239+00:00",
+    "seconds": 19.472,
+    "exit": 0,
+    "stdout_sha256": "fdcc858f06a3b956c28252e17bae686d1de82007719f88a61244bef79937e569",
+    "max_rss_bytes": 1451884544
+  },
+  "vet": {
+    "command": "go vet ./...",
+    "start": "2026-12-28T21:52:32.820285+00:00",
+    "seconds": 1.045,
+    "exit": 0,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "max_rss_bytes": 139493376
+  },
+  "docker-retry": {
+    "command": "docker buildx build --output=type=cacheonly .",
+    "exit": 1,
+    "result": "Docker daemon unreachable",
+    "seconds": 0.18
+  }
+}

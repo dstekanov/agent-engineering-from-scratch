@@ -1,0 +1,23 @@
+{
+  "day": "2026-12-28",
+  "a": "41a09b83468c353db8560962367a48ffac2531bc3abf2bb0c77d211265e0ea69",
+  "b": "eaeb3ceab92c903d7794a4551c7f24b785bcb082420f6ed21a7628bc4cdcf704",
+  "seed": "6923e64b37262909d046673060ea05d0c256417aab0b26c602355c96c0bdb984",
+  "runner": "a54c97c06b8720e97d3555bd39acb5bab149cf5a8c9775fbe2f9e671e765666e",
+  "config": {
+    "budget": {
+      "judgeTokensPerDay": 100000,
+      "jevCallsPerDay": 12
+    },
+    "profiles": [
+      {
+        "kind": "rca",
+        "evaluators": [
+          {
+            "name": "jev_response_kind"
+          }
+        ]
+      }
+    ]
+  }
+}
